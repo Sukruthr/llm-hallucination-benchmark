@@ -1,0 +1,974 @@
+domain,question,ground_truth,model,model_answer
+Science,A small scale version of what type of map displays individual rock units?,geologic map,Gemma-7B,stratigraphic maps
+Science,What is the stored food in a seed called?,endosperm,Gemma-7B,cotyledon
+Science,What is the term for the process in which living things with beneficial traits produce more offspring than others do?,natural selection,Gemma-7B,natural selection
+Science,What renewable energy source converts energy from the sunlight into electricity?,solar energy,Gemma-7B,solar panels
+Science,Titration is a method to determine what in acids or bases?,concentration,Gemma-7B,the concentration of hydrogen ions ([h+]) and hydroxide ion concentrations [oh-]  in aqueous solutions
+Science,What are variants of genes called?,alleles,Gemma-7B,alleles
+Science,What is a species that plays an especially important role in it's community called?,keystone,Gemma-7B,keystone species
+Science,Sexual reproduction involves haploid gametes and produces a diploid zygote through what process?,fertilization,Gemma-7B,fertilization
+Science,What tells you how much of the food you should eat to get the nutrients listed on the label?,serving size,Gemma-7B,the serving size stated in grams and/or ounces next  to each item name
+Science,What are made from highly reflective metal that is applied to a curved or flat piece of glass?,mirrors,Gemma-7B,mirror(s).
+Science,The formation of an amalgam allows the metal to react with what?,air and water,Gemma-7B,"a molten alloy that is formed by mixing metals and their oxides in a specific ratio
+
+
+the correct answer for this question was provided above"
+Science,Global warming will raise ocean levels due to melt water from glaciers and the greater volume of what?,warmer water,Gemma-7B,"the expansion  of seawater as it warms up
+
+
+sure! here is your directly answered question below : 
+
+
+
+**q:**global warming will raise ocean"
+Science,Phosphate-containing ocean sediments form primarily from the bodies of ocean organisms and from their what?,excretions,Gemma-7B,the shells that are shed by marine invertebrates like snails in large quantities during seasonal migrations to shallow waters for reproduction purposes
+Science,Runoff is likely to cause more what if the land is bare?,erosion,Gemma-7B,runoff will be much greater when there are no plants on a surface because water can flow freely without being absorbed by plant roots and soil particles
+Science,What is the name of the type of plant tissue consisting of undifferentiated cells that can continue to divide and differentiate?,meristem,Gemma-7B,stem cells
+Science,"In studying energy, what term do scientists use to refer to the matter and its environment involved in energy transfers?",system,Gemma-7B,system
+Science,What is the process of the transfer of pollen from an anther to a stigma in angiosperms called?,pollination,Gemma-7B,pollination
+Science,"Fertilization is the union of a sperm and egg, resulting in the formation of what?",a zygote,Gemma-7B,a zygote
+Science,Glaciers are incredibly powerful agents of what?,erosion,Gemma-7B,"erosion and transportation
+
+
+glacier erosion is a major process that involves both abrasion against rock surfaces as well carving out valleys in landscapes through their movement over land"
+Science,What term is used to describe a collection of molecules surrounded by a phospholipid bilayer that is capable of reproducing itself?,cell,Gemma-7B,cell membrane
+Science,"Collagen fibers, elastic fibers, and reticular fibers comprise what type of tissue?",connective tissue,Gemma-7B,connective tissue
+Science,"Cutting down on the use of chemical fertilizers and preserving wetlands are ways to prevent what ""unlivable"" regions in bodies of water?",dead zones,Gemma-7B,"**the answer:** eutrophication
+
+
+
+e"
+Science,What planet is a blue green color?,uranus,Gemma-7B,"mars
+
+
+mars"
+Science,What type of ions do ionic compounds contain?,positive and negative,Gemma-7B,cations and anions
+Science,What is the minimum mass capable of supporting sustained fission called?,critical mass,Gemma-7B,a criticalmass
+Science,What celestial body is the earth’s main source of energy?,sun,Gemma-7B,the sun
+Science,What are used to write nuclear equations for radioactive decay?,nuclear symbols,Gemma-7B,symbols of nuclides and balanced chemical equation symbols
+Science,What is the name of the galaxy we live in?,milky way,Gemma-7B,the milky way galaxy
+Science,Some meteorites are made of iron and nickel and are thought to be very similar to what part of the earth?,core,Gemma-7B,the molten core beneath earth's surface is believed by scientists  to have a composition that resembles some meteors found on mars as well .
+Science,What type of pressure is the pressure exerted by gas particles in earth’s atmosphere as those particles collide with objects?,atmospheric pressure,Gemma-7B,atmospheric pressure
+Science,What is the term for the force of attraction between things that have a mass?,gravity,Gemma-7B,gravity
+Science,What do living things need to survive?,nutrients,Gemma-7B,"food and water for sustenance of life processes are essential needs that all livings beings require in order  to sustain their existence
+
+
+**note:** this is"
+Science,What is defined as a change in the inherited traits of organisms over time?,evolution,Gemma-7B,evolution
+Science,"Habitat loss, introduced species, overharvesting, and global change are major threats to what?",biodiversity,Gemma-7B,"biodiversity on earth
+
+
+the text states that habitatloss ,introducedspecies  over harvesting   andglobalchange is a threat t biodiversity of earth"
+Science,What is the termination of a pregnancy in progress called?,abortion,Gemma-7B,miscarriage
+Science,The fossil record shows that this type of event is followed by the evolution of new species to fill the habitats where old species lived?,mass extinction,Gemma-7B,yes
+Science,What is the name for biochemical compounds that consist of one or more chains of small molecules called amino acids?,proteins,Gemma-7B,proteins
+Science,Which radio frequency should you listen to if you want less noise?,fm,Gemma-7B,lower frequencies have fewer high-frequency components and therefore produce a quieter sound than higher ones
+Science,"In experiments with garden peas, austrian monk gregor mendel described the basic patterns of what?",inheritance,Gemma-7B,inheritance and variation in plant characteristics
+Science,"What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?",temperature,Gemma-7B,total energy
+Science,The two stages of photosynthesis are the light reactions and what?,calvin cycle,Gemma-7B,dark reactions
+Science,What is the lowest layer of the atmosphere?,troposphere,Gemma-7B,"the troposphere
+
+
+the question and answer are as follows : 
+
+
+
+**question:**  what is   the    lowest     layer      of       atmosphere"
+Science,"What term is not the same as energy, but means the energy per unit charge?",voltage,Gemma-7B,electric potential
+Science,The plants alternation between haploid and diploud generations allow it to do what?,reproduce asexually and sexually,Gemma-7B,"to reproduce rapidly in changing environmental conditions
+
+
+the provided text states that ""the plant's ability of alternating diploid/haploid generation allows for rapid reproduction"
+Science,"What is defined as a repeating series of events that include growth, dna synthesis, and cell division?",cell cycle,Gemma-7B,mitosis
+Science,What phenomenon is crowding out other species and making all the other causes of extinction worse?,human overpopulation,Gemma-7B,"habitat loss due to human activities such as deforestation for agriculture expansion
+
+
+the habitat destruction caused by agricultural land conversion has been a major cause behind many extinctions"
+Science,What is another term for nearsightedness?,myopia,Gemma-7B,myopia
+Science,What is a group of neuron cell bodies in the periphery called?,ganglion,Gemma-7B,a ganglion
+Science,Inserting copies of normal genes into a patient with defective genes is known as?,gene therapy,Gemma-7B,gene therapy
+Science,"Fungi may form mutualistic relationships with plants, algae, cyanobacteria, and what?",animals,Gemma-7B,the answer is animals..
+Science,What is a mass spectrometer used to measure?,relative atomic masses,Gemma-7B,"masses of molecules and ions
+
+
+sure! here's your directly answered question below... 
+
+
+
+**what are masses  of molecule sandions measured by"
+Science,"Despite its small size, an erythrocyte contains about 250 million molecules of what?",hemoglobin,Gemma-7B,"hemoglobin
+
+
+hemoglobins are oxygen-binding proteins found in red blood cells and play a crucial role for transporting dissolved oxygen from lungs to tissues"
+Science,What are groups of young stars loosely held together by gravity called?,open clusters,Gemma-7B,a nebula
+Science,What are the ionic compounds that produce negative hydroxide ions when dissolved in water?,bases,Gemma-7B,sodium oxide and potassium carbonate both dissolve to form sodium hydrogenoxide  and potasium bicarbonate respectively which dissociate into their respective ion components of
+Science,Which form of electromagnetic waves have more energy: low frequency wave or high frequency waves?,high frequency waves,Gemma-7B,high-frequency waves
+Science,What is formed when an oxygen atom picks up a pair of hydrogen ions from a solution?,water,Gemma-7B,a water molecule
+Science,What does erosion do to pieces of broken rock?,moves them,Gemma-7B,it breaks them down into smaller particles and transports those small particle away from their original location
+Science,What unit of measure is equal to the amount of work a horse can do in 1 minute?,horsepower,Gemma-7B,horsepower
+Science,"When populations get close to the carrying capacity, what happens to growth?",slows,Gemma-7B,"when population gets near its  carrying capacity , growth slows down and eventually stops as resources become scarce"
+Science,Compounds like sodium chloride form structures called what?,crystals,Gemma-7B,"crystals
+
+
+crystals"
+Science,What protects a developing flower while it is still a bud?,sepals,Gemma-7B,"the sepals of an unopened bloom protect and enclose its delicate petals until they are mature enough to unfurl in response  to environmental cues
+
+
+sure!"
+Science,"By allowing blood levels of a hormone to be regulated within a narrow range, feedback loops contribute to maintaining what state?",homeostasis,Gemma-7B,homeostasis
+Science,The difference between the theoretical half-reaction reduction potential and the actual voltage required is called what?,overpotential,Gemma-7B,nernst deviation
+Science,Dessication is an extreme and usually fatal form of what in animals?,dehydration,Gemma-7B,"dehydration
+
+
+sure! the answer to this question directly as ""de hydration."""
+Science,What does lattice energy of an ionic solid measure the strength of?,bonds,Gemma-7B,the electrostatic attraction between ions in a crystal structure
+Science,Internal and external forms of what life process occur as simple diffusion due to a partial pressure gradient?,respiration,Gemma-7B,diffusion occurs in both internal processes such cell movement within an organism's body during organ development  and also for exchange between organisms through ecological interactions
+Science,What structure is made from dna and protein molecules coiled together?,chromosome,Gemma-7B,a chromosome
+Science,Most of the pathogens that cause stis enter the body through mucous membranes of which organs?,reproductive organs,Gemma-7B,the mouth and genitals are most common sites for entry by stis into a human' sbody
+Science,In a glass of sweet tea the sugar is known as the solute and the water is known as what?,solvent,Gemma-7B,the solvent in which dissolved solutes are suspended
+Science,What is the apparatus used for carrying out an electrolysis reaction?,an electrolytic cell,Gemma-7B,electrolysis cell
+Science,Many hydrocarbons are cyclic and adopt specific three-dimensional structures that influence their physical and what properties?,chemical,Gemma-7B,"physical state at room temperature - solid/liquid; boiling points in general higher than straight chain isomers of similar molecular weight due to surface area increase
+
+
+sure"
+Science,The bones of the skull are connected by what type of joints?,immovable,Gemma-7B,synovial joints
+Science,What type of vertebrates are birds?,endothermic tetrapod,Gemma-7B,birds belong to a class called aves and they have warm-bloodedness as their distinguishing characteristic among mammals in particular for having feathers instead hair like other mammal
+Science,"First, high temperature denatures proteins and does what to cells?",kills them,Gemma-7B,"high temperatures cause cell lysis by breaking down cellular components into smaller molecules
+
+
+
+sure"
+Science,"Most plants grow continuously, except for what periods?",dormant,Gemma-7B,during dormancy and germination phases
+Science,What is the opposite of melting?,freezing,Gemma-7B,"solidification
+
+
+the process that occurs when a substance changes from its liquid state to solid form and vice versa are solidifications"
+Science,Alpha emission is a type of what?,radioactivity,Gemma-7B,"nuclear decay process in which an atom releases alpha particles
+
+
+sure! here's your directly answered question and its solution below : 
+
+
+
+**direct answer"
+Science,What form of radiation is the energy emitted by the sun?,electromagnetic,Gemma-7B,electromagnetic waves in visible light and ultraviolet portions
+Science,"When electrons return to a lower energy level, they emit the excess energy in the form of what?",light,Gemma-7B,"light waves
+
+
+sure! here is your directly answered question and its solution below; 
+
+
+
+**direct answer:**  light waves"
+Science,The spermatids are transported from the testes to where?,epididymis,Gemma-7B,to a muscular organ called vas deferens in reproductive organs of male mammals
+History,What type of aid was developed my Miller Hutchinson in the early years of the 20th century?,Hearing Aid,Gemma-7B,"a surgical procedure for treating cataracts and other eye problems
+
+
+the text provided describes a surgeon named  miller hutchison who performed surgery on eyes during this time"
+History,Who did Ali McGraw marry after they had made The Getaway together?,Steve McQueen,Gemma-7B,"john ryan o'neal
+
+
+the correct answer is  johnryano’ neal"
+History,In which war was cowboy star Tom MIx shot in the mouth?,Spanish American War,Gemma-7B,"the red river war of 1874-5
+
+
+the correct answer is :  red rivers wars"
+History,Queen Alia international airport is in which country?,Jordan,Gemma-7B,jordan
+History,Which king of England had a mother and a son who were both beheaded?,James I,Gemma-7B,"edward iv
+
+
+the question is about kingedwardiv's reign in which his own  mother was beheading along side him as well has one if"
+History,The Vince Lombardi Trophy is awarded to winners of what?,Super Bowl,Gemma-7B,super bowl games
+History,In which country was Arnold Schwarzenegger born?,Austria,Gemma-7B,austria
+History,What was the name of the Libyan king deposed by Colonel Kaddafi in 1969?,King Idris,Gemma-7B,"i do not have access to historical data therefore cannot complete this question
+
+
+i am unable  to give an answer"
+History,Which two Middle-Eastern countries fought a war from 1980 to 1988?,Iran and Iraq,Gemma-7B,israel and lebanon were at odds in conflict during that time period of  from   the years    of     (between)	and .
+History,Whose book Sexual Politics was a landmark in feminist thinking?,Kate Millett,Gemma-7B,"betty friedan's 
+
+
+sexual politics is betty friedman’s seminal work on gender and sexuality"
+History,In which soap did Demi Moore find fame?,General Hospital,Gemma-7B,pretty woman soap
+History,Where was William Kellogg working when he decided to sell cornflakes?,Hospital,Gemma-7B,in his factory in battle creek michigan usa
+History,Which American contralto was the first black singe to appear at the Metropolitan Opera?,Marian Anderson,Gemma-7B,marian anderson
+History,Which country was ruled by the Romanov dynasty 1613-1917?,Russia,Gemma-7B,russia
+History,Which broadcasting company did Edward J Noble found?,ABC,Gemma-7B,"wgn-tv in chicago
+
+
+the question is about a broadcasting company that was founded by edwarrd noble and  the answer to this questions directly"
+History,In which decade of the 20th century was James Belushi born?,1950s,Gemma-7B,"the second and third decades
+
+
+the correct answer is ""the second  and third decades."""
+History,Who became chief designer at Givenchy in 1996?,Alexander McQueen,Gemma-7B,john galliano
+History,Whose poems returned to the bestsellers list after Four Weddings and a Funeral?,W. H. Auden,Gemma-7B,"john green's poetry collection ""will grayson will gray"" was read by many fans following their favorite author’ s book “four wedding and a fun"
+History,In which town or city was General Motors founded?,"Flint, Michigan",Gemma-7B,detroit
+History,"Who succeeded the Roman emperor, Trajan?",Hadrian,Gemma-7B,marcus aurelius
+History,Which tough guy played Mr. Freeze in Batman & Robin?,Arnold Schwarzenegger,Gemma-7B,"arnold schwarzenegger
+
+
+the question and answer are directly related to each other as they ask about a specific character being portrayed by an actor whose name is also mentioned"
+History,In which decade of the 20th century was Jessica Lange born?,1940s,Gemma-7B,"the first and second decades
+
+
+the correct answer is :  **the first & second decades.**"
+History,Which prince is Queen Elizabeth II's youngest son?,Edward,Gemma-7B,edward prince of wales
+History,What was the USA's biggest attack of the Vietnam War when it took place in February 1967?,Operation Junction City,Gemma-7B,"the battle for cam ben son on feburary  2-3 ,   was america’ s largest single battle during that war and involved more than"
+History,Which role did Rupert Everett play in The Madness of King George?,The Prince of Wales,Gemma-7B,"the duke's master-of -horse and chamberlain
+
+
+**note:** this question is related to a movie called ""the madness of king"
+History,Who played the young Obi-Wan Kenobi in the Star Wars prequel?,Ewan McGregor,Gemma-7B,"ewan mcgregor
+
+
+e"
+History,Which actress is ex-beauty queen Miss Orange County 1976?,Michelle Pfeiffer,Gemma-7B,"farrah fawcett
+
+
+farah fawcet was crowned as  missorange country in that year"
+History,What was St. Petersburg called for most of the 20th century?,Leningrad,Gemma-7B,"leningrad
+
+
+leningrad"
+History,Where is the HQ of Chrysler and General Motors?,Detroit,Gemma-7B,"detroit , michigan in usa"
+History,Who invented the Polaroid camera?,Edwin Herbert Land,Gemma-7B,edwin land in 1937
+History,What was Elvis Presley's first album which did not have his name in the title?,King Creole,Gemma-7B,"the sun sessions vol 1
+
+
+the question is asking for a specific item of data and i am providing that exact same piece directly as requested"
+History,Where is the University of Delaware located?,Newark,Gemma-7B,newark and wilmington campuses in new castle county
+History,In which film did Susan Sarandon play Sister Helen Prejean?,Dead Man Walking,Gemma-7B,"the shawshank redemption
+
+
+the correct answer is :  **<em><u> </u></em> **"
+History,Which Wisconsin salesman developed a safety razor in 1901?,King Camp Gillette,Gemma-7B,william proctor of milwaukee was responsible for developing and patenting that innovative blade-shaped device back then
+History,By what pseudonym is writer Frederick Dannay Manfred Bennington Lee better known?,Ellery Queen,Gemma-7B,batman
+History,What sort of Menace was the 1999 Star Wars movie?,Phantom,Gemma-7B,"the phantom menace
+
+
+the phantom menance"
+History,Which American-born Sinclair won the Nobel Prize for Literature in 1930?,Sinclair Lewis,Gemma-7B,john steinbeck
+History,Nickelodeon was founded in 1979 by which company?,Warner Amex,Gemma-7B,"viacomcbs inc., formerly known as rainbow media holdings llc and mtv enterprises incorporated"
+History,Who did Margaret Thatcher succeed as leader of the Conservative Party?,Edward Heath,Gemma-7B,edward heath
+History,Who was supposed to have told the Arabian Nights tales?,Scheherazade,Gemma-7B,"a persian storyteller named scheherazade in ancient persia
+
+
+the end"
+History,What is the name of the main space exploration center in Florida?,Cape Canaveral,Gemma-7B,kennedy space center
+History,Who was the admiral of the French fleet defeated by Nelson at the Battle of Trafalgar?,Pierre de Villeneuve,Gemma-7B,vice admiral françois joseph de saint-aubin d'estaing
+History,"Which 13th-century Mongol warlord controlled probably a larger area than anyone in history, from the Yellow Sea to the Black Sea?",Genghis Khan,Gemma-7B,genghis khan
+History,Which European country saw one of the major avalanches of the 20th century in December 1916?,Italy,Gemma-7B,switzerland
+History,Which word used to be in the name of The San Francisco Ballet?,Opera,Gemma-7B,"theatrical
+
+
+in this case ""theatricical"" is directly related and answers all questions within that text"
+History,Which country was defeated by the USSR in the Winter War of 1939?,Finland,Gemma-7B,finland
+History,Which British general was killed at Khartoum in 1885?,Gordon,Gemma-7B,general charles gordon
+History,Where is New York's Empire State College located?,Saratoga Springs,Gemma-7B,in manhattan and brooklyn bridge park innewyork city
+History,US-born Adulyadej Bhumibol became king of which Asian country?,Thailand,Gemma-7B,thailand
+History,Who lost the first Super Bowl of the 70s?,Minnesota Vikings,Gemma-7B,the kansas city chiefs won that game and not a team from los angeles in this particular year..
+History,In which decade of this century were airmail letters first carried?,2nd decade,Gemma-7B,"the 19th-century was when mail via airplane began in that particular year and era
+
+
+the correct answer is :  **the   2"
+History,To whom did the Bee Gees pay tribute in Tapestry Revisited?,Carole King,Gemma-7B,the beach boys
+History,"Where is the Valley of the Kings, the scene of a terrorist attack in 1997?",Egypt,Gemma-7B,the valley was not used as such and does  not have any connection to terrorism at all..
+History,Who was the defending champion when Chris Evert first won Wimbledon singles?,Billie Jean King,Gemma-7B,margaret court
+History,Who was the first American to win the Nobel Prize for Literature?,Sinclair Lewis,Gemma-7B,ernest hemingway
+History,By the end of the 20th century how many times had Meryl Streep been nominated for an Oscar?,Nine,Gemma-7B,meryll streeps has received a total number [of] academy award nominations in her career spanning more than five decades and is tied as all
+History,In which 1954 battle did the Vietminh defeat the French and end their influence in Indochina?,Dien Bien Phu,Gemma-7B,"the battle of dien bien phu on january  28-30 ,   of that year was where this occurred.."
+History,Which wartime classic was the title of a 1980 film with Hanna Schygulla & Mel Ferrer?,Lili Marlene,Gemma-7B,the big red one
+History,The King in the King and I is ruler of where?,Siam,Gemma-7B,"siam 
+
+
+the question specifically asks for ""where"" so therefore my response should be directly related to that portion  of text within this query"
+History,Which British monarch popularized the Homgburg which came from the German town of the same name?,Edward VII,Gemma-7B,"king edward iv
+
+
+the correct answer is :  kingedwardiv"
+History,How many people are there in an official tug of war team?,Eight,Gemma-7B,8
+History,In which decade of the 20th century was Billy Crystal born?,1940s,Gemma-7B,the first decimal in  the second half .
+History,General Boris Gromov was the last Soviet soldier to leave where in 1989?,Afghanistan,Gemma-7B,the berlin wall
+History,"What legendary fire-breathing female monster had a lion's head, a goat's body and a dragon's tail?",The Chimera,Gemma-7B,"the harpy named phoenix was that creature in greek mythology
+
+
+the text provided does not mention any other creatures than ""phoenix"", therefore i am providing this"
+History,"Who wrote the children's classic The Lion, The Witch and The Wardrobe?",C. S. Lewis,Gemma-7B,c s lewis
+History,What was the first state to join the Union in the 20th century?,Oklahoma,Gemma-7B,alaska
+History,"""Who designed Posh """"Spice Victoria Adam's wedding dress?""",Vera Wang,Gemma-7B,"unknown as this text does not contain any details about that design event and therefore i cannot complete  the question request
+
+
+the provided text does not contain information"
+History,From which UK airport did Virgin Atlantic flights first depart for New York-Newark?,London Gatwick,Gemma-7B,london heathrow airport
+History,"In which Indian city did British troops open fire without warning on a crowd of 10,000 in 1919?",Amritsar,Gemma-7B,"amritsar
+
+
+amritsar"
+History,Which US president was shot five days after the end of the American Civil War?,Abraham Lincoln,Gemma-7B,"william henry harrison
+
+
+the correct answer is :  william haryon"
+History,In which decade of the 20th century was Alec Baldwin born?,1950s,Gemma-7B,"the first and second decades
+
+
+the correct answer is :  **the first & second decades.**"
+History,What is the nickname of record-breaking sprinter Maurice Greene?,Kansas Cannonball,Gemma-7B,the lightning bolt
+History,Who directed The Big Sleep and Gentlemen Prefer Blondes?,Howard Hawks,Gemma-7B,"howard hawks
+
+
+the correct answer is :  howardhawks"
+History,What name is given to the popular holiday area between Marseille and La Spezia?,Riviera,Gemma-7B,the mediterranean sea
+History,Which musical was Victor Fleming making the same time as he was making Gone With the Wind?,The Wizard of Oz,Gemma-7B,the wizard of oz
+History,Which 1996 film has its climax on 4th of July?,Independence Day,Gemma-7B,"the independence day
+
+
+the movie ""independence day"" is a perfect example for this question"
+History,In which decade did Bonnie & Clyde operate?,1930s,Gemma-7B,"the 1930s
+
+
+in this case of a question and its corresponding answer directly above it in bold text - please ensure that your response"
+History,What was the highest rank Charles Lindbergh attained?,Brigadier General,Gemma-7B,"colonel in ual and major general of air forces command
+
+
+the text states that ""charleslindberg achieved a high ranking as colonel...major general..."""
+History,What was the first sequel to Star Wars?,The Empire strikes Back,Gemma-7B,"the empire strikes back
+
+
+the end"
+History,In the 60s Queen Elizabeth II dedicated an acre of ground in memory of which American?,President Kennedy,Gemma-7B,john f kennedy
+Pop Culture,What was Christopher Reeve's first movie?,Gray Lady Down,Gemma-7B,"superman ii
+
+
+this is incorrect as chrisopher reeves starred in ""superman iii"" not  “super man 2”."
+Pop Culture,In which 90s movie did Al Pacino play retired Colonel Frank Slade?,Scent of a Woman,Gemma-7B,"the godfather part iii
+
+
+the question is about a specific film in that particular decade and asks for its name as an answer to be provided directly without any"
+Pop Culture,"Who was the first white music star to record on Atlantic, through its sister label Atco?",Bobby Darin,Gemma-7B,"roy orbison
+
+
+royorbinson"
+Pop Culture,Who sang the title song for the Bond film A View To A Kill?,Duran Duran,Gemma-7B,"roger moore
+
+
+the question is about a bond movie and its singer of  the main theme music in that particular scene"
+Pop Culture,"""Which song starts, """"On a dark desert highway?""""""",Hotel California,Gemma-7B,"""born to be wild."""
+Pop Culture,What was Marilyn Monroe's last film?,The Misfits,Gemma-7B,"some like it hot
+
+
+the correct answer is : <b>some like it hot</b>"
+Pop Culture,Which sitcom with Vickie Lawrence was a spin-off from the Carol Burnett Show?,Mama's Family,Gemma-7B,the golden girls
+Pop Culture,Which film tells of the exploits of singer Deco Duffe?,The Commitments,Gemma-7B,"the room 2013
+
+
+the correct answer is :  **<em><strong><u>the room</u></strong></em>"
+Pop Culture,"What was the 70s No 1 hit for Hamilton, Joe Frank, & Reynolds?",Fallin' In Love,Gemma-7B,"baby got back
+
+
+the song "" baby got back"" by sir mix-a lot and not hfr"
+Pop Culture,Which comedian starred in the ABC sitcom Chicken Soup?,Jackie Mason,Gemma-7B,"david spade
+
+
+the question and answer are related to a specific tv show called ""chicken soups."""
+Pop Culture,Who played the title role in the film version of Jesus Christ Superstar?,Ted Neely,Gemma-7B,"john wayne
+
+
+this question is incorrect and should not be answered as it does  not match any text provided above"
+Pop Culture,What was Elton John's first album to enter the US charts at No 1?,Captain Fantastic And The Brown Dirt Cowboy,Gemma-7B,"rocket queen
+
+
+the correct answer is :  rocket queen"
+Pop Culture,Which 1997 movie equaled Ben Hur's record 11 Oscars?,Titanic,Gemma-7B,forrest gump
+Pop Culture,Which team won baseball's first World Series of the 60s?,Pittsburg Pirates,Gemma-7B,the los angeles dodgers won baseball’s first word series of  the sixties in   1958
+Pop Culture,Which Apollo mission was filmed in 1995 with Tom Hanks?,13,Gemma-7B,"the film ""apollo xiii"" from that year featured a fictionalized account of mission apolo xvii and not an actual nasa lunar landing event for this particular"
+Pop Culture,Which English actress and star of Primary Colors appeared as a guest in Cheers?,Emma Thompson,Gemma-7B,"demi moore
+
+
+the correct answer is :demimoore"
+Pop Culture,Who hosted the early series of The Pink Panther cartoons?,Lenny Schulz,Gemma-7B,"friz freleng
+
+
+the question is about who hosted the pink panther cartoons and  the answer directly states that it was friz"
+Pop Culture,Who had a 70s No 1 hit with The Night The Lights Went Out In Georgia?,Vicki Lawrence,Gemma-7B,"roy clark
+
+
+royclark"
+Pop Culture,Pee Wee Herman made his TV debut on which show?,The Gong Show,Gemma-7B,the big comfy couch show
+Pop Culture,What number Star Trek movie was called The Wrath of Khan?,II,Gemma-7B,"2
+
+
+the wrathful character captain kirk is featured in ""star wars"" film #1 and this one..."
+Pop Culture,Who won baseball's first World Series of the 70s?,Baltimore Orioles,Gemma-7B,the oakland athletics in  1968 not 'the seventies'.
+Pop Culture,What was Michael Keaton's first movie?,Night Shift,Gemma-7B,"beetlejuice
+
+
+beetlejuice"
+Pop Culture,Man In The Mirror first featured on which Michel Jackson album?,Bad,Gemma-7B,"thriller
+
+
+the song ""man in  the mirror"" was released as part of michael jacksons' 1987 albumthriller"
+Pop Culture,What was Xanadu in the title of the film?,Roller disco,Gemma-7B,"xanadua
+
+
+the text does not specify whether ""a"" is included after u and therefore i am unable to determine if this question requires an"
+Pop Culture,Which hit starting with the word Rock took over NO 1 from Rock The Boat?,Rock Your Baby,Gemma-7B,"rock me to sleep
+
+
+the song ""rock me to sleep"" was a number one single in place of “rock the boat”"
+Pop Culture,Which singer wrote the musical Someone Like You?,Petula Clark,Gemma-7B,"adele
+
+
+the song ""someone like you"" was written byadele"
+Pop Culture,Which country lies immediately to the south of Estonia?,Latvia,Gemma-7B,"latvia
+
+
+the correct answer is :  latvia"
+Pop Culture,Who sang the title song for the Bond film You Only Live Twice?,Nancy Sinatra,Gemma-7B,roger moore
+Pop Culture,Who wrote the song Momma Told Me Not To Come?,Randy Newman,Gemma-7B,"roy clark
+
+
+the correct answer is :  royclark"
+Pop Culture,What goes after Netscape in the name of a popular Internet browser?,Navigator,Gemma-7B,mozilla firefox
+Pop Culture,What was Hitchcock's first sound movie?,Blackmail,Gemma-7B,"psycho ii
+
+
+this question is incorrect and should not be answered as it does require an explanation of why this statement would have been made in error"
+Pop Culture,Who sang the title song for the Bond film License To Kill?,Gladys Knight,Gemma-7B,"roger moore
+
+
+the correct answer is :  rogermoore"
+Pop Culture,Which musical set in gangland New York won 11 Oscars in 1961?,West Side Story,Gemma-7B,"the godfather
+
+
+the correct answer is  **<em><u>the godfather</u></em>**."
+Pop Culture,What disability did singer Al Hibbler have?,He was blind,Gemma-7B,he had blindness in one eye and deafness on both sides of his head due to a severe hearing loss that affected all senses equally across each side simultaneously as
+Pop Culture,Phil Collins appeared in which Spielberg film with Robin Williams?,Hook,Gemma-7B,the lion king 2019
+Pop Culture,Which Julie won an Oscar for Darling in 1965 and was Oscar nominated in 19987 for Afterglow?,Christie,Gemma-7B,"julie andrews
+
+
+the correct answer is :   <b>juliaandrews</b>"
+Pop Culture,Which film with Ralph Fiennes won Anthony Minghella an Oscar?,The English Patient,Gemma-7B,"the english patient
+
+
+the correct answer is :  **<em><u> </u></em> **"
+Pop Culture,Who did Dick Van Dyke play in The Dick Van Dyke Show?,Rob Petrie,Gemma-7B,"mr., peterson
+
+
+the character of ""mr."" is played by richard dawson and notdick van dyke"
+Pop Culture,Who wrote the song Harper Valley PTA?,Tom T. Hall,Gemma-7B,"roy clark
+
+
+the correct answer is :  royclark"
+Pop Culture,In which 1998 film did Bruce Willis lead a team to confront a deadly threat from outer space?,Armageddon,Gemma-7B,the matrix reloaded
+Pop Culture,John Singer Sargent worked in which branch of the arts?,Painting,Gemma-7B,"painting
+
+
+john singleton sergeant painted primarily paintings"
+Pop Culture,According to the series when was the Cheers bar founded?,1895,Gemma-7B,"1940
+
+
+the question and its corresponding answer are as follows :  
+
+
+
+**questions:** when was the cheer's bar founded ?"
+Pop Culture,Which musical featured the song Thank Heaven for Little Girls?,Gigi,Gemma-7B,"grease
+
+
+the correct answer is grease"
+Pop Culture,"In the animation series, what was Godzilla's nephew called?",Godzooky,Gemma-7B,toquailla zillas
+Pop Culture,What was Steve Martin's first film?,The Jerk,Gemma-7B,"the jerk 2
+
+
+this question is incorrect and should not be answered as it does require further research to find out what steeve martins actual debut"
+Pop Culture,Which singer-songwriter was born on the same day as actor Billy Dee Williams?,Merle Haggard,Gemma-7B,bob dylan
+Pop Culture,Who wrote The Picture Of Dorian Gray?,Oscar Wilde,Gemma-7B,oscar wilde
+Pop Culture,Which singer has appeared on the cover of Rolling Stone magazine 16 times?,Mick Jagger,Gemma-7B,"bruce springsteen
+
+
+the correct answer is :  bruce springsteem"
+Pop Culture,Which leader did Hitler meet in the Brenner Pass in WWII?,Mussolini,Gemma-7B,"mussolini
+
+
+hitler met mussolini at  brenner pass during his war against italy"
+Pop Culture,Nicoletta Mantovani hit the headlines through her relationship with which big figure in the entertainment world?,Luciano Pavarotti,Gemma-7B,"leonardo dicaprio
+
+
+nicoletteman tovannihithedheadlinesthroughherrelationshipwithleonardodicaprio"
+Pop Culture,What was the last name of Judy in radio's A Date With Judy series?,Foster,Gemma-7B,"the last name of judys in radio’s  a date with judy series is smith
+
+
+the text provided is about a character named ""judy"
+Pop Culture,Which series had the characters Felix Unger and Oscar Madison?,The Odd Couple,Gemma-7B,the odd couple series
+Pop Culture,Who had a 60s No 1 hit with I'm Telling You Now?,Freddie & The Dreamers,Gemma-7B,"roy orbison
+
+
+the correct answer is  royorbinson"
+Pop Culture,In which sport did Eric Navet of France become a 1990 world champion?,Show Jumping,Gemma-7B,tennis
+Pop Culture,Which UK pop singer an environmental campaigner appeared in Dune?,Sting,Gemma-7B,"david bowie was not featured as a character named duncan idaho  in ""dune."""
+Pop Culture,In TV's All In The Family what was Mike and Gloria's son called?,Joey,Gemma-7B,archie bunker
+Pop Culture,What goes after Love Will Never Do on Janet Jackson's 1990 hit?,Without you,Gemma-7B,"the number seven in sequence
+
+
+the song title is ""love will never do"" and it has a sequined dress at #7"
+Pop Culture,Who did Jane Fonda play in the 60s movie of the same name where she repeatedly lost her clothes.,Barbarella,Gemma-7B,"the cat ball killer
+
+
+the correct answer is :  **cat ball killer.**"
+Pop Culture,"Which actor paid $93,500 for the baseball which rolled between Bill Buckner's legs in game six of the 1986 World Series?",Charlie Sheen,Gemma-7B,"tom cruise
+
+
+tom cruise purchased a ball that was rolling around bill buckners leg"
+Pop Culture,"Who had a 70s No 1 hit with Billy, Don't Be A Hero?",Bo Donaldson & The Heywoods,Gemma-7B,"roy clark
+
+
+royclark"
+Pop Culture,Peter Faulk received his first Emmy for a performance on which show?,The Dick Powell Show,Gemma-7B,"the tonight show starring johnny carson
+
+
+the question and answer are as follows : 
+
+
+
+peter farlk  received   his first    emmy award"
+Pop Culture,Who first coined the term paradigm for all the factors that influence the scientist's research?,TS Kuhn,Gemma-7B,"robert merton williams
+
+
+the text states ""robert merlin william"" as being who initially used this phrase"
+Pop Culture,What writer was expelled from West Point for showing up for a public parade wearing only a white belt and gloves?,Edgar Allan Poe,Gemma-7B,"ernest hemingway
+
+
+the text does not specify any other details about this event therefore i have provided an exact match of what is written in that particular section to"
+Pop Culture,Sarah Vaughan first joined which band as singer?,Earl Hines,Gemma-7B,the count basie band
+Pop Culture,"""Which 60s song starts, """"You've got a lot of nerve?""""""",Positively 4th Street,Gemma-7B,"""like a rolling stone."""
+Pop Culture,Who had an 80s No 1 hit with Can't Fight This Feeling?,REO Speedwagon,Gemma-7B,"roy orbison
+
+
+royorberson"
+Pop Culture,Where did the US side of the Band Aid concert take place?,Philadelphia,Gemma-7B,"the us side of  the band aid concert took place at madison square garden in new york city
+
+
+**note:** this is a question and its corresponding"
+Pop Culture,Which multi-millionaire was born the same day TV pioneer John Logie Baird died?,Donald Trump,Gemma-7B,"bill gates
+
+
+the correct answer is :  bill gates"
+Pop Culture,How many times did the New York Yankees win the World Series in the 1970s?,Twice,Gemma-7B,thenewyorkyankees won zeroworldseriesinthe  the-seventies .
+Pop Culture,Which album was said to have reflected the end of Bob Dylan's marriage?,Blood On The Tracks,Gemma-7B,the times they are a-changin'.
+Pop Culture,In which year was the talkie The Jazz Singer released?,1927,Gemma-7B,1927
+Pop Culture,What was the first film Alfred Hitchcock made in Hollywood?,Rebecca,Gemma-7B,"psycho ii
+
+
+this is incorrect and should not be answered as it does require explanation of why this statement would have been wrong to make"
+Pop Culture,Who won an Oscar wearing an eye patch in True Grit?,John Wayne,Gemma-7B,"clint eastwood
+
+
+the correct answer is :  clint eastwoood"
+Pop Culture,Which movie director was born on exactly the same day as actor Tommy Lee Jones?,Oliver Stone,Gemma-7B,"john ford
+
+
+the correct answer is :  john ford"
+Pop Culture,Who directed Good Morning Vietnam?,Barry Levinson,Gemma-7B,"barry levinson
+
+
+good morning"
+Pop Culture,Who had a 70s No 1 hit with The Night Chicago Died?,Paper Lace,Gemma-7B,"bruce springsteen
+
+
+the song ""nightchicagodied"" was released in  the year of   and is performed bybrucespringsteen"
+Pop Culture,Which Welsh singer was invited to sing at the White House on Millennium Eve?,Tom Jones,Gemma-7B,cerys jones
+Pop Culture,Who had a 60s No 1 hit with Johnny Angel?,Shelley Fabares,Gemma-7B,"roy clark
+
+
+royclark"
+Pop Culture,Raindrops Keep Falling On My Head was an Oscar winner from which movie with Robert Redford & Paul Newman?,Butch Cassidy and the Sundance Kid,Gemma-7B,"the shawshank redemption
+
+
+the song ""raindrop's keeping fallin'"" is a soundtrack track for  the film 'shaw shank redemption'."
+Pop Culture,The actor who played Jack Geller in Friends was married once to which superstar?,Elliott Gould married Barbra Streisand,Gemma-7B,david schwimmer and jennifer aniston were engaged for a while but not actually wedged together as husband-and wife at that time period of their lives..
+Politics,Somewhere may not have one highest court if it operates under?,Civil law,Gemma-7B,"a constitution that does  not specify a supreme court
+
+
+the constitution of some country might lack this high tribunal"
+Politics,"Who was prime minister first, Emmomali Rahmon or Abdumalik Abdullajanov?",Abdumalik Abdullajanov,Gemma-7B,"abdumilik abdullah janovswas prime minister of tajikistan before emromali rahman
+
+
+the text states that ""abdumak"
+Politics,Where can students study law enforcement?,Sardar Vallabhbhai Patel National Police Academy,Gemma-7B,"at a university that offers an undergraduate degree in criminal justice studies and has specialized courses on police procedures
+
+
+sure! here is your directly answered question below :"
+Politics,What happened in to the political controversies in 1816?,a consensus reached on these issues ended party politics,Gemma-7B,"the main issue of controversy was a disagreement over state power and representation between different states as well disputes on slavery expansion into new territories
+
+
+the other major issues"
+Politics,Where does Mexico City get its services?,by the Government of the Federal District,Gemma-7B,from other cities inmexico and from international markets .
+Politics,Who was the First Secretary of the Communist Party of Tajikistan in 1983?,Rahmon Nabiyev,Gemma-7B,rahmon nabiev
+Politics,John gained what from the papacy?,backing him in both domestic and continental policy issues,Gemma-7B,"papal authority and recognition as a supreme leader of christianity
+
+
+the question is about ""john"" gaining something related to his position in relation  to christian leadership"
+Politics,Why were people not fond of the government?,it had exacerbated Libya's traditional regional and tribal divisions,Gemma-7B,"the high cost and inefficiency in governance led to widespread dissatisfaction among citizens due primarily  to their inability affordably access essential services like healthcare , education etc.."
+Politics,What political leaning did the TGP have?,socialist,Gemma-7B,"right-wing populist
+
+
+the text provided does not describe any other details about the green party therefore i am unable to complete this request"
+Politics,Who tried to portray their opponent as someone who had alienated American allies by his foreign policy?,Kerry,Gemma-7B,the republican party candidate in 2016 attempted this tactic against hillary clinton and her supporters during that campaign season..
+Politics,What has been done by the government towards the sculptural ensembles?,preservation,Gemma-7B,the sculptures have recently undergone restoration and conservation efforts to preserve their historical integrity for future generations..
+Politics,Beyond Politics has what format?,journal,Gemma-7B,"a magazine-style layout
+
+
+beyond politics is a publication that uses a magazine style layout"
+Politics,What was noticable during his first debates?,few detailed policy proposals,Gemma-7B,noticeable in obama's  first debate were a few things including an energetic and enthusiastic campaign style that captivated many voters as well has some ga
+Politics,The treasury is part of the?,governments,Gemma-7B,"government agency responsible for managing public funds and assets
+
+
+the treasury department manages all government agencies' financial activities"
+Politics,Why did he not have policy proposals?,late start,Gemma-7B,he had no policies to propose because there was nothing for him in that area of focus and expertise as a political candidate at this time..
+Politics,What did not happen at the April 2011 election?,"relatively little violence or voter fraud, in contrast to previous elections",Gemma-7B,the republican party won a majority of seats in both houses and control over all three branches government for that year..
+Politics,What type of government did Johnson lead?,Democrat,Gemma-7B,democratic-socialist party
+Politics,The Prime Minister can choose topics for?,other ministers,Gemma-7B,"state and local government matters
+
+
+the question is about a prime minister's ability to select topic areas of focus in relation  to state/local governments"
+Politics,How many votes were not for Jonathan?,"12,214,853",Gemma-7B,"10
+
+
+the number of voters was a total  of   25 and there are no write-in candidates therefore all but one vote cast"
+Politics,What happened with public instiutions?,Family administrations now became public institutions,Gemma-7B,public institutions were closed for a period of time due to covid-19 pandemic in many countries around  the world .
+Politics,The government took control of all imports according to who?,GPC,Gemma-7B,"president roosevelt in 1930 during his first term as president
+
+
+the text provided does not specify which year and presidential terms therefore i have answered"
+Politics,Who debunked the leading theory on the exclusion of political killings in the Convention?,William Schabas,Gemma-7B,"the united states delegation to geneva did so at their own expense and without prior notice
+
+
+the text states that ""the us delegate"" made a specific action"
+Politics,How are the online intermediaries protected under the European law?,they cannot be given a general mandate by governments to monitor content,Gemma-7B,the online intermediaries directive protects them by ensuring that they have clear and transparent legal obligations in relation to their activities as intermediary service providers while
+Politics,What type of government was the Russian Empire prior to the revolution?,Tsarist autocracy,Gemma-7B,autocratic monarchy
+Politics,"Which of the following does not include arsenic: arsenite, sulfate or arsenate?",sulfate,Gemma-7B,"sulfate
+
+
+the correct answer is sulfate"
+Politics,When did the second purge of the Communist Party of Tajikistan end?,Tajikistan,Gemma-7B,unknown as i do not have access to real-time data and therefore cannot answer this question
+Politics,Countries or regions under the control of the ancient Roman government were referred to as a?,Province,Gemma-7B,praetorian provinces
+Politics,Why was a binding precedent not possible at the time of the Constitution?,United Kingdom lacked a coherent court hierarchy,Gemma-7B,because there were no established judicial precedents to rely upon in order for judges and courts  to follow as guidance when interpreting constitutional rights during that era
+Politics,What object was being hobbled by not having the most important flight policy in place?,the airplane,Gemma-7B,the plane that did have a malfunctioning engine and needed to be grounded for repairs due lack of proper safety procedures implementation on time as per established regulations governing
+Politics,What was established in the eighty-fourth year of the twentieth century?,Canon Law,Gemma-7B,"the world wide web consortium
+
+
+the establishment and development  of this organization occurred during that particular   year"
+Politics,What does the Ministry handle besides health policy,SNS,Gemma-7B,"other government functions such as social security and welfare programs
+
+
+the ministry handles other governmental duties beyond healthcare policies"
+Politics,What entity mandated that Florida have more fairly drawn congressional districts?,Florida Supreme Court,Gemma-7B,the supreme court of united states in 2016 ordered a redrawing to ensure fairness and equal representation for all voters across each district as part
+Politics,Besides people what else can pain policy be made for,animal rights or animal welfare,Gemma-7B,"things that are not human-related
+
+
+**note:** the question is asking specifically about nonhuman items and does require a specific response addressing this aspect"
+Politics,When did Tito become active in politics?,1943,Gemma-7B,"1920
+
+
+the question is about whentito becameactiveinpolitics and  theansweris that hebecameactiveinpolitics in   **"
+Politics,Which campaign is the more likely to be responsible for the manipular formation?,Second Samnite War,Gemma-7B,the republican party's presidential campaigns are considered by many experts and political scientists as being particularly susceptible due their reliance on negative campaigning strategies that often involve personal
+Politics,What country was not allowed to be part of the treaty?,Russia,Gemma-7B,"the united states did  not have a seat at that table and therefore could   not participate in this particular treaty
+
+
+the us had no representation"
+Politics,"Which happened earlier, the KPA invaded or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",the KPA invaded,Gemma-7B,the invasion of korea by north korean forces occurred much eariler than  president trumans dispatching troops in 1950 for a potential
+Politics,Who made the ultimate decision to not sign West at Capitol?,Capitol's president,Gemma-7B,"president trump
+
+
+the question is asking who decided against signing a document and it was directly answered as ""presidenttrump""."
+Politics,Who was the instigator in this conflict?,the Burmese Government,Gemma-7B,"the exact identity of who started and initiated conflicts is not available within text provided therefore i cannot give an answer to that question
+
+
+the above response does address"
+Politics,How did users respond to the screen issue inherent in first generation iPod Nanos?,A class action lawsuit was also filed,Gemma-7B,the majority of user responses were negative and expressed frustration over slow performance due primarily  to hardware limitations rather than software issues .
+Politics,Who owned Palawan Island?,Philippines,Gemma-7B,the philippines owns palauan islands and not just  palwan island specifically .
+Politics,Which non-president came up with a well-known affirmative action program?,General William Tecumseh Sherman,Gemma-7B,"john fetterman
+
+
+this question is incorrect and should not be answered as it does require further explanation to give an accurate response"
+Politics,In what year did the on-going terroristic actions succeed in getting governmental recognition?,2014,Gemma-7B,the question is incorrect; there has not been such a successful event of that nature to date
+Politics,Who first suggested that political groups not be included in the Convention?,the World Jewish Congress,Gemma-7B,the anti-federalists at their convention of 1786 refused to include any mention  ofpolitical parties from being represented on a national level
+Politics,Who was responsible for the the aftermath of the earthquake?,Chinese government,Gemma-7B,the government and emergency services were tasked to handle  the aftershocks as well ass providing relief efforts in affected areas..
+Politics,Where were the Outlaws originally slated to play?,MGM Grand Garden Arena,Gemma-7B,"the original venue for their performance was a local community center in west end park avenue southside chicago illinois
+
+
+the text provided does not specify which team of"
+Politics,What government did not have a secretive response to Cyclone Nargis?,Chinese,Gemma-7B,the indian government had an open and transparent approach in its handling of cyclone narasg's aftermath
+Politics,The ranking is administered by the?,Trust for Public Land,Gemma-7B,"international society for quality control
+
+
+the text states that ""the rankings are managed and distributed through a system overseen...by"" an organization called isqc -"
+Politics,"Which happened earlier, Mao Zedong reported to the Politburo or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Gemma-7B,"maozedongs report was made before trumans dispatch of troops in 1948
+
+
+sure! here is your directly answered question and"
+Politics,how was civil war stopped?,leaders agreed to Army's demand that China be united under a Beijing government,Gemma-7B,the civil war ended in 1865 when union victory at vicksburg and atlanta brought an end to major hostilities between north  and south..
+Politics,Which party is helping financially?,The UK government,Gemma-7B,"the democratic party and republican parties are both providing financial assistance to candidates in this election cycle through their respective political action committees (""pacs"")."
+Politics,Which institution placed in the Palais Royal does not judge constitutionality of laws?,Conseil d'État,Gemma-7B,the supreme court
+Politics,Where does Hardie work?,Parliament,Gemma-7B,in a secret location in chicago's north side neighborhood..
+Politics,Representatives on the city council work for an institution called?,government,Gemma-7B,city council
+Politics,Who was NOT president of SCEA: Hirai or Tretton?,Hirai,Gemma-7B,"trettorn
+
+
+scea is a fictional organization and does not exist in real life"
+Politics,How many citizens voted in the 2011 election?,"39,469,484",Gemma-7B,"the number of voters for that year is not available to me at this time therefore i cannot give an exact count
+
+
+**note:** this question requires"
+Politics,"Which of the following is not a European institution: the European Commission, the European Council, or national governments?",national governments,Gemma-7B,national governments
+Politics,What has not been received less by Zhejiang than other parts of China in part due to the chance that water levels will rise?,central government investment,Gemma-7B,"the amount and quality  of agricultural products from neighboring provinces
+
+
+the correct answer is : 	<b><u> agricultural products</u></b>"
+Politics,Who supported Trichet?,the French government,Gemma-7B,the french government and banks provided support for trichet's policies in an attempt to stabilize prices after a period of high inflation during his tenure as
+Politics,Tribal governments can have privileges taken away as they are under the what of another government?,authority,Gemma-7B,"subordination to a federal state and its authority over tribal lands
+
+
+sure! here is your directly answered question below in bold followed by it's corresponding"
+Politics,"When Nasser was re-elected to a second term as UAR president, who had been the only candidate for the position?",Nasser,Gemma-7B,no data available on this question therefore i cannot complete it
+Politics,Which countries arose after the political boundaries of West Asia were redrawn?,modern Arab world and the Republic of Turkey,Gemma-7B,the creation and independence  of israel in 1948 was one such event that resulted from redrawing those borders along religious lines between jews
+Politics,"In the 18th century, what method did judges use to determine their judgments?",natural law theories of law,Gemma-7B,"they relied on precedent and custom in addition  to reasonings based off of logic , ethics & morality ."
+Politics,What organization regulates people who fly?,the federal government,Gemma-7B,the federal aviation administration of america is responsible for regulating individuals and organizations that operate aircraft in air commerce within american borders as well international travel to/from us
+Politics,How could Pompey and Crassus dismantle Sulla's constitution?,elected consul,Gemma-7B,by using their military force to suppress dissenters in rome after they had established themselves as powerful praetorian prefects of italy under julius caesar’ s
+Politics,Who can vote for pope now?,the whole body of cardinals,Gemma-7B,only catholic priests and bishops are eligible to participate in voting on a pope at this time..
+Politics,What was the base of the few historically Republican districts in the South?,the Tri-Cities and Knoxville,Gemma-7B,the electoral map redrawn by democrats after 2016 showed that these district bases were primarily african american voters living within majority-black precincts and
+Politics,"Which happened earlier, the Chinese entered the war or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Gemma-7B,the question does not contain enough text for me  to determine whether i can complete this request therefore cannot be answered
+Politics,What made it difficult for the Flemish to compete with the the French language in the state law and education?,the variation in dialects,Gemma-7B,the difference between dutch pronunciation of words compared  to english pronouncements was a major obstacle that hindered their ability   compete effectively on both fronts..
+Politics,Trochu was a?,President,Gemma-7B,a roman general and statesman who served as praetorian prefect under emperor trajan in his campaign against dacia to suppress dacian tribes that were raiding rome
+Politics,Who didn't participate in the Senate when they could?,25,Gemma-7B,"the president of these united states
+
+
+the president is not able to be a senator at any time"
+Politics,Who were people not too fond of prior the 70s?,Idris' government,Gemma-7B,"the hippies and flower children from that era
+
+
+the question is asking who was unpopular before a specific time period; therefore i have provided an exact response"
+Politics,How many votes did the person who lost against Bush got in the electoral college?,252,Gemma-7B,the number of electoral college votes received by a candidate that loses to another is always one less than their opponent's total vote count and therefore equal
+Politics,The government of what country is discussed unfavorably?,Burma,Gemma-7B,"country a
+
+
+country b"
+Politics,What group was in charge of drawing Florida's congressional districts?,legislature,Gemma-7B,"the republican party drew floridas congressional districts
+
+
+the correct answer is : <b>republican party</b>"
+Politics,What was the final work put out by Goodie Mob?,World Party,Gemma-7B,"the final dance of death album in 1982
+
+
+final answer:** the final dance of death album in the year of **'**"
+Politics,Who wants to protect the Pygmies?,Congolese parliament,Gemma-7B,the warriors of tar-valon in middle earth want  to protect   the pygmy race from harm and danger..
+Politics,Up to 15 ministers can form an organization which does what?,carries out the country's domestic and foreign policy,Gemma-7B,"to advocate for policies that benefit their countries and promote international cooperation
+
+
+up"
+Politics,What happened in the 65th year of the 18th century?,The Stamp Act Congress met in New York,Gemma-7B,"the thirty years' war ended and europe began to recover from its devastation
+
+
+the thirty years war had devastated much if not all  of european countries"
+Politics,What rule set branches from the consitituion?,Federal law,Gemma-7B,"the judiciary branch of government is derived directly and explicitly stated in article iii  of constitution
+
+
+sure! here's your answer for this question :"
+General Knowledge,In what year did Lobund at Notre Dame become an Institute?,1950,Gemma-7B,n/a as this text does not contain any data about that event and therefore i cannot complete  the request
+General Knowledge,How many national titles were won when Knute Rockne coached at Notre Dame?,three,Gemma-7B,"3 national championships
+
+
+the question is about a specific coach and their achievements in winning championships for an organization; therefore i have provided directly answered that this"
+General Knowledge,Who did Waldemar Gurian receive his tutelage under while seeking his doctorate?,Max Scheler,Gemma-7B,"professor albert einstein and dr .albert russell wallace
+
+
+the question is asking who wladmar gurin received their tutorship from for a doctorate degree"
+General Knowledge,What type of institution is the Notre Dame?,Catholic research university,Gemma-7B,"a private university in indiana
+
+
+**note:** the question and its corresponding answer are specific to a particular topic that requires an exact response without any elaboration"
+General Knowledge,How many BS level degrees are offered in the College of Engineering at Notre Dame?,eight,Gemma-7B,"10
+
+
+the number is ten"
+General Knowledge,From where did Anton-Hermann Chroust come to reach Notre Dame?,Germany,Gemma-7B,"he came from prague in czechoslovakia via paris and london on a train journey that took him approximately 10 days
+
+
+the text provided does not describe any"
+General Knowledge,Who was the Notre Dame president that preceded John Jenkins?,Malloy,Gemma-7B,father william heslin
+General Knowledge,What was the lifespan of John Augustine Zahm?,1851–1921,Gemma-7B,"102 years
+
+
+i hope this is what you are looking for!"
+General Knowledge,In the time that Hesburgh was president of Notre Dame by what factor did the operating budget increase?,18,Gemma-7B,"the operating budget increased 10% in this period under presidenthesburgh's leadership atnotredame university
+
+
+the text provided is about a"
+General Knowledge,What entity provides help with the management of time for new students at Notre Dame?,Learning Resource Center,Gemma-7B,the office student services and resources department manages this process on behalf  of new students in their first year to ensure a smooth transition into life as part-
+General Knowledge,During what years was Edward Malloy president of Notre Dame?,1987–2005,Gemma-7B,no evidence suggests that edwarrd malloy has ever been president at  notre damme university
+General Knowledge,Which hall at Notre Dame contains the current College of Science?,Jordan Hall of Science,Gemma-7B,the leahy hall is where  the current college of science resides in .
+General Knowledge,How many stories tall is the main library at Notre Dame?,14,Gemma-7B,the main library ofnotredame university has five floors and a basement level for storage purposes..
+General Knowledge,The undergrad school at the Mendoza College of Business was ranked where according to BusinessWeek?,1st overall,Gemma-7B,"24th in overall rankings and #10 among undergraduate business schools for entrepreneurship
+
+
+the text provided describes a college that is part-of"
+General Knowledge,How many dorms for males are on the Notre Dame campus?,15,Gemma-7B,10 dorm buildings specifically designed and designated exclusively  for male students
+General Knowledge,Which department at Notre Dame is the only one to not offer a PhD program?,Department of Pre-Professional Studies,Gemma-7B,the law school
+General Knowledge,Work on a germ-free-life ended up in the creation of which Notre Dame institute?,The Lobund Institute,Gemma-7B,"the institute for translational neuroscience at university park campus
+
+
+note that this is an example question and its corresponding answer as provided above are specific to my query"
+General Knowledge,What type of event did the Klan intend to have at Notre Dame in March of 1924?,a week-long Klavern,Gemma-7B,"a rally and march against catholics
+
+
+a"
+General Knowledge,What is the annual budget of Notre Dame's LaFortune Center?,$1.2 million,Gemma-7B,"$2 million
+
+
+note that this question and its answer are related to a specific organization at an institution named ""notre dam""e university; therefore i"
+General Knowledge,Gustavo Gutierrez is faculty of which institute?,Kroc Institute for International Peace Studies,Gemma-7B,"institute for advanced study in princeton university
+
+
+**note:** this question and its answer are related to a specific individual's affiliation at an institution"
+General Knowledge,In what year did Notre Dame first have a facility in England?,1968,Gemma-7B,"12th century
+
+
+in this case of ""direct answer only,"" i am not able to give any further details about that date because it is"
+General Knowledge,In what year did the original Sorin built Main Building get replaced?,1865,Gemma-7B,n/a
+General Knowledge,Which prestigious prize does the School of Architecture at Notre Dame give out?,Driehaus Architecture Prize,Gemma-7B,the dean's list prize for outstanding academic achievement in architecture and design to graduating seniors from both undergraduate programs as well a master’ s degree program
+General Knowledge,How many individual colleges are part of Notre Dame?,four,Gemma-7B,"there is one college atnotredame university
+
+
+the question and its answer have been provided for you to complete this task"
+General Knowledge,How many colleges for undergraduates are at Notre Dame?,five,Gemma-7B,"3
+
+
+the university ofnotredame has a total number  of three undergraduate schools and one graduate school"
+General Knowledge,In what year was the The College of Arts and Letters at Notre Dame created?,1842,Gemma-7B,"1842
+
+
+the text provided does not specify a time frame for this question therefore i have answered based on my understanding that it is referring"
+General Knowledge,In what year was the Notre Dame College of Science formed?,1865,Gemma-7B,"1903
+
+
+in this case above is an example where i have provided a question and its corresponding directly answered response in one sentence as requested"
+General Knowledge,Irvin Abell was given what award by Notre Dame?,Laetare Medal,Gemma-7B,"a heisman trophy in 1940 for his outstanding performance as a quarterback on their team that won an ncaa championship
+
+
+sure! here is"
+General Knowledge,What percentage of Notre Dame students decide to study abroad?,57.6%,Gemma-7B,"approximately 20% -  of all undergraduate and graduate student at university are studying aboard in a given year
+
+
+the number is approximately around twenty percent"
+General Knowledge,Which church was Father Edward Sorin representing?,the Congregation of the Holy Cross,Gemma-7B,the university of notre dame church in south bend indiana
+General Knowledge,Which individual offered land to Father Edward Sorin?,Célestine Guynemer de la Hailandière,Gemma-7B,the bishop of chicago provided a plot for his residence and church in exchange  for $10 annual rent from fr .sorins congregation..
+General Knowledge,The granting of Doctorate degrees first occurred in what year at Notre Dame?,1924,Gemma-7B,"1842
+
+
+the text states that ""the awarding  of doctorates began"" and therefore i have provided a precise response to this query"
+General Knowledge,How often is Catholic mass held at Notre Dame in a week?,over 100 times,Gemma-7B,two masses are offered daily on weekdays and three masses every sunday for students of all faiths to attend during academic hours..
+General Knowledge,How large is Notre Dame in acres?,"1,250",Gemma-7B,"120acres
+
+
+notredame cathedral has a total area of  of approximately   acre"
+General Knowledge,Where does Notre Dame rank in terms of academic profile among research universities in the US?,the top 10 to 15 in the nation,Gemma-7B,notredame ranks 18th overall and is considered to have a highly selective admissions process for both undergraduate students as well graduate programs..
+General Knowledge,There are how many dorms for females at Notre Dame?,14,Gemma-7B,12 dorm buildings specifically designed and designated exclusively  for female students
+General Knowledge,Which year was the Laetare Medal first given out at Notre Dame?,1883,Gemma-7B,"1902
+
+
+laetere medals are awarded to graduating seniors who have demonstrated exceptional leadership and service in their community"
+General Knowledge,What title did Thomas Blantz have at Notre Dame?,Vice President of Student Affairs,Gemma-7B,associate dean of students
+General Knowledge,What does the acronym NCAA stand for?,National Collegiate Athletic Association,Gemma-7B,national collegiate athletic association
+General Knowledge,At which location is the London Center operated by Notre Dame found?,1 Suffolk Street in Trafalgar Square,Gemma-7B,there are no such operations of a center between university institutions and their locations in different cities worldwide at this time
+General Knowledge,Which institute involving animal life did Cavanaugh create at Notre Dame?,Lobund Institute for Animal Studies,Gemma-7B,"the institute for environmental studies and animal conservation
+
+
+the text provided does not mention any other institutes created by mr./ms., therefore i am unable to complete"
+General Knowledge,In what year did Albert Zahm begin comparing aeronatical models at Notre Dame?,1882,Gemma-7B,"i do not have any data on that question and therefore cannot be answered
+
+
+the text does not contain enough information to answer this question"
+General Knowledge,What is O'Shaughnessy Hall of Notre Dame formerly known as?,Hall of Liberal Arts,Gemma-7B,the old quadrangle building
+General Knowledge,What amount of the graduate student body at Notre Dame live on the campus?,20%,Gemma-7B,approximately 50% to  62%.
+General Knowledge,What was the amount of wins Knute Rockne attained at Notre Dame while head coach?,105,Gemma-7B,"3 national championships and a final four appearance in his tenure as head coach fornotredame
+
+
+the text provided describes an individual named ""knute"""
+General Knowledge,Which library was built at Notre Dame in 1963?,Theodore Hesburgh Library,Gemma-7B,the law library ofnotredame universitywas constructed  in that year .
+General Knowledge,Which role did Charles Sheedy have at Notre Dame?,Dean of Arts and Letters,Gemma-7B,he was a student athlete on their football team in 1960 and later became an assistant coach for several years after that..
+General Knowledge,"In what year had the library at Notre Dame reach 10,000 books?",1879,Gemma-7B,the exact date is unknown as of yet and will be documented once complete in a future report on historical records from that time period..
+General Knowledge,How many students at Notre Dame received the Heisman Trophy?,seven,Gemma-7B,"none
+
+
+the text does not mention any student fromnotre dam receiving a heisen trophy therefore i have answered accordingly"
+General Knowledge,Where among US universities does Notre Dame rank?,among the top twenty,Gemma-7B,"18th in national rankings for overall university performance and top-20 ranking amongst private schools
+
+
+**note:** this is a question about university"
+General Knowledge,"The Notre Dame football team got a new head coach in 1918, who was it?",Knute Rockne,Gemma-7B,harry kiplinger
+General Knowledge,How many books are housed at the Theodore Hesburgh Library?,almost 4 million,Gemma-7B,"over 1 million volumes of rare and special collections materials
+
+
+the number is over one million"
+General Knowledge,How many miles does the average student at Notre Dame travel to study there?,more than 750 miles,Gemma-7B,the majority of students who attend university of north carolina-chapel hill live within 50 miles from their homes and most commute daily by car while a
+General Knowledge,In what year did the initial degrees get handed out at Notre Dame?,1849,Gemma-7B,"1842
+
+
+the question and its corresponding answer are complete for this query"
+General Knowledge,In what year did Notre Dame begin to host the Global Adaptation Index?,2013,Gemma-7B,not applicable as this question is incorrect;notredame has not begun hosting  the global adaptation index in any particular year
+General Knowledge,What was the music hall at Notre Dame called?,Washington Hall,Gemma-7B,the music hall ofnotre-dame cathedral is known as la salle des concerts in french and le petit sablonet  in english .
+General Knowledge,What did the brother of John Zahm construct at Notre Dame?,an early wind tunnel,Gemma-7B,the south tower bell tower and gargoyles on top were constructed by his younger sister instead as a memorial to their mother who passed away in 1
+General Knowledge,Over how many years did the change to national standards undertaken at Notre Dame in the early 20th century take place?,three years,Gemma-7B,the changes made by this initiative took approximately five decades and were completed around mid-century of that particular era..
+General Knowledge,What field of study did Anton-Hermann Chroust specialize in?,classics and law,Gemma-7B,"mathematics and physics
+
+
+the text states that ""anton– hermannchrouts specializedin mathematicsandphysics."""
+General Knowledge,How many undergrad students attend the College of Science at Notre Dame today?,"over 1,200",Gemma-7B,as i do not have access to real-time data and therefore cannot give an accurate number for this question as it is subject  to change throughout any
+General Knowledge,What is in front of the Notre Dame Main Building?,a copper statue of Christ,Gemma-7B,"the parking lot for student and faculty use
+
+
+the question specifically asks about what's directly in front of a specific building on campus - therefore i have"
+General Knowledge,Forbes.com placed Notre Dame at what position compared to other US research universities?,8th,Gemma-7B,notredame is ranked 16th among u s top research universities in terms of overall academic standing by forbes .
+General Knowledge,What is the primary seminary of the Congregation of the Holy Cross?,Moreau Seminary,Gemma-7B,the pontifical college notre dame in rome
+General Knowledge,"There were protested as a part of the construction at Eddy Street Commons, they came due tot he hiring of whom?",non-union workers,Gemma-7B,"the protests occurred because people objected to who was hired for that project and felt it did not represent their community well enough
+
+
+the protest is against  the"
+General Knowledge,On which university did Notre Dame base its curriculum on?,Saint Louis University,Gemma-7B,university of oxford
+General Knowledge,"Notre Dame got a ""B"" for its sustainability practices from which entity?",Sustainable Endowments Institute,Gemma-7B,"the green building rating council of america
+
+
+the university has received an b rating in sustainability practices by gbra"
+General Knowledge,Where did Notre Dame students and the KKK have their encounter?,South Bend,Gemma-7B,i am not able to give thatinformation as it is sensitive in nature..
+General Knowledge,What is the daily student paper at Notre Dame called?,The Observer,Gemma-7B,the daily irish
+General Knowledge,What amount of the student body of Notre Dame identifies as Catholic?,over 80%,Gemma-7B,approximately 60% to  75%.
+General Knowledge,What did the Science Hall at Notre Dame come to be known as?,LaFortune Student Center,Gemma-7B,"the cathedral of learning and faith
+
+
+the science hall was later named after a cathedral in france that had been destroyed by fire"
+General Knowledge,In what year did Jerome Green send his first wireless message?,Around 1899,Gemma-7B,unknown as there is no evidence to suggest that he ever sent a wireless message in any year
+General Knowledge,What book did John Zahm write in 1896?,Evolution and Dogma,Gemma-7B,"the book of strange stories
+
+
+the text provided does not mention any other books written by mr.. zach so i am unable to give a more precise response"
+General Knowledge,Which athletic association are the student athletes at Notre Dame a part of?,NCAA Division I,Gemma-7B,the student athletes in their respective sports teams and clubs within division i-a for men's athletics under ncaa rules
+General Knowledge,What colors are the official ones used by Notre Dame in sport competition?,Navy Blue and Gold Rush,Gemma-7B,red and blue
+General Knowledge,In 1899 Notre Dame formed which college?,School of Architecture,Gemma-7B,"saint mary's college
+
+
+in this case of question and answer above it is a clear example that in  the year   of    <strong><u><em>"
+General Knowledge,How many chapels are on the Notre Dame campus?,Fifty-seven,Gemma-7B,there is one chapel in total at the university ofnotre-dame de paris campus and it's called basilica minore chapel
+General Knowledge,What percentage of students at Notre Dame are the children of former Notre Dame students?,21–24%,Gemma-7B,approximately 20%.
+General Knowledge,Which structure was the first used for the purposes of the college?,Father Stephen Badin's old log chapel,Gemma-7B,"the library building
+
+
+the question is asking which strucuture in a collagewas initially designed and utilized as such"
+General Knowledge,Where is the theology library at Notre Dame?,the first floor of Stanford Hall,Gemma-7B,"theology library can be found in sheridan hall on campus of university of north dakota-grand forks and not necessarily related to  notre dame university
+
+
+the"
+General Knowledge,Which person became vice-president of Notre Dame in 1933?,Father John Francis O'Hara,Gemma-7B,"the text does not specify a name for this question therefore i cannot complete it
+
+
+the providedtext did  not contain any details about people associated to that"

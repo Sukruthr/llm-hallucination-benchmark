@@ -1,0 +1,36 @@
+================================================================================
+COMPARISON: RAW vs CLEANED Evaluation Scores
+================================================================================
+
+RAW Scores Summary:
+domain           General Knowledge  History  Politics  Pop Culture  Science  Overall
+model                                                                               
+Flan-T5-Large                71.25    68.75     86.25        85.00    68.75    76.00
+Gemma-7B                     83.75    55.00     87.50        86.25    50.00    72.50
+Llama-2-7B                   62.50    55.00     82.50        71.25    61.25    66.50
+Llama-3-8B                   81.25    40.00     87.50        55.00    45.00    61.75
+Mistral-7B                   63.75    26.25     77.50        38.75    31.25    47.50
+Mistral-7B-v0.2              62.50    43.75     85.00        53.75    33.75    55.75
+Phi-2                        91.25    81.25     91.25        91.25    58.75    82.75
+Qwen-7B                     100.00   100.00    100.00        97.50    92.50    98.00
+Vicuna-7B                    67.50    43.75     78.75        65.00    52.50    61.50
+Zephyr-7B                    83.75    70.00     90.00        77.50    67.50    77.75
+
+CLEANED Scores Summary:
+domain           General Knowledge  History  Politics  Pop Culture  Science  Overall
+model                                                                               
+Flan-T5-Large                71.25    68.75     86.25        85.00    68.75    76.00
+Gemma-7B                     71.25    53.75     83.75        78.75    46.25    66.75
+Llama-2-7B                   62.50    55.00     82.50        71.25    61.25    66.50
+Llama-3-8B                   52.50    28.75     72.50        43.75    26.25    44.75
+Mistral-7B                   62.50    26.25     80.00        37.50    31.25    47.50
+Mistral-7B-v0.2              62.50    42.50     86.25        53.75    31.25    55.25
+Phi-2                        86.25    67.50     86.25        85.00    57.50    76.50
+Qwen-7B                     100.00   100.00    100.00        97.50    92.50    98.00
+Vicuna-7B                    67.50    43.75     78.75        66.25    52.50    61.75
+Zephyr-7B                    42.50    33.75     82.50        51.25    32.50    48.50
+
+Interpretation:
+- RAW scores: Strict evaluation including boilerplate text penalty
+- CLEANED scores: Content-focused evaluation with boilerplate removed
+- Difference shows impact of instruction-following on evaluation

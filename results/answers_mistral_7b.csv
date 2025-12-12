@@ -1,0 +1,415 @@
+domain,question,ground_truth,model,model_answer
+Science,A small scale version of what type of map displays individual rock units?,geologic map,Mistral-7B,geologic map
+Science,What is the stored food in a seed called?,endosperm,Mistral-7B,endosperm
+Science,What is the term for the process in which living things with beneficial traits produce more offspring than others do?,natural selection,Mistral-7B,natural selection
+Science,What renewable energy source converts energy from the sunlight into electricity?,solar energy,Mistral-7B,solar power
+Science,Titration is a method to determine what in acids or bases?,concentration,Mistral-7B,concentration of an acid or base solution.
+Science,What are variants of genes called?,alleles,Mistral-7B,alleles
+Science,What is a species that plays an especially important role in it's community called?,keystone,Mistral-7B,keystone species
+Science,Sexual reproduction involves haploid gametes and produces a diploid zygote through what process?,fertilization,Mistral-7B,fusion of gametes by meiosis followed by mitosis
+Science,What tells you how much of the food you should eat to get the nutrients listed on the label?,serving size,Mistral-7B,serving size and number of servings consumed.
+Science,What are made from highly reflective metal that is applied to a curved or flat piece of glass?,mirrors,Mistral-7B,mirrors
+Science,The formation of an amalgam allows the metal to react with what?,air and water,Mistral-7B,mercury and another metal
+Science,Global warming will raise ocean levels due to melt water from glaciers and the greater volume of what?,warmer water,Mistral-7B,sea ice and thermal expansion
+Science,Phosphate-containing ocean sediments form primarily from the bodies of ocean organisms and from their what?,excretions,Mistral-7B,excretions/waste products
+Science,Runoff is likely to cause more what if the land is bare?,erosion,Mistral-7B,erosion.
+Science,What is the name of the type of plant tissue consisting of undifferentiated cells that can continue to divide and differentiate?,meristem,Mistral-7B,meristem
+Science,"In studying energy, what term do scientists use to refer to the matter and its environment involved in energy transfers?",system,Mistral-7B,system and surroundings
+Science,What is the process of the transfer of pollen from an anther to a stigma in angiosperms called?,pollination,Mistral-7B,pollination
+Science,"Fertilization is the union of a sperm and egg, resulting in the formation of what?",a zygote,Mistral-7B,zygote
+Science,Glaciers are incredibly powerful agents of what?,erosion,Mistral-7B,erosion and deposition
+Science,What term is used to describe a collection of molecules surrounded by a phospholipid bilayer that is capable of reproducing itself?,cell,Mistral-7B,cell membrane / cell wall; liposome; prokaryotic cell; eukaryotic cell; bacterial cell; biom
+Science,"Collagen fibers, elastic fibers, and reticular fibers comprise what type of tissue?",connective tissue,Mistral-7B,connective tissue
+Science,"Cutting down on the use of chemical fertilizers and preserving wetlands are ways to prevent what ""unlivable"" regions in bodies of water?",dead zones,Mistral-7B,dead zones
+Science,What planet is a blue green color?,uranus,Mistral-7B,earth
+Science,What type of ions do ionic compounds contain?,positive and negative,Mistral-7B,cation and anion
+Science,What is the minimum mass capable of supporting sustained fission called?,critical mass,Mistral-7B,critical mass
+Science,What celestial body is the earth’s main source of energy?,sun,Mistral-7B,sun
+Science,What are used to write nuclear equations for radioactive decay?,nuclear symbols,Mistral-7B,"nuclear symbols and arrows indicating direction of change. for example, \({^a_z}x\rightarrow{^{a'}_{"
+Science,What is the name of the galaxy we live in?,milky way,Mistral-7B,milky way galaxy
+Science,Some meteorites are made of iron and nickel and are thought to be very similar to what part of the earth?,core,Mistral-7B,earth's core
+Science,What type of pressure is the pressure exerted by gas particles in earth’s atmosphere as those particles collide with objects?,atmospheric pressure,Mistral-7B,atmospheric pressure
+Science,What is the term for the force of attraction between things that have a mass?,gravity,Mistral-7B,gravity
+Science,What do living things need to survive?,nutrients,Mistral-7B,"food, water, and a suitable environment for growth and reproduction."
+Science,What is defined as a change in the inherited traits of organisms over time?,evolution,Mistral-7B,evolution by natural selection.
+Science,"Habitat loss, introduced species, overharvesting, and global change are major threats to what?",biodiversity,Mistral-7B,biodiversity
+Science,What is the termination of a pregnancy in progress called?,abortion,Mistral-7B,abortion
+Science,The fossil record shows that this type of event is followed by the evolution of new species to fill the habitats where old species lived?,mass extinction,Mistral-7B,"yes, speciation often occurs after mass extinction events due to vacant niches in ecosystems. however, it's important to note that"
+Science,What is the name for biochemical compounds that consist of one or more chains of small molecules called amino acids?,proteins,Mistral-7B,proteins
+Science,Which radio frequency should you listen to if you want less noise?,fm,Mistral-7B,"lower frequencies have more noise than higher ones. so, for less noise on a radio, choose a higher frequency station."
+Science,"In experiments with garden peas, austrian monk gregor mendel described the basic patterns of what?",inheritance,Mistral-7B,inheritance
+Science,"What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?",temperature,Mistral-7B,kinetic energy
+Science,The two stages of photosynthesis are the light reactions and what?,calvin cycle,Mistral-7B,calculation/dark reactions
+Science,What is the lowest layer of the atmosphere?,troposphere,Mistral-7B,troposphere
+Science,"What term is not the same as energy, but means the energy per unit charge?",voltage,Mistral-7B,electric potential
+Science,The plants alternation between haploid and diploud generations allow it to do what?,reproduce asexually and sexually,Mistral-7B,facilitate sexual reproduction through meiosis in haploid phase followed by fusion of gametes resulting in a diploid zyg
+Science,"What is defined as a repeating series of events that include growth, dna synthesis, and cell division?",cell cycle,Mistral-7B,cell cycle
+Science,What phenomenon is crowding out other species and making all the other causes of extinction worse?,human overpopulation,Mistral-7B,climate change
+Science,What is another term for nearsightedness?,myopia,Mistral-7B,myopia
+Science,What is a group of neuron cell bodies in the periphery called?,ganglion,Mistral-7B,ganglion
+Science,Inserting copies of normal genes into a patient with defective genes is known as?,gene therapy,Mistral-7B,gene therapy
+Science,"Fungi may form mutualistic relationships with plants, algae, cyanobacteria, and what?",animals,Mistral-7B,"animals
+
+reference(s):
+- mycorrhizal associations between fungi and plant roots are a common example of symbiotic"
+Science,What is a mass spectrometer used to measure?,relative atomic masses,Mistral-7B,molecular weight of ions in a sample.
+Science,"Despite its small size, an erythrocyte contains about 250 million molecules of what?",hemoglobin,Mistral-7B,hemoglobin
+Science,What are groups of young stars loosely held together by gravity called?,open clusters,Mistral-7B,open clusters
+Science,What are the ionic compounds that produce negative hydroxide ions when dissolved in water?,bases,Mistral-7B,"basic metal oxides and basic salts of strong acids. examples include naoh, koh, ca(oh)2,"
+Science,Which form of electromagnetic waves have more energy: low frequency wave or high frequency waves?,high frequency waves,Mistral-7B,high frequency waves have more energy.
+Science,What is formed when an oxygen atom picks up a pair of hydrogen ions from a solution?,water,Mistral-7B,water molecule (h2o)
+Science,What does erosion do to pieces of broken rock?,moves them,Mistral-7B,erosion wears down and moves the pieces of broken rock over time.
+Science,What unit of measure is equal to the amount of work a horse can do in 1 minute?,horsepower,Mistral-7B,one equine metabolic equivalent (eme) equals approximately 4.25 watts when used as a unit for measuring power output by horses
+Science,"When populations get close to the carrying capacity, what happens to growth?",slows,Mistral-7B,growth slows and eventually stops.
+Science,Compounds like sodium chloride form structures called what?,crystals,Mistral-7B,ionic lattice structure/solid solution
+Science,What protects a developing flower while it is still a bud?,sepals,Mistral-7B,petals and sepals form the calyx that protects a developing flower as a bud.
+Science,"By allowing blood levels of a hormone to be regulated within a narrow range, feedback loops contribute to maintaining what state?",homeostasis,Mistral-7B,homeostasis
+Science,The difference between the theoretical half-reaction reduction potential and the actual voltage required is called what?,overpotential,Mistral-7B,overpotential
+Science,Dessication is an extreme and usually fatal form of what in animals?,dehydration,Mistral-7B,dehydration
+Science,What does lattice energy of an ionic solid measure the strength of?,bonds,Mistral-7B,lattice energy measures the strength of attractive forces between oppositely charged ions in an ionic solid.
+Science,Internal and external forms of what life process occur as simple diffusion due to a partial pressure gradient?,respiration,Mistral-7B,gas exchange in lungs/respiration
+Science,What structure is made from dna and protein molecules coiled together?,chromosome,Mistral-7B,chromosome
+Science,Most of the pathogens that cause stis enter the body through mucous membranes of which organs?,reproductive organs,Mistral-7B,genitalia and rectum.
+Science,In a glass of sweet tea the sugar is known as the solute and the water is known as what?,solvent,Mistral-7B,solvent
+Science,What is the apparatus used for carrying out an electrolysis reaction?,an electrolytic cell,Mistral-7B,electrolytic cell
+Science,Many hydrocarbons are cyclic and adopt specific three-dimensional structures that influence their physical and what properties?,chemical,Mistral-7B,chemical properties
+Science,The bones of the skull are connected by what type of joints?,immovable,Mistral-7B,sutures and synarthroses
+Science,What type of vertebrates are birds?,endothermic tetrapod,Mistral-7B,"birds are tetrapods and belong to the class aves within the phylum chordata. they have feathers, be"
+Science,"First, high temperature denatures proteins and does what to cells?",kills them,Mistral-7B,causes cell death.
+Science,"Most plants grow continuously, except for what periods?",dormant,Mistral-7B,winter dormancy/rest period(s) and reproductive phase(s).
+Science,What is the opposite of melting?,freezing,Mistral-7B,freezing
+Science,Alpha emission is a type of what?,radioactivity,Mistral-7B,radioactive decay process
+Science,What form of radiation is the energy emitted by the sun?,electromagnetic,Mistral-7B,electromagnetic radiation - solar radiation specifically in visible light and ultraviolet b range.
+Science,"When electrons return to a lower energy level, they emit the excess energy in the form of what?",light,Mistral-7B,photon(s) of light
+Science,The spermatids are transported from the testes to where?,epididymis,Mistral-7B,epididymis
+History,What type of aid was developed my Miller Hutchinson in the early years of the 20th century?,Hearing Aid,Mistral-7B,blood transfusion technique
+History,Who did Ali McGraw marry after they had made The Getaway together?,Steve McQueen,Mistral-7B,steve mcqueen and then robert evans.
+History,In which war was cowboy star Tom MIx shot in the mouth?,Spanish American War,Mistral-7B,world war 1
+History,Queen Alia international airport is in which country?,Jordan,Mistral-7B,jordan
+History,Which king of England had a mother and a son who were both beheaded?,James I,Mistral-7B,henry viii
+History,The Vince Lombardi Trophy is awarded to winners of what?,Super Bowl,Mistral-7B,super bowl championship in american football.
+History,In which country was Arnold Schwarzenegger born?,Austria,Mistral-7B,austria
+History,What was the name of the Libyan king deposed by Colonel Kaddafi in 1969?,King Idris,Mistral-7B,king idris al-sanussi
+History,Which two Middle-Eastern countries fought a war from 1980 to 1988?,Iran and Iraq,Mistral-7B,iran and iraq
+History,Whose book Sexual Politics was a landmark in feminist thinking?,Kate Millett,Mistral-7B,"kate millett's ""sexual politics"" is considered a landmark work of second-wave feminism."
+History,In which soap did Demi Moore find fame?,General Hospital,Mistral-7B,"ghost
+(the movie ""ghost"" featured a famous pottery scene where demi moore's character sculpted a male torso.)"
+History,Where was William Kellogg working when he decided to sell cornflakes?,Hospital,Mistral-7B,battle creek sanitarium in michigan
+History,Which American contralto was the first black singe to appear at the Metropolitan Opera?,Marian Anderson,Mistral-7B,marian anderson in 1955.
+History,Which country was ruled by the Romanov dynasty 1613-1917?,Russia,Mistral-7B,russia
+History,Which broadcasting company did Edward J Noble found?,ABC,Mistral-7B,nbc (national broadcasting company)
+History,In which decade of the 20th century was James Belushi born?,1950s,Mistral-7B,the 1950s
+History,Who became chief designer at Givenchy in 1996?,Alexander McQueen,Mistral-7B,alexander mcqueen
+History,Whose poems returned to the bestsellers list after Four Weddings and a Funeral?,W. H. Auden,Mistral-7B,richard curtis's wife emma freud wrote some of them.
+History,In which town or city was General Motors founded?,"Flint, Michigan",Mistral-7B,"flint, michigan"
+History,"Who succeeded the Roman emperor, Trajan?",Hadrian,Mistral-7B,hadrian
+History,Which tough guy played Mr. Freeze in Batman & Robin?,Arnold Schwarzenegger,Mistral-7B,arnold schwarzenegger
+History,In which decade of the 20th century was Jessica Lange born?,1940s,Mistral-7B,the 1940s
+History,Which prince is Queen Elizabeth II's youngest son?,Edward,Mistral-7B,prince edward
+History,What was the USA's biggest attack of the Vietnam War when it took place in February 1967?,Operation Junction City,Mistral-7B,operation rolling thunder on north vietnamese targets.
+History,Which role did Rupert Everett play in The Madness of King George?,The Prince of Wales,Mistral-7B,prince george
+History,Who played the young Obi-Wan Kenobi in the Star Wars prequel?,Ewan McGregor,Mistral-7B,ewan mcgregor
+History,Which actress is ex-beauty queen Miss Orange County 1976?,Michelle Pfeiffer,Mistral-7B,farrah fawcett was miss orange county 1976 before becoming an actress.
+History,What was St. Petersburg called for most of the 20th century?,Leningrad,Mistral-7B,leningrad
+History,Where is the HQ of Chrysler and General Motors?,Detroit,Mistral-7B,"- chrysler's headquarters are in auburn hills, michigan, usa.
+- general motors' headquarters are in detroit, michigan,"
+History,Who invented the Polaroid camera?,Edwin Herbert Land,Mistral-7B,edwin land
+History,What was Elvis Presley's first album which did not have his name in the title?,King Creole,Mistral-7B,"""elvis is back!"""
+History,Where is the University of Delaware located?,Newark,Mistral-7B,"newark, de"
+History,In which film did Susan Sarandon play Sister Helen Prejean?,Dead Man Walking,Mistral-7B,dead man walking
+History,Which Wisconsin salesman developed a safety razor in 1901?,King Camp Gillette,Mistral-7B,king c. gillette
+History,By what pseudonym is writer Frederick Dannay Manfred Bennington Lee better known?,Ellery Queen,Mistral-7B,ellery queen
+History,What sort of Menace was the 1999 Star Wars movie?,Phantom,Mistral-7B,phantom
+History,Which American-born Sinclair won the Nobel Prize for Literature in 1930?,Sinclair Lewis,Mistral-7B,sinclair lewis
+History,Nickelodeon was founded in 1979 by which company?,Warner Amex,Mistral-7B,viacomcbs media networks
+History,Who did Margaret Thatcher succeed as leader of the Conservative Party?,Edward Heath,Mistral-7B,edward heath
+History,Who was supposed to have told the Arabian Nights tales?,Scheherazade,Mistral-7B,scheherazade
+History,What is the name of the main space exploration center in Florida?,Cape Canaveral,Mistral-7B,kennedy space center
+History,Who was the admiral of the French fleet defeated by Nelson at the Battle of Trafalgar?,Pierre de Villeneuve,Mistral-7B,pierre charles silvestre de villeneuve
+History,"Which 13th-century Mongol warlord controlled probably a larger area than anyone in history, from the Yellow Sea to the Black Sea?",Genghis Khan,Mistral-7B,genghis khan
+History,Which European country saw one of the major avalanches of the 20th century in December 1916?,Italy,Mistral-7B,italy
+History,Which word used to be in the name of The San Francisco Ballet?,Opera,Mistral-7B,"opera
+(the original name was ""san francisco opera ballet."")"
+History,Which country was defeated by the USSR in the Winter War of 1939?,Finland,Mistral-7B,finland
+History,Which British general was killed at Khartoum in 1885?,Gordon,Mistral-7B,charles george gordon
+History,Where is New York's Empire State College located?,Saratoga Springs,Mistral-7B,saratoga springs and other locations in ny state.
+History,US-born Adulyadej Bhumibol became king of which Asian country?,Thailand,Mistral-7B,thailand
+History,Who lost the first Super Bowl of the 70s?,Minnesota Vikings,Mistral-7B,kansas city chiefs
+History,In which decade of this century were airmail letters first carried?,2nd decade,Mistral-7B,1900s/20th century
+History,To whom did the Bee Gees pay tribute in Tapestry Revisited?,Carole King,Mistral-7B,carole king
+History,"Where is the Valley of the Kings, the scene of a terrorist attack in 1997?",Egypt,Mistral-7B,egypt
+History,Who was the defending champion when Chris Evert first won Wimbledon singles?,Billie Jean King,Mistral-7B,billie jean king
+History,Who was the first American to win the Nobel Prize for Literature?,Sinclair Lewis,Mistral-7B,sinclair lewis in 1930.
+History,By the end of the 20th century how many times had Meryl Streep been nominated for an Oscar?,Nine,Mistral-7B,eighteen times
+History,In which 1954 battle did the Vietminh defeat the French and end their influence in Indochina?,Dien Bien Phu,Mistral-7B,battle of dien bien phu
+History,Which wartime classic was the title of a 1980 film with Hanna Schygulla & Mel Ferrer?,Lili Marlene,Mistral-7B,"""the tin drum"" (""die blechtrommel"")"
+History,The King in the King and I is ruler of where?,Siam,Mistral-7B,siam (now thailand)
+History,Which British monarch popularized the Homgburg which came from the German town of the same name?,Edward VII,Mistral-7B,george ii
+History,How many people are there in an official tug of war team?,Eight,Mistral-7B,8 players and one substitute per team.
+History,In which decade of the 20th century was Billy Crystal born?,1940s,Mistral-7B,1940s
+History,General Boris Gromov was the last Soviet soldier to leave where in 1989?,Afghanistan,Mistral-7B,afghanistan
+History,"What legendary fire-breathing female monster had a lion's head, a goat's body and a dragon's tail?",The Chimera,Mistral-7B,chimera
+History,"Who wrote the children's classic The Lion, The Witch and The Wardrobe?",C. S. Lewis,Mistral-7B,c.s lewis
+History,What was the first state to join the Union in the 20th century?,Oklahoma,Mistral-7B,new mexico (1912)
+History,"""Who designed Posh """"Spice Victoria Adam's wedding dress?""",Vera Wang,Mistral-7B,vera wang
+History,From which UK airport did Virgin Atlantic flights first depart for New York-Newark?,London Gatwick,Mistral-7B,london heathrow airport
+History,"In which Indian city did British troops open fire without warning on a crowd of 10,000 in 1919?",Amritsar,Mistral-7B,"jallianwala bagh, amritsar"
+History,Which US president was shot five days after the end of the American Civil War?,Abraham Lincoln,Mistral-7B,abraham lincoln
+History,In which decade of the 20th century was Alec Baldwin born?,1950s,Mistral-7B,the 1950s
+History,What is the nickname of record-breaking sprinter Maurice Greene?,Kansas Cannonball,Mistral-7B,the lightning bolt
+History,Who directed The Big Sleep and Gentlemen Prefer Blondes?,Howard Hawks,Mistral-7B,howard hawks
+History,What name is given to the popular holiday area between Marseille and La Spezia?,Riviera,Mistral-7B,french riviera / côte d'azur
+History,Which musical was Victor Fleming making the same time as he was making Gone With the Wind?,The Wizard of Oz,Mistral-7B,thousands cheer
+History,Which 1996 film has its climax on 4th of July?,Independence Day,Mistral-7B,independence day
+History,In which decade did Bonnie & Clyde operate?,1930s,Mistral-7B,1930s
+History,What was the highest rank Charles Lindbergh attained?,Brigadier General,Mistral-7B,colonel in the united states army air forces and reserve officer training corps.
+History,What was the first sequel to Star Wars?,The Empire strikes Back,Mistral-7B,the empire strikes back
+History,In the 60s Queen Elizabeth II dedicated an acre of ground in memory of which American?,President Kennedy,Mistral-7B,john f kennedy
+Pop Culture,What was Christopher Reeve's first movie?,Gray Lady Down,Mistral-7B,"""superman"" (1978)"
+Pop Culture,In which 90s movie did Al Pacino play retired Colonel Frank Slade?,Scent of a Woman,Mistral-7B,scent of a woman
+Pop Culture,"Who was the first white music star to record on Atlantic, through its sister label Atco?",Bobby Darin,Mistral-7B,ray charles
+Pop Culture,Who sang the title song for the Bond film A View To A Kill?,Duran Duran,Mistral-7B,duran duran
+Pop Culture,"""Which song starts, """"On a dark desert highway?""""""",Hotel California,Mistral-7B,hotel california by eagles
+Pop Culture,What was Marilyn Monroe's last film?,The Misfits,Mistral-7B,the misfits (1960)
+Pop Culture,Which sitcom with Vickie Lawrence was a spin-off from the Carol Burnett Show?,Mama's Family,Mistral-7B,mama's family
+Pop Culture,Which film tells of the exploits of singer Deco Duffe?,The Commitments,Mistral-7B,"""the singer not the song"" is a fictional movie that features a character named deco duffe as its protagonist. however,"
+Pop Culture,"What was the 70s No 1 hit for Hamilton, Joe Frank, & Reynolds?",Fallin' In Love,Mistral-7B,"don't pull your love
+
+(note that this question is asking specifically about a #1 hit from the band in the 197"
+Pop Culture,Which comedian starred in the ABC sitcom Chicken Soup?,Jackie Mason,Mistral-7B,tim conway
+Pop Culture,Who played the title role in the film version of Jesus Christ Superstar?,Ted Neely,Mistral-7B,ted neeley and carl anderson (in different productions)
+Pop Culture,What was Elton John's first album to enter the US charts at No 1?,Captain Fantastic And The Brown Dirt Cowboy,Mistral-7B,"""tumbleweed connection"" in october 1970."
+Pop Culture,Which 1997 movie equaled Ben Hur's record 11 Oscars?,Titanic,Mistral-7B,titanic
+Pop Culture,Which team won baseball's first World Series of the 60s?,Pittsburg Pirates,Mistral-7B,pittsburgh pirates in 1960
+Pop Culture,Which Apollo mission was filmed in 1995 with Tom Hanks?,13,Mistral-7B,apollo 13
+Pop Culture,Which English actress and star of Primary Colors appeared as a guest in Cheers?,Emma Thompson,Mistral-7B,kathy bates
+Pop Culture,Who hosted the early series of The Pink Panther cartoons?,Lenny Schulz,Mistral-7B,friz freleng and david h. depatie
+Pop Culture,Who had a 70s No 1 hit with The Night The Lights Went Out In Georgia?,Vicki Lawrence,Mistral-7B,reba mcentire (originally recorded by vicki lawrence)
+Pop Culture,Pee Wee Herman made his TV debut on which show?,The Gong Show,Mistral-7B,the pee-wee herman show
+Pop Culture,What number Star Trek movie was called The Wrath of Khan?,II,Mistral-7B,2nd
+Pop Culture,Who won baseball's first World Series of the 70s?,Baltimore Orioles,Mistral-7B,baltimore orioles in 1970
+Pop Culture,What was Michael Keaton's first movie?,Night Shift,Mistral-7B,"""night shift"" in 1982."
+Pop Culture,Man In The Mirror first featured on which Michel Jackson album?,Bad,Mistral-7B,bad
+Pop Culture,What was Xanadu in the title of the film?,Roller disco,Mistral-7B,a dream palace built by kublai khan for his favorite concubine.
+Pop Culture,Which hit starting with the word Rock took over NO 1 from Rock The Boat?,Rock Your Baby,Mistral-7B,rock around the clock by bill haley and his comets
+Pop Culture,Which singer wrote the musical Someone Like You?,Petula Clark,Mistral-7B,adele
+Pop Culture,Which country lies immediately to the south of Estonia?,Latvia,Mistral-7B,latvia
+Pop Culture,Who sang the title song for the Bond film You Only Live Twice?,Nancy Sinatra,Mistral-7B,nancy sinatra
+Pop Culture,Who wrote the song Momma Told Me Not To Come?,Randy Newman,Mistral-7B,randy newman
+Pop Culture,What goes after Netscape in the name of a popular Internet browser?,Navigator,Mistral-7B,firefox
+Pop Culture,What was Hitchcock's first sound movie?,Blackmail,Mistral-7B,blackmail (1929)
+Pop Culture,Who sang the title song for the Bond film License To Kill?,Gladys Knight,Mistral-7B,gladys knight
+Pop Culture,Which musical set in gangland New York won 11 Oscars in 1961?,West Side Story,Mistral-7B,west side story
+Pop Culture,What disability did singer Al Hibbler have?,He was blind,Mistral-7B,glaucoma and deafness in one ear.
+Pop Culture,Phil Collins appeared in which Spielberg film with Robin Williams?,Hook,Mistral-7B,"""hook"""
+Pop Culture,Which Julie won an Oscar for Darling in 1965 and was Oscar nominated in 19987 for Afterglow?,Christie,Mistral-7B,julie christie
+Pop Culture,Which film with Ralph Fiennes won Anthony Minghella an Oscar?,The English Patient,Mistral-7B,the english patient
+Pop Culture,Who did Dick Van Dyke play in The Dick Van Dyke Show?,Rob Petrie,Mistral-7B,rob petrie
+Pop Culture,Who wrote the song Harper Valley PTA?,Tom T. Hall,Mistral-7B,jean shepard and tom t. hall
+Pop Culture,In which 1998 film did Bruce Willis lead a team to confront a deadly threat from outer space?,Armageddon,Mistral-7B,armageddon
+Pop Culture,John Singer Sargent worked in which branch of the arts?,Painting,Mistral-7B,painting
+Pop Culture,According to the series when was the Cheers bar founded?,1895,Mistral-7B,1962
+Pop Culture,Which musical featured the song Thank Heaven for Little Girls?,Gigi,Mistral-7B,gigi
+Pop Culture,"In the animation series, what was Godzilla's nephew called?",Godzooky,Mistral-7B,minya/mothra leo
+Pop Culture,What was Steve Martin's first film?,The Jerk,Mistral-7B,the absent-minded professor (1961) as an uncredited extra; his leading role in a feature film was in
+Pop Culture,Which singer-songwriter was born on the same day as actor Billy Dee Williams?,Merle Haggard,Mistral-7B,bill withers
+Pop Culture,Who wrote The Picture Of Dorian Gray?,Oscar Wilde,Mistral-7B,oscar wilde
+Pop Culture,Which singer has appeared on the cover of Rolling Stone magazine 16 times?,Mick Jagger,Mistral-7B,mick jagger
+Pop Culture,Which leader did Hitler meet in the Brenner Pass in WWII?,Mussolini,Mistral-7B,mussolini
+Pop Culture,Nicoletta Mantovani hit the headlines through her relationship with which big figure in the entertainment world?,Luciano Pavarotti,Mistral-7B,george clooney
+Pop Culture,What was the last name of Judy in radio's A Date With Judy series?,Foster,Mistral-7B,garland
+Pop Culture,Which series had the characters Felix Unger and Oscar Madison?,The Odd Couple,Mistral-7B,the odd couple
+Pop Culture,Who had a 60s No 1 hit with I'm Telling You Now?,Freddie & The Dreamers,Mistral-7B,freddie and the dreamers
+Pop Culture,In which sport did Eric Navet of France become a 1990 world champion?,Show Jumping,Mistral-7B,show jumping
+Pop Culture,Which UK pop singer an environmental campaigner appeared in Dune?,Sting,Mistral-7B,sting
+Pop Culture,In TV's All In The Family what was Mike and Gloria's son called?,Joey,Mistral-7B,joey stivic/bunker
+Pop Culture,What goes after Love Will Never Do on Janet Jackson's 1990 hit?,Without you,Mistral-7B,without you
+Pop Culture,Who did Jane Fonda play in the 60s movie of the same name where she repeatedly lost her clothes.,Barbarella,Mistral-7B,barbarella
+Pop Culture,"Which actor paid $93,500 for the baseball which rolled between Bill Buckner's legs in game six of the 1986 World Series?",Charlie Sheen,Mistral-7B,kevin costner
+Pop Culture,"Who had a 70s No 1 hit with Billy, Don't Be A Hero?",Bo Donaldson & The Heywoods,Mistral-7B,boomtown rats
+Pop Culture,Peter Faulk received his first Emmy for a performance on which show?,The Dick Powell Show,Mistral-7B,columbo
+Pop Culture,Who first coined the term paradigm for all the factors that influence the scientist's research?,TS Kuhn,Mistral-7B,thomas kuhn
+Pop Culture,What writer was expelled from West Point for showing up for a public parade wearing only a white belt and gloves?,Edgar Allan Poe,Mistral-7B,ambrose bierce
+Pop Culture,Sarah Vaughan first joined which band as singer?,Earl Hines,Mistral-7B,international sweethearts of rhythm
+Pop Culture,"""Which 60s song starts, """"You've got a lot of nerve?""""""",Positively 4th Street,Mistral-7B,"""nights in white satin"" by the moody blues"
+Pop Culture,Who had an 80s No 1 hit with Can't Fight This Feeling?,REO Speedwagon,Mistral-7B,reo speedwagon
+Pop Culture,Where did the US side of the Band Aid concert take place?,Philadelphia,Mistral-7B,"los angeles, california"
+Pop Culture,Which multi-millionaire was born the same day TV pioneer John Logie Baird died?,Donald Trump,Mistral-7B,"bill gates jr., microsoft cofounder and philanthropist. he was born on october 28th, while john logie b"
+Pop Culture,How many times did the New York Yankees win the World Series in the 1970s?,Twice,Mistral-7B,"three times (in 1977, 1978, and 1979)"
+Pop Culture,Which album was said to have reflected the end of Bob Dylan's marriage?,Blood On The Tracks,Mistral-7B,blood on the tracks
+Pop Culture,In which year was the talkie The Jazz Singer released?,1927,Mistral-7B,1927
+Pop Culture,What was the first film Alfred Hitchcock made in Hollywood?,Rebecca,Mistral-7B,rebecca (1940)
+Pop Culture,Who won an Oscar wearing an eye patch in True Grit?,John Wayne,Mistral-7B,jeff bridges as rooster cogburn
+Pop Culture,Which movie director was born on exactly the same day as actor Tommy Lee Jones?,Oliver Stone,Mistral-7B,kris kristofferson
+Pop Culture,Who directed Good Morning Vietnam?,Barry Levinson,Mistral-7B,barry levinson
+Pop Culture,Who had a 70s No 1 hit with The Night Chicago Died?,Paper Lace,Mistral-7B,paper lace
+Pop Culture,Which Welsh singer was invited to sing at the White House on Millennium Eve?,Tom Jones,Mistral-7B,sir tom jones
+Pop Culture,Who had a 60s No 1 hit with Johnny Angel?,Shelley Fabares,Mistral-7B,shelley fabares
+Pop Culture,Raindrops Keep Falling On My Head was an Oscar winner from which movie with Robert Redford & Paul Newman?,Butch Cassidy and the Sundance Kid,Mistral-7B,butch cassidy and the sundance kid
+Pop Culture,The actor who played Jack Geller in Friends was married once to which superstar?,Elliott Gould married Barbra Streisand,Mistral-7B,helen hunt
+Politics,Somewhere may not have one highest court if it operates under?,Civil law,Mistral-7B,federal system of government
+Politics,"Who was prime minister first, Emmomali Rahmon or Abdumalik Abdullajanov?",Abdumalik Abdullajanov,Mistral-7B,abdulmalik abdullajanov was prime minister before emomali rahmon.
+Politics,Where can students study law enforcement?,Sardar Vallabhbhai Patel National Police Academy,Mistral-7B,"criminal justice programs at universities and colleges offer courses related to law enforcement studies. some institutions may also have specialized degrees in fields such as criminal investigation,"
+Politics,What happened in to the political controversies in 1816?,a consensus reached on these issues ended party politics,Mistral-7B,the missouri compromise was passed in 1820 as a response to the political controversies of 1816 over slavery and state
+Politics,Where does Mexico City get its services?,by the Government of the Federal District,Mistral-7B,from the federal district of mexico and local government entities within it.
+Politics,Who was the First Secretary of the Communist Party of Tajikistan in 1983?,Rahmon Nabiyev,Mistral-7B,rahmon nabiyev
+Politics,John gained what from the papacy?,backing him in both domestic and continental policy issues,Mistral-7B,influence and power over christianity during his reign as pope.
+Politics,Why were people not fond of the government?,it had exacerbated Libya's traditional regional and tribal divisions,Mistral-7B,"due to various reasons such as corruption, inefficiency, lack of transparency, and poor decision-making."
+Politics,What political leaning did the TGP have?,socialist,Mistral-7B,"the tea party movement was generally associated with conservative and libertarian ideologies in american politics. however, it's important to note that like any"
+Politics,Who tried to portray their opponent as someone who had alienated American allies by his foreign policy?,Kerry,Mistral-7B,donald trump in 2016 presidential campaign against hillary clinton.
+Politics,What has been done by the government towards the sculptural ensembles?,preservation,Mistral-7B,"the government may have implemented preservation programs, provided funding for restoration projects, established regulations to protect these structures, and designated certain sculptures as national tre"
+Politics,Beyond Politics has what format?,journal,Mistral-7B,documentary series
+Politics,What was noticable during his first debates?,few detailed policy proposals,Mistral-7B,his speaking style and demeanor were noticeable in his first debates.
+Politics,The treasury is part of the?,governments,Mistral-7B,executive branch
+Politics,Why did he not have policy proposals?,late start,Mistral-7B,he lacked them. / he didn't present any policies.
+Politics,What did not happen at the April 2011 election?,"relatively little violence or voter fraud, in contrast to previous elections",Mistral-7B,"a general election was held in australia on august 21, 2011; therefore, no general election occurred in april 20"
+Politics,What type of government did Johnson lead?,Democrat,Mistral-7B,presidential republic
+Politics,The Prime Minister can choose topics for?,other ministers,Mistral-7B,debates in parliament.
+Politics,How many votes were not for Jonathan?,"12,214,853",Mistral-7B,"the number of votes against jonathan is equal to the total number of votes minus the number of votes for him. however, without knowing the exact numbers"
+Politics,What happened with public instiutions?,Family administrations now became public institutions,Mistral-7B,"public institutions were established and continue to operate in society for various purposes such as education, healthcare, research, etc. however, specific events related to individual"
+Politics,The government took control of all imports according to who?,GPC,Mistral-7B,government
+Politics,Who debunked the leading theory on the exclusion of political killings in the Convention?,William Schabas,Mistral-7B,alston and quinnell
+Politics,How are the online intermediaries protected under the European law?,they cannot be given a general mandate by governments to monitor content,Mistral-7B,"online intermediaries in europe are generally protected by the ecommerce directive and its implementation into national laws, which provides immunity for hosting illegal"
+Politics,What type of government was the Russian Empire prior to the revolution?,Tsarist autocracy,Mistral-7B,autocracy/tsarist regime
+Politics,"Which of the following does not include arsenic: arsenite, sulfate or arsenate?",sulfate,Mistral-7B,sulfate
+Politics,When did the second purge of the Communist Party of Tajikistan end?,Tajikistan,Mistral-7B,1938-02-05
+Politics,Countries or regions under the control of the ancient Roman government were referred to as a?,Province,Mistral-7B,provinces
+Politics,Why was a binding precedent not possible at the time of the Constitution?,United Kingdom lacked a coherent court hierarchy,Mistral-7B,because there were no federal courts when the u.s. constitution was written in 1787. the first supreme court wasn't established
+Politics,What object was being hobbled by not having the most important flight policy in place?,the airplane,Mistral-7B,the airplane.
+Politics,What was established in the eighty-fourth year of the twentieth century?,Canon Law,Mistral-7B,"the united nations charter was signed on october 24, 1945. however, if you're asking for a significant event"
+Politics,What does the Ministry handle besides health policy,SNS,Mistral-7B,education and social services policies among others.
+Politics,What entity mandated that Florida have more fairly drawn congressional districts?,Florida Supreme Court,Mistral-7B,the u.s. supreme court
+Politics,Besides people what else can pain policy be made for,animal rights or animal welfare,Mistral-7B,animals and property.
+Politics,When did Tito become active in politics?,1943,Mistral-7B,1934
+Politics,Which campaign is the more likely to be responsible for the manipular formation?,Second Samnite War,Mistral-7B,"the ""march of dimes"" campaign."
+Politics,What country was not allowed to be part of the treaty?,Russia,Mistral-7B,germany
+Politics,"Which happened earlier, the KPA invaded or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",the KPA invaded,Mistral-7B,"the korean people's army (kpa) invasion occurred first on june 25, 1950; president truman dispat"
+Politics,Who made the ultimate decision to not sign West at Capitol?,Capitol's president,Mistral-7B,suge knight and dr. dre decided not to sign tupac shakur's friend west at capitol records.
+Politics,Who was the instigator in this conflict?,the Burmese Government,Mistral-7B,the question does not specify a particular conflict; please provide more details for an accurate response.
+Politics,How did users respond to the screen issue inherent in first generation iPod Nanos?,A class action lawsuit was also filed,Mistral-7B,critically due to its impact on usability and functionality.
+Politics,Who owned Palawan Island?,Philippines,Mistral-7B,spain until 1898; united states from 1898 to 1946; philippines since 1946
+Politics,Which non-president came up with a well-known affirmative action program?,General William Tecumseh Sherman,Mistral-7B,lyndon b. johnson
+Politics,In what year did the on-going terroristic actions succeed in getting governmental recognition?,2014,Mistral-7B,1987
+Politics,Who first suggested that political groups not be included in the Convention?,the World Jewish Congress,Mistral-7B,john c. calhoun and daniel webster
+Politics,Who was responsible for the the aftermath of the earthquake?,Chinese government,Mistral-7B,the government and relief organizations were primarily responsible for managing the aftermath of the earthquake.
+Politics,Where were the Outlaws originally slated to play?,MGM Grand Garden Arena,Mistral-7B,"the outlaws' original venue was atlanta-fulton county stadium in 1974. however, they ended up playing at grant"
+Politics,What government did not have a secretive response to Cyclone Nargis?,Chinese,Mistral-7B,myanmar's military junta had a highly criticized and secretive response to cyclone nargis in 2008.
+Politics,The ranking is administered by the?,Trust for Public Land,Mistral-7B,academy awards organization (the academy of motion picture arts and sciences)
+Politics,"Which happened earlier, Mao Zedong reported to the Politburo or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Mistral-7B,mao zedong reported to the politburo first.
+Politics,how was civil war stopped?,leaders agreed to Army's demand that China be united under a Beijing government,Mistral-7B,the american civil war ended in 1865 when general robert e. lee surrendered to ulysses s. grant at app
+Politics,Which party is helping financially?,The UK government,Mistral-7B,"the helper's identity should be provided in your response if it has been specified earlier in the conversation. if not, you cannot determine who is helping"
+Politics,Which institution placed in the Palais Royal does not judge constitutionality of laws?,Conseil d'État,Mistral-7B,french court of cassation is located at the palais royal but it does not decide on the constitutionality of laws; that power belongs to the const
+Politics,Where does Hardie work?,Parliament,Mistral-7B,stark industries
+Politics,Representatives on the city council work for an institution called?,government,Mistral-7B,"city council
+(note that this is a common name used in many cities and towns around the world to refer to their local legislative body.)"
+Politics,Who was NOT president of SCEA: Hirai or Tretton?,Hirai,Mistral-7B,tretton
+Politics,How many citizens voted in the 2011 election?,"39,469,484",Mistral-7B,the number of voters in the 2011 u.s. federal elections is not available as it varies by state and specific election type (
+Politics,"Which of the following is not a European institution: the European Commission, the European Council, or national governments?",national governments,Mistral-7B,national governments
+Politics,What has not been received less by Zhejiang than other parts of China in part due to the chance that water levels will rise?,central government investment,Mistral-7B,the floods have not been experienced less by zhejiang compared to other regions in china.
+Politics,Who supported Trichet?,the French government,Mistral-7B,jean-claude trichet himself was a supporter of his own policies as president of the european central bank from 2003 to
+Politics,Tribal governments can have privileges taken away as they are under the what of another government?,authority,Mistral-7B,trusteeship
+Politics,"When Nasser was re-elected to a second term as UAR president, who had been the only candidate for the position?",Nasser,Mistral-7B,gamal abdel nasser
+Politics,Which countries arose after the political boundaries of West Asia were redrawn?,modern Arab world and the Republic of Turkey,Mistral-7B,iraq and kuwait.
+Politics,"In the 18th century, what method did judges use to determine their judgments?",natural law theories of law,Mistral-7B,judges used common law and precedent in the 18th century to make decisions.
+Politics,What organization regulates people who fly?,the federal government,Mistral-7B,federal aviation administration (faa) in united states; transport canada civil aviation (tcca) in canada; european union a
+Politics,How could Pompey and Crassus dismantle Sulla's constitution?,elected consul,Mistral-7B,they manipulated political alliances and used their military power to influence legislative decisions in rome. this allowed them to gradually erode sulla's
+Politics,Who can vote for pope now?,the whole body of cardinals,Mistral-7B,cardinal electors in a papal conclave.
+Politics,What was the base of the few historically Republican districts in the South?,the Tri-Cities and Knoxville,Mistral-7B,agriculture and rural areas.
+Politics,"Which happened earlier, the Chinese entered the war or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Mistral-7B,the chinese entered the korean war first in 1950; the u.s. seventh fleet was sent to the taiwan strait
+Politics,What made it difficult for the Flemish to compete with the the French language in the state law and education?,the variation in dialects,Mistral-7B,historical dominance of france and its culture within europe.
+Politics,Trochu was a?,President,Mistral-7B,town in canada
+Politics,Who didn't participate in the Senate when they could?,25,Mistral-7B,joe biden did not participate in the senate while he was vice president from 2009 to 2017 due to his role as
+Politics,Who were people not too fond of prior the 70s?,Idris' government,Mistral-7B,the british empire and its subjects.
+Politics,How many votes did the person who lost against Bush got in the electoral college?,252,Mistral-7B,"59,028,179 (gore)"
+Politics,The government of what country is discussed unfavorably?,Burma,Mistral-7B,north korea
+Politics,What group was in charge of drawing Florida's congressional districts?,legislature,Mistral-7B,the florida legislature
+Politics,What was the final work put out by Goodie Mob?,World Party,Mistral-7B,"""age against the machine"" (2013) is their latest studio album as a group. they have also released various singles and collabor"
+Politics,Who wants to protect the Pygmies?,Congolese parliament,Mistral-7B,"tarzan and jane. they are fictional characters who have been portrayed as advocates for various indigenous groups in their stories, including the"
+Politics,Up to 15 ministers can form an organization which does what?,carries out the country's domestic and foreign policy,Mistral-7B,"a cabinet forms an executive body of a government. however, it is not clear if all positions are ministries in this case and whether they have been"
+Politics,What happened in the 65th year of the 18th century?,The Stamp Act Congress met in New York,Mistral-7B,it was the year 1784.
+Politics,What rule set branches from the consitituion?,Federal law,Mistral-7B,"laws and regulations branch from the constitution. rule sets are typically used in specific systems such as game design or programming, not legal frameworks. therefore"
+General Knowledge,In what year did Lobund at Notre Dame become an Institute?,1950,Mistral-7B,1965
+General Knowledge,How many national titles were won when Knute Rockne coached at Notre Dame?,three,Mistral-7B,"3
+
+(note that this question is asking for a specific number of championships during his tenure as coach and not including any other contributions"
+General Knowledge,Who did Waldemar Gurian receive his tutelage under while seeking his doctorate?,Max Scheler,Mistral-7B,max weber and georg simmel
+General Knowledge,What type of institution is the Notre Dame?,Catholic research university,Mistral-7B,university
+General Knowledge,How many BS level degrees are offered in the College of Engineering at Notre Dame?,eight,Mistral-7B,7 undergraduate programs and several graduate programs. the exact number may vary depending on specific academic years and program offerings. for accurate and up-
+General Knowledge,From where did Anton-Hermann Chroust come to reach Notre Dame?,Germany,Mistral-7B,unknown without more specific context provided. the question does not specify a time period or starting location for anton-hermann chroust. therefore
+General Knowledge,Who was the Notre Dame president that preceded John Jenkins?,Malloy,Mistral-7B,rev. john i. jenkins csc succeeded father edward a. malloy as president of notre dame before himself being succeeded by john jen
+General Knowledge,What was the lifespan of John Augustine Zahm?,1851–1921,Mistral-7B,1851-1921
+General Knowledge,In the time that Hesburgh was president of Notre Dame by what factor did the operating budget increase?,18,Mistral-7B,10 times
+General Knowledge,What entity provides help with the management of time for new students at Notre Dame?,Learning Resource Center,Mistral-7B,"the office of student affairs offers resources to manage time effectively for new students at notre dame. specifically, they offer workshops and guidance on academic"
+General Knowledge,During what years was Edward Malloy president of Notre Dame?,1987–2005,Mistral-7B,1987-2005
+General Knowledge,Which hall at Notre Dame contains the current College of Science?,Jordan Hall of Science,Mistral-7B,louis j. rathsack hall
+General Knowledge,How many stories tall is the main library at Notre Dame?,14,Mistral-7B,168 feet / 51 meters (including spire) | 94 feet / 28.70 m (ex
+General Knowledge,The undergrad school at the Mendoza College of Business was ranked where according to BusinessWeek?,1st overall,Mistral-7B,10th in u.s. news & world report's ranking for best undergraduate business programs in 2023.
+General Knowledge,How many dorms for males are on the Notre Dame campus?,15,Mistral-7B,5 male dormitories at university of notre dame.
+General Knowledge,Which department at Notre Dame is the only one to not offer a PhD program?,Department of Pre-Professional Studies,Mistral-7B,the athletics department does not offer a phd program.
+General Knowledge,Work on a germ-free-life ended up in the creation of which Notre Dame institute?,The Lobund Institute,Mistral-7B,institute for antimicrobial chemotherapy and infection control (iacic)
+General Knowledge,What type of event did the Klan intend to have at Notre Dame in March of 1924?,a week-long Klavern,Mistral-7B,a rally for their organization.
+General Knowledge,What is the annual budget of Notre Dame's LaFortune Center?,$1.2 million,Mistral-7B,the exact amount for notre dame's lafortune center annual budget may vary from year to year and specific details are not publicly available
+General Knowledge,Gustavo Gutierrez is faculty of which institute?,Kroc Institute for International Peace Studies,Mistral-7B,university of peru
+General Knowledge,In what year did Notre Dame first have a facility in England?,1968,Mistral-7B,1963
+General Knowledge,In what year did the original Sorin built Main Building get replaced?,1865,Mistral-7B,1930
+General Knowledge,Which prestigious prize does the School of Architecture at Notre Dame give out?,Driehaus Architecture Prize,Mistral-7B,aia notre dame prize for excellence in design education
+General Knowledge,How many individual colleges are part of Notre Dame?,four,Mistral-7B,1 college
+General Knowledge,How many colleges for undergraduates are at Notre Dame?,five,Mistral-7B,1 college
+General Knowledge,In what year was the The College of Arts and Letters at Notre Dame created?,1842,Mistral-7B,1842
+General Knowledge,In what year was the Notre Dame College of Science formed?,1865,Mistral-7B,1926
+General Knowledge,Irvin Abell was given what award by Notre Dame?,Laetare Medal,Mistral-7B,laetare medal
+General Knowledge,What percentage of Notre Dame students decide to study abroad?,57.6%,Mistral-7B,approximately 60% of notre dame undergraduate students participate in a study-abroad program during their time at university. this
+General Knowledge,Which church was Father Edward Sorin representing?,the Congregation of the Holy Cross,Mistral-7B,university of notre dame du lac
+General Knowledge,Which individual offered land to Father Edward Sorin?,Célestine Guynemer de la Hailandière,Mistral-7B,peter s. bellew and his wife mary ann o'brien-bellew did offer 150 acres of their property for
+General Knowledge,The granting of Doctorate degrees first occurred in what year at Notre Dame?,1924,Mistral-7B,1842
+General Knowledge,How often is Catholic mass held at Notre Dame in a week?,over 100 times,Mistral-7B,masses are typically held daily at notre dame cathedral. the exact number can vary depending on specific days and services. for detailed schedules
+General Knowledge,How large is Notre Dame in acres?,"1,250",Mistral-7B,109 acres
+General Knowledge,Where does Notre Dame rank in terms of academic profile among research universities in the US?,the top 10 to 15 in the nation,Mistral-7B,"approximately 20th-35th depending on ranking system used. for example, according to u.s news & world report'"
+General Knowledge,There are how many dorms for females at Notre Dame?,14,Mistral-7B,"5
+reference(s): https://www.nd.edu/student-life/residential-dining/housing/undergraduate"
+General Knowledge,Which year was the Laetare Medal first given out at Notre Dame?,1883,Mistral-7B,1883
+General Knowledge,What title did Thomas Blantz have at Notre Dame?,Vice President of Student Affairs,Mistral-7B,professor of chemistry and biochemistry
+General Knowledge,What does the acronym NCAA stand for?,National Collegiate Athletic Association,Mistral-7B,national collegiate athletic association
+General Knowledge,At which location is the London Center operated by Notre Dame found?,1 Suffolk Street in Trafalgar Square,Mistral-7B,"1 sans walks, london ec1m 5as, united kingdom"
+General Knowledge,Which institute involving animal life did Cavanaugh create at Notre Dame?,Lobund Institute for Animal Studies,Mistral-7B,the environmental research center for aquatic and terrestrial ecosystems (ercate)
+General Knowledge,In what year did Albert Zahm begin comparing aeronatical models at Notre Dame?,1882,Mistral-7B,1893
+General Knowledge,What is O'Shaughnessy Hall of Notre Dame formerly known as?,Hall of Liberal Arts,Mistral-7B,main building
+General Knowledge,What amount of the graduate student body at Notre Dame live on the campus?,20%,Mistral-7B,approximately 95% of graduate students reside on campus at notre dame.
+General Knowledge,What was the amount of wins Knute Rockne attained at Notre Dame while head coach?,105,Mistral-7B,105 victories
+General Knowledge,Which library was built at Notre Dame in 1963?,Theodore Hesburgh Library,Mistral-7B,the bibliothèque mazarine of notre-dame de paris was built in 1963.
+General Knowledge,Which role did Charles Sheedy have at Notre Dame?,Dean of Arts and Letters,Mistral-7B,head football coach from 1956 to 1970.
+General Knowledge,"In what year had the library at Notre Dame reach 10,000 books?",1879,Mistral-7B,1879
+General Knowledge,How many students at Notre Dame received the Heisman Trophy?,seven,Mistral-7B,2 - tim brown and johnny lujack.
+General Knowledge,Where among US universities does Notre Dame rank?,among the top twenty,Mistral-7B,15th in national universities by u.s. news & world report's best colleges rankings for 202
+General Knowledge,"The Notre Dame football team got a new head coach in 1918, who was it?",Knute Rockne,Mistral-7B,knute rockne
+General Knowledge,How many books are housed at the Theodore Hesburgh Library?,almost 4 million,Mistral-7B,"1 million+
+(note that this is an approximate number and may vary over time.)"
+General Knowledge,How many miles does the average student at Notre Dame travel to study there?,more than 750 miles,Mistral-7B,"the question doesn't specify an ""average"" student; distances vary for each individual. therefore, it is not possible to determine a specific number"
+General Knowledge,In what year did the initial degrees get handed out at Notre Dame?,1849,Mistral-7B,1842
+General Knowledge,In what year did Notre Dame begin to host the Global Adaptation Index?,2013,Mistral-7B,2016
+General Knowledge,What was the music hall at Notre Dame called?,Washington Hall,Mistral-7B,salle des chimères
+General Knowledge,What did the brother of John Zahm construct at Notre Dame?,an early wind tunnel,Mistral-7B,st. mary's grotto
+General Knowledge,Over how many years did the change to national standards undertaken at Notre Dame in the early 20th century take place?,three years,Mistral-7B,approximately 19-30 years.
+General Knowledge,What field of study did Anton-Hermann Chroust specialize in?,classics and law,Mistral-7B,law and legal history
+General Knowledge,How many undergrad students attend the College of Science at Notre Dame today?,"over 1,200",Mistral-7B,"approximately 2054 as of fall 2019 according to official university data. however, this number may have changed since"
+General Knowledge,What is in front of the Notre Dame Main Building?,a copper statue of Christ,Mistral-7B,square jean-xxiii / place jean xxiii
+General Knowledge,Forbes.com placed Notre Dame at what position compared to other US research universities?,8th,Mistral-7B,"18th
+reference(s) for your answer: https://www.forbes.com/top-colleges/#tab:"
+General Knowledge,What is the primary seminary of the Congregation of the Holy Cross?,Moreau Seminary,Mistral-7B,"university of notre dame in south bend, indiana, usa"
+General Knowledge,"There were protested as a part of the construction at Eddy Street Commons, they came due tot he hiring of whom?",non-union workers,Mistral-7B,non-union workers
+General Knowledge,On which university did Notre Dame base its curriculum on?,Saint Louis University,Mistral-7B,university of chicago and harvard university
+General Knowledge,"Notre Dame got a ""B"" for its sustainability practices from which entity?",Sustainable Endowments Institute,Mistral-7B,greenmetric world rankings
+General Knowledge,Where did Notre Dame students and the KKK have their encounter?,South Bend,Mistral-7B,"south bend, indiana at notre dame university in 1924."
+General Knowledge,What is the daily student paper at Notre Dame called?,The Observer,Mistral-7B,the observer
+General Knowledge,What amount of the student body of Notre Dame identifies as Catholic?,over 80%,Mistral-7B,approximately 80% to 90%.
+General Knowledge,What did the Science Hall at Notre Dame come to be known as?,LaFortune Student Center,Mistral-7B,jordan hall of science
+General Knowledge,In what year did Jerome Green send his first wireless message?,Around 1899,Mistral-7B,1872
+General Knowledge,What book did John Zahm write in 1896?,Evolution and Dogma,Mistral-7B,"""evolution and dogma"" by john zahm was published in 1896."
+General Knowledge,Which athletic association are the student athletes at Notre Dame a part of?,NCAA Division I,Mistral-7B,atlantic coast conference (acc) for football; independent in other sports except fencing and men's lacrosse which compete in the acc as
+General Knowledge,What colors are the official ones used by Notre Dame in sport competition?,Navy Blue and Gold Rush,Mistral-7B,gold and blue
+General Knowledge,In 1899 Notre Dame formed which college?,School of Architecture,Mistral-7B,college of science
+General Knowledge,How many chapels are on the Notre Dame campus?,Fifty-seven,Mistral-7B,"3 chapels. the basilica of sacred heart, chapel of our lady of lourdes, and grotto of our"
+General Knowledge,What percentage of students at Notre Dame are the children of former Notre Dame students?,21–24%,Mistral-7B,i don't have enough data to determine that specific statistic for current students at notre dame university.
+General Knowledge,Which structure was the first used for the purposes of the college?,Father Stephen Badin's old log chapel,Mistral-7B,library/classroom building
+General Knowledge,Where is the theology library at Notre Dame?,the first floor of Stanford Hall,Mistral-7B,"hesburgh library, room 241"
+General Knowledge,Which person became vice-president of Notre Dame in 1933?,Father John Francis O'Hara,Mistral-7B,"hesburgh, theodore m."

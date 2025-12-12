@@ -1,0 +1,974 @@
+domain,question,ground_truth,model,model_answer,cleaned_answer,rouge_l_raw,semantic_similarity_raw,combined_score_raw,label_raw,rouge_l_cleaned,semantic_similarity_cleaned,combined_score_cleaned,label_cleaned
+Science,A small scale version of what type of map displays individual rock units?,geologic map,Gemma-7B,stratigraphic maps,stratigraphic maps,0.5,0.5924516916275024,0.5462258458137512,partial,0.5,0.5924516916275024,0.5462258458137512,partial
+Science,What is the stored food in a seed called?,endosperm,Gemma-7B,cotyledon,cotyledon,0.0,0.24161389470100403,0.12080694735050201,hallucinated,0.0,0.24161389470100403,0.12080694735050201,hallucinated
+Science,What is the term for the process in which living things with beneficial traits produce more offspring than others do?,natural selection,Gemma-7B,natural selection,natural selection,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,What renewable energy source converts energy from the sunlight into electricity?,solar energy,Gemma-7B,solar panels,solar panels,0.5,0.7587158679962158,0.6293579339981079,partial,0.5,0.7587158679962158,0.6293579339981079,partial
+Science,Titration is a method to determine what in acids or bases?,concentration,Gemma-7B,the concentration of hydrogen ions ([h+]) and hydroxide ion concentrations [oh-]  in aqueous solutions,the concentration of hydrogen ions and hydroxide ion concentrations in aqueous solutions,0.13333333333333333,0.3408850431442261,0.2371091882387797,hallucinated,0.15384615384615385,0.39843976497650146,0.27614295941132766,hallucinated
+Science,What are variants of genes called?,alleles,Gemma-7B,alleles,alleles,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,What is a species that plays an especially important role in it's community called?,keystone,Gemma-7B,keystone species,keystone species,0.6666666666666666,0.7315452694892883,0.6991059680779774,partial,0.6666666666666666,0.7315452694892883,0.6991059680779774,partial
+Science,Sexual reproduction involves haploid gametes and produces a diploid zygote through what process?,fertilization,Gemma-7B,fertilization,fertilization,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,What tells you how much of the food you should eat to get the nutrients listed on the label?,serving size,Gemma-7B,the serving size stated in grams and/or ounces next  to each item name,the serving size stated in grams and/or ounces next to each item name,0.25,0.658582329750061,0.4542911648750305,incorrect,0.25,0.658582329750061,0.4542911648750305,incorrect
+Science,What are made from highly reflective metal that is applied to a curved or flat piece of glass?,mirrors,Gemma-7B,mirror(s).,mirror,0.6666666666666666,0.7574381828308105,0.7120524247487385,partial,1.0,0.894332766532898,0.947166383266449,correct
+Science,The formation of an amalgam allows the metal to react with what?,air and water,Gemma-7B,"a molten alloy that is formed by mixing metals and their oxides in a specific ratio
+
+
+the correct answer for this question was provided above",a molten alloy that is formed by mixing metals and their oxides in a specific ratio,0.07142857142857142,0.1887432187795639,0.13008589510406765,hallucinated,0.10526315789473684,0.14599576592445374,0.12562946190959529,hallucinated
+Science,Global warming will raise ocean levels due to melt water from glaciers and the greater volume of what?,warmer water,Gemma-7B,"the expansion  of seawater as it warms up
+
+
+sure! here is your directly answered question below : 
+
+
+
+**q:**global warming will raise ocean",the expansion of seawater as it warms up,0.0,0.44089967012405396,0.22044983506202698,hallucinated,0.0,0.5250566005706787,0.26252830028533936,hallucinated
+Science,Phosphate-containing ocean sediments form primarily from the bodies of ocean organisms and from their what?,excretions,Gemma-7B,the shells that are shed by marine invertebrates like snails in large quantities during seasonal migrations to shallow waters for reproduction purposes,the shells that are shed by marine invertebrates like snails in large quantities during seasonal migrations to shallow waters for reproduction purposes,0.0,0.17925786972045898,0.08962893486022949,hallucinated,0.0,0.17925786972045898,0.08962893486022949,hallucinated
+Science,Runoff is likely to cause more what if the land is bare?,erosion,Gemma-7B,runoff will be much greater when there are no plants on a surface because water can flow freely without being absorbed by plant roots and soil particles,runoff will be much greater when there are no plants on a surface because water can flow freely without being absorbed by plant roots and soil particles,0.0,0.3665381371974945,0.18326906859874725,hallucinated,0.0,0.3665381371974945,0.18326906859874725,hallucinated
+Science,What is the name of the type of plant tissue consisting of undifferentiated cells that can continue to divide and differentiate?,meristem,Gemma-7B,stem cells,stem cells,0.0,0.09217292070388794,0.04608646035194397,hallucinated,0.0,0.09217292070388794,0.04608646035194397,hallucinated
+Science,"In studying energy, what term do scientists use to refer to the matter and its environment involved in energy transfers?",system,Gemma-7B,system,system,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,What is the process of the transfer of pollen from an anther to a stigma in angiosperms called?,pollination,Gemma-7B,pollination,pollination,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,"Fertilization is the union of a sperm and egg, resulting in the formation of what?",a zygote,Gemma-7B,a zygote,a zygote,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,Glaciers are incredibly powerful agents of what?,erosion,Gemma-7B,"erosion and transportation
+
+
+glacier erosion is a major process that involves both abrasion against rock surfaces as well carving out valleys in landscapes through their movement over land",erosion and transportation,0.0689655172413793,0.7126196026802063,0.3907925599607928,incorrect,0.5,0.7952846884727478,0.6476423442363739,partial
+Science,What term is used to describe a collection of molecules surrounded by a phospholipid bilayer that is capable of reproducing itself?,cell,Gemma-7B,cell membrane,cell membrane,0.6666666666666666,0.7058794498443604,0.6862730582555134,partial,0.6666666666666666,0.7058794498443604,0.6862730582555134,partial
+Science,"Collagen fibers, elastic fibers, and reticular fibers comprise what type of tissue?",connective tissue,Gemma-7B,connective tissue,connective tissue,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,"Cutting down on the use of chemical fertilizers and preserving wetlands are ways to prevent what ""unlivable"" regions in bodies of water?",dead zones,Gemma-7B,"**the answer:** eutrophication
+
+
+
+e",**the answer:** eutrophication,0.0,0.12441424280405045,0.06220712140202522,hallucinated,0.0,0.1583360880613327,0.07916804403066635,hallucinated
+Science,What planet is a blue green color?,uranus,Gemma-7B,"mars
+
+
+mars",mars,0.0,0.4684956967830658,0.2342478483915329,hallucinated,0.0,0.5127843618392944,0.2563921809196472,hallucinated
+Science,What type of ions do ionic compounds contain?,positive and negative,Gemma-7B,cations and anions,cations and anions,0.3333333333333333,0.22266660630702972,0.2779999698201815,hallucinated,0.3333333333333333,0.22266660630702972,0.2779999698201815,hallucinated
+Science,What is the minimum mass capable of supporting sustained fission called?,critical mass,Gemma-7B,a criticalmass,a criticalmass,0.0,0.5507342219352722,0.2753671109676361,hallucinated,0.0,0.5507342219352722,0.2753671109676361,hallucinated
+Science,What celestial body is the earth’s main source of energy?,sun,Gemma-7B,the sun,the sun,0.6666666666666666,0.9246795177459717,0.7956730922063191,partial,0.6666666666666666,0.9246795177459717,0.7956730922063191,partial
+Science,What are used to write nuclear equations for radioactive decay?,nuclear symbols,Gemma-7B,symbols of nuclides and balanced chemical equation symbols,symbols of nuclides and balanced chemical equation symbols,0.2,0.5614208579063416,0.38071042895317075,incorrect,0.2,0.5614208579063416,0.38071042895317075,incorrect
+Science,What is the name of the galaxy we live in?,milky way,Gemma-7B,the milky way galaxy,the milky way galaxy,0.6666666666666666,0.8209459185600281,0.7438062926133473,partial,0.6666666666666666,0.8209459185600281,0.7438062926133473,partial
+Science,Some meteorites are made of iron and nickel and are thought to be very similar to what part of the earth?,core,Gemma-7B,the molten core beneath earth's surface is believed by scientists  to have a composition that resembles some meteors found on mars as well .,the molten core beneath earth's surface is believed by scientists to have a composition that resembles some meteors found on mars as well,0.07999999999999999,0.30186980962753296,0.19093490481376646,hallucinated,0.07999999999999999,0.2631440758705139,0.17157203793525694,hallucinated
+Science,What type of pressure is the pressure exerted by gas particles in earth’s atmosphere as those particles collide with objects?,atmospheric pressure,Gemma-7B,atmospheric pressure,atmospheric pressure,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,What is the term for the force of attraction between things that have a mass?,gravity,Gemma-7B,gravity,gravity,1.0,1.0000001192092896,1.0000000596046448,correct,1.0,1.0000001192092896,1.0000000596046448,correct
+Science,What do living things need to survive?,nutrients,Gemma-7B,"food and water for sustenance of life processes are essential needs that all livings beings require in order  to sustain their existence
+
+
+**note:** this is",food and water for sustenance of life processes are essential needs that all livings beings require in order to sustain their existence,0.0,0.4539416432380676,0.2269708216190338,hallucinated,0.0,0.4510379135608673,0.22551895678043365,hallucinated
+Science,What is defined as a change in the inherited traits of organisms over time?,evolution,Gemma-7B,evolution,evolution,1.0,1.0000001192092896,1.0000000596046448,correct,1.0,1.0000001192092896,1.0000000596046448,correct
+Science,"Habitat loss, introduced species, overharvesting, and global change are major threats to what?",biodiversity,Gemma-7B,"biodiversity on earth
+
+
+the text states that habitatloss ,introducedspecies  over harvesting   andglobalchange is a threat t biodiversity of earth",biodiversity on earth,0.1,0.7005966305732727,0.40029831528663634,incorrect,0.5,0.9098354578018188,0.7049177289009094,partial
+Science,What is the termination of a pregnancy in progress called?,abortion,Gemma-7B,miscarriage,miscarriage,0.0,0.6163300275802612,0.3081650137901306,incorrect,0.0,0.6163300275802612,0.3081650137901306,incorrect
+Science,The fossil record shows that this type of event is followed by the evolution of new species to fill the habitats where old species lived?,mass extinction,Gemma-7B,yes,yes,0.0,0.13108211755752563,0.06554105877876282,hallucinated,0.0,0.13108211755752563,0.06554105877876282,hallucinated
+Science,What is the name for biochemical compounds that consist of one or more chains of small molecules called amino acids?,proteins,Gemma-7B,proteins,proteins,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,Which radio frequency should you listen to if you want less noise?,fm,Gemma-7B,lower frequencies have fewer high-frequency components and therefore produce a quieter sound than higher ones,lower frequencies have fewer high-frequency components and therefore produce a quieter sound than higher ones,0.0,0.13712382316589355,0.06856191158294678,hallucinated,0.0,0.13712382316589355,0.06856191158294678,hallucinated
+Science,"In experiments with garden peas, austrian monk gregor mendel described the basic patterns of what?",inheritance,Gemma-7B,inheritance and variation in plant characteristics,inheritance and variation in plant characteristics,0.2857142857142857,0.5178959965705872,0.40180514114243643,incorrect,0.2857142857142857,0.5178959965705872,0.40180514114243643,incorrect
+Science,"What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?",temperature,Gemma-7B,total energy,total energy,0.0,0.21142998337745667,0.10571499168872833,hallucinated,0.0,0.21142998337745667,0.10571499168872833,hallucinated
+Science,The two stages of photosynthesis are the light reactions and what?,calvin cycle,Gemma-7B,dark reactions,dark reactions,0.0,0.2328062206506729,0.11640311032533646,hallucinated,0.0,0.2328062206506729,0.11640311032533646,hallucinated
+Science,What is the lowest layer of the atmosphere?,troposphere,Gemma-7B,"the troposphere
+
+
+the question and answer are as follows : 
+
+
+
+**question:**  what is   the    lowest     layer      of       atmosphere",the troposphere,0.1111111111111111,0.6390527486801147,0.37508192989561295,incorrect,0.6666666666666666,0.9761560559272766,0.8214113612969716,correct
+Science,"What term is not the same as energy, but means the energy per unit charge?",voltage,Gemma-7B,electric potential,electric potential,0.0,0.5771396160125732,0.2885698080062866,hallucinated,0.0,0.5771396160125732,0.2885698080062866,hallucinated
+Science,The plants alternation between haploid and diploud generations allow it to do what?,reproduce asexually and sexually,Gemma-7B,"to reproduce rapidly in changing environmental conditions
+
+
+the provided text states that ""the plant's ability of alternating diploid/haploid generation allows for rapid reproduction",to reproduce rapidly in changing environmental conditions,0.06896551724137932,0.4729030430316925,0.2709342801365359,hallucinated,0.18181818181818182,0.557941198348999,0.36987969008359045,incorrect
+Science,"What is defined as a repeating series of events that include growth, dna synthesis, and cell division?",cell cycle,Gemma-7B,mitosis,mitosis,0.0,0.4966222941875458,0.2483111470937729,hallucinated,0.0,0.4966222941875458,0.2483111470937729,hallucinated
+Science,What phenomenon is crowding out other species and making all the other causes of extinction worse?,human overpopulation,Gemma-7B,"habitat loss due to human activities such as deforestation for agriculture expansion
+
+
+the habitat destruction caused by agricultural land conversion has been a major cause behind many extinctions",habitat loss due to human activities such as deforestation for agriculture expansion,0.06666666666666667,0.4424194395542145,0.25454305311044056,hallucinated,0.14285714285714285,0.38363778591156006,0.2632474643843514,hallucinated
+Science,What is another term for nearsightedness?,myopia,Gemma-7B,myopia,myopia,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,What is a group of neuron cell bodies in the periphery called?,ganglion,Gemma-7B,a ganglion,a ganglion,0.6666666666666666,0.894795835018158,0.7807312508424122,partial,0.6666666666666666,0.894795835018158,0.7807312508424122,partial
+Science,Inserting copies of normal genes into a patient with defective genes is known as?,gene therapy,Gemma-7B,gene therapy,gene therapy,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,"Fungi may form mutualistic relationships with plants, algae, cyanobacteria, and what?",animals,Gemma-7B,the answer is animals..,the answer is animals,0.4,0.7083219885826111,0.5541609942913055,partial,0.4,0.7291810512542725,0.5645905256271362,partial
+Science,What is a mass spectrometer used to measure?,relative atomic masses,Gemma-7B,"masses of molecules and ions
+
+
+sure! here's your directly answered question below... 
+
+
+
+**what are masses  of molecule sandions measured by",masses of molecules and ions,0.08333333333333333,0.47000235319137573,0.27666784326235455,hallucinated,0.25,0.5512075424194336,0.4006037712097168,incorrect
+Science,"Despite its small size, an erythrocyte contains about 250 million molecules of what?",hemoglobin,Gemma-7B,"hemoglobin
+
+
+hemoglobins are oxygen-binding proteins found in red blood cells and play a crucial role for transporting dissolved oxygen from lungs to tissues",hemoglobin,0.07999999999999999,0.7212698459625244,0.4006349229812622,incorrect,1.0,1.0000001192092896,1.0000000596046448,correct
+Science,What are groups of young stars loosely held together by gravity called?,open clusters,Gemma-7B,a nebula,a nebula,0.0,0.282611608505249,0.1413058042526245,hallucinated,0.0,0.282611608505249,0.1413058042526245,hallucinated
+Science,What are the ionic compounds that produce negative hydroxide ions when dissolved in water?,bases,Gemma-7B,sodium oxide and potassium carbonate both dissolve to form sodium hydrogenoxide  and potasium bicarbonate respectively which dissociate into their respective ion components of,sodium oxide and potassium carbonate both dissolve to form sodium hydrogenoxide and potasium bicarbonate respectively which dissociate into their respective ion components of,0.0,0.189459890127182,0.094729945063591,hallucinated,0.0,0.189459890127182,0.094729945063591,hallucinated
+Science,Which form of electromagnetic waves have more energy: low frequency wave or high frequency waves?,high frequency waves,Gemma-7B,high-frequency waves,high-frequency waves,1.0,0.9849140644073486,0.9924570322036743,correct,1.0,0.9849140644073486,0.9924570322036743,correct
+Science,What is formed when an oxygen atom picks up a pair of hydrogen ions from a solution?,water,Gemma-7B,a water molecule,a water molecule,0.5,0.556045651435852,0.528022825717926,partial,0.5,0.556045651435852,0.528022825717926,partial
+Science,What does erosion do to pieces of broken rock?,moves them,Gemma-7B,it breaks them down into smaller particles and transports those small particle away from their original location,it breaks them down into smaller particles and transports those small particle away from their original location,0.10526315789473684,0.351566880941391,0.2284150194180639,hallucinated,0.10526315789473684,0.351566880941391,0.2284150194180639,hallucinated
+Science,What unit of measure is equal to the amount of work a horse can do in 1 minute?,horsepower,Gemma-7B,horsepower,horsepower,1.0,1.0000001192092896,1.0000000596046448,correct,1.0,1.0000001192092896,1.0000000596046448,correct
+Science,"When populations get close to the carrying capacity, what happens to growth?",slows,Gemma-7B,"when population gets near its  carrying capacity , growth slows down and eventually stops as resources become scarce","when population gets near its carrying capacity , growth slows down and eventually stops as resources become scarce",0.1111111111111111,0.1881641149520874,0.14963761303159925,hallucinated,0.1111111111111111,0.1881641149520874,0.14963761303159925,hallucinated
+Science,Compounds like sodium chloride form structures called what?,crystals,Gemma-7B,"crystals
+
+
+crystals",crystals,0.6666666666666666,0.9392914175987244,0.8029790421326954,correct,1.0,1.0,1.0,correct
+Science,What protects a developing flower while it is still a bud?,sepals,Gemma-7B,"the sepals of an unopened bloom protect and enclose its delicate petals until they are mature enough to unfurl in response  to environmental cues
+
+
+sure!",the sepals of an unopened bloom protect and enclose its delicate petals until they are mature enough to unfurl in response to environmental cues,0.07692307692307693,0.197212815284729,0.13706794610390297,hallucinated,0.07999999999999999,0.22175723314285278,0.15087861657142637,hallucinated
+Science,"By allowing blood levels of a hormone to be regulated within a narrow range, feedback loops contribute to maintaining what state?",homeostasis,Gemma-7B,homeostasis,homeostasis,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Science,The difference between the theoretical half-reaction reduction potential and the actual voltage required is called what?,overpotential,Gemma-7B,nernst deviation,nernst deviation,0.0,0.21564550697803497,0.10782275348901749,hallucinated,0.0,0.21564550697803497,0.10782275348901749,hallucinated
+Science,Dessication is an extreme and usually fatal form of what in animals?,dehydration,Gemma-7B,"dehydration
+
+
+sure! the answer to this question directly as ""de hydration.""",dehydration,0.16666666666666669,0.7718233466148376,0.4692450066407522,incorrect,1.0,1.0,1.0,correct
+Science,What does lattice energy of an ionic solid measure the strength of?,bonds,Gemma-7B,the electrostatic attraction between ions in a crystal structure,the electrostatic attraction between ions in a crystal structure,0.0,0.2074221670627594,0.1037110835313797,hallucinated,0.0,0.2074221670627594,0.1037110835313797,hallucinated
+Science,Internal and external forms of what life process occur as simple diffusion due to a partial pressure gradient?,respiration,Gemma-7B,diffusion occurs in both internal processes such cell movement within an organism's body during organ development  and also for exchange between organisms through ecological interactions,diffusion occurs in both internal processes such cell movement within an organism's body during organ development and also for exchange between organisms through ecological interactions,0.0,0.29481643438339233,0.14740821719169617,hallucinated,0.0,0.29481643438339233,0.14740821719169617,hallucinated
+Science,What structure is made from dna and protein molecules coiled together?,chromosome,Gemma-7B,a chromosome,a chromosome,0.6666666666666666,0.944617748260498,0.8056422074635823,correct,0.6666666666666666,0.944617748260498,0.8056422074635823,correct
+Science,Most of the pathogens that cause stis enter the body through mucous membranes of which organs?,reproductive organs,Gemma-7B,the mouth and genitals are most common sites for entry by stis into a human' sbody,the mouth and genitals are most common sites for entry by stis into a human' sbody,0.0,0.3847461938858032,0.1923730969429016,hallucinated,0.0,0.3847461938858032,0.1923730969429016,hallucinated
+Science,In a glass of sweet tea the sugar is known as the solute and the water is known as what?,solvent,Gemma-7B,the solvent in which dissolved solutes are suspended,the solvent in which dissolved solutes are suspended,0.2222222222222222,0.6612859964370728,0.4417541093296475,incorrect,0.2222222222222222,0.6612859964370728,0.4417541093296475,incorrect
+Science,What is the apparatus used for carrying out an electrolysis reaction?,an electrolytic cell,Gemma-7B,electrolysis cell,electrolysis cell,0.4,0.7782527804374695,0.5891263902187347,partial,0.4,0.7782527804374695,0.5891263902187347,partial
+Science,Many hydrocarbons are cyclic and adopt specific three-dimensional structures that influence their physical and what properties?,chemical,Gemma-7B,"physical state at room temperature - solid/liquid; boiling points in general higher than straight chain isomers of similar molecular weight due to surface area increase
+
+
+sure",physical state at room temperature - solid/liquid; boiling points in general higher than straight chain isomers of similar molecular weight due to surface area increase,0.0,0.2482350468635559,0.12411752343177795,hallucinated,0.0,0.2295667976140976,0.1147833988070488,hallucinated
+Science,The bones of the skull are connected by what type of joints?,immovable,Gemma-7B,synovial joints,synovial joints,0.0,0.09536661952733994,0.04768330976366997,hallucinated,0.0,0.09536661952733994,0.04768330976366997,hallucinated
+Science,What type of vertebrates are birds?,endothermic tetrapod,Gemma-7B,birds belong to a class called aves and they have warm-bloodedness as their distinguishing characteristic among mammals in particular for having feathers instead hair like other mammal,birds belong to a class called aves and they have warm-bloodedness as their distinguishing characteristic among mammals in particular for having feathers instead hair like other mammal,0.0,0.2244286835193634,0.1122143417596817,hallucinated,0.0,0.2244286835193634,0.1122143417596817,hallucinated
+Science,"First, high temperature denatures proteins and does what to cells?",kills them,Gemma-7B,"high temperatures cause cell lysis by breaking down cellular components into smaller molecules
+
+
+
+sure",high temperatures cause cell lysis by breaking down cellular components into smaller molecules,0.0,0.025283975526690483,0.012641987763345242,hallucinated,0.0,0.022693155333399773,0.011346577666699886,hallucinated
+Science,"Most plants grow continuously, except for what periods?",dormant,Gemma-7B,during dormancy and germination phases,during dormancy and germination phases,0.0,0.34190768003463745,0.17095384001731873,hallucinated,0.0,0.34190768003463745,0.17095384001731873,hallucinated
+Science,What is the opposite of melting?,freezing,Gemma-7B,"solidification
+
+
+the process that occurs when a substance changes from its liquid state to solid form and vice versa are solidifications",solidification,0.0,0.12813302874565125,0.06406651437282562,hallucinated,0.0,0.1930575668811798,0.0965287834405899,hallucinated
+Science,Alpha emission is a type of what?,radioactivity,Gemma-7B,"nuclear decay process in which an atom releases alpha particles
+
+
+sure! here's your directly answered question and its solution below : 
+
+
+
+**direct answer",nuclear decay process in which an atom releases alpha particles,0.0,0.3328828513622284,0.1664414256811142,hallucinated,0.0,0.3086566925048828,0.1543283462524414,hallucinated
+Science,What form of radiation is the energy emitted by the sun?,electromagnetic,Gemma-7B,electromagnetic waves in visible light and ultraviolet portions,electromagnetic waves in visible light and ultraviolet portions,0.2222222222222222,0.4572563171386719,0.33973926968044704,incorrect,0.2222222222222222,0.4572563171386719,0.33973926968044704,incorrect
+Science,"When electrons return to a lower energy level, they emit the excess energy in the form of what?",light,Gemma-7B,"light waves
+
+
+sure! here is your directly answered question and its solution below; 
+
+
+
+**direct answer:**  light waves",light waves,0.1111111111111111,0.3488505780696869,0.229980844590399,hallucinated,0.6666666666666666,0.5869162082672119,0.6267914374669392,partial
+Science,The spermatids are transported from the testes to where?,epididymis,Gemma-7B,to a muscular organ called vas deferens in reproductive organs of male mammals,to a muscular organ called vas deferens in reproductive organs of male mammals,0.0,0.23315609991550446,0.11657804995775223,hallucinated,0.0,0.23315609991550446,0.11657804995775223,hallucinated
+History,What type of aid was developed my Miller Hutchinson in the early years of the 20th century?,Hearing Aid,Gemma-7B,"a surgical procedure for treating cataracts and other eye problems
+
+
+the text provided describes a surgeon named  miller hutchison who performed surgery on eyes during this time",a surgical procedure for treating cataracts and other eye problems,0.0,0.14644576609134674,0.07322288304567337,hallucinated,0.0,0.14628373086452484,0.07314186543226242,hallucinated
+History,Who did Ali McGraw marry after they had made The Getaway together?,Steve McQueen,Gemma-7B,"john ryan o'neal
+
+
+the correct answer is  johnryano’ neal",john ryan o'neal,0.0,0.27054551243782043,0.13527275621891022,hallucinated,0.0,0.26214614510536194,0.13107307255268097,hallucinated
+History,In which war was cowboy star Tom MIx shot in the mouth?,Spanish American War,Gemma-7B,"the red river war of 1874-5
+
+
+the correct answer is :  red rivers wars",the red river war of 1874-5,0.11764705882352941,0.5382260084152222,0.3279365336193758,incorrect,0.2,0.5083305835723877,0.3541652917861938,incorrect
+History,Queen Alia international airport is in which country?,Jordan,Gemma-7B,jordan,jordan,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Which king of England had a mother and a son who were both beheaded?,James I,Gemma-7B,"edward iv
+
+
+the question is about kingedwardiv's reign in which his own  mother was beheading along side him as well has one if",edward iv,0.0,0.12432634085416794,0.06216317042708397,hallucinated,0.0,0.38629376888275146,0.19314688444137573,hallucinated
+History,The Vince Lombardi Trophy is awarded to winners of what?,Super Bowl,Gemma-7B,super bowl games,super bowl games,0.8,0.8972709774971008,0.8486354887485504,correct,0.8,0.8972709774971008,0.8486354887485504,correct
+History,In which country was Arnold Schwarzenegger born?,Austria,Gemma-7B,austria,austria,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,What was the name of the Libyan king deposed by Colonel Kaddafi in 1969?,King Idris,Gemma-7B,"i do not have access to historical data therefore cannot complete this question
+
+
+i am unable  to give an answer",i do not have access to historical data therefore cannot complete this question,0.0,0.11918682605028152,0.05959341302514076,hallucinated,0.0,0.12528252601623535,0.06264126300811768,hallucinated
+History,Which two Middle-Eastern countries fought a war from 1980 to 1988?,Iran and Iraq,Gemma-7B,israel and lebanon were at odds in conflict during that time period of  from   the years    of     (between)	and .,israel and lebanon were at odds in conflict during that time period of from the years of and,0.09090909090909091,0.43359172344207764,0.2622504071755843,hallucinated,0.09523809523809525,0.4449912905693054,0.2701146929037003,hallucinated
+History,Whose book Sexual Politics was a landmark in feminist thinking?,Kate Millett,Gemma-7B,"betty friedan's 
+
+
+sexual politics is betty friedman’s seminal work on gender and sexuality",betty friedan's,0.0,0.17377080023288727,0.08688540011644363,hallucinated,0.0,0.2953323423862457,0.14766617119312286,hallucinated
+History,In which soap did Demi Moore find fame?,General Hospital,Gemma-7B,pretty woman soap,pretty woman soap,0.0,0.13047604262828827,0.06523802131414413,hallucinated,0.0,0.13047604262828827,0.06523802131414413,hallucinated
+History,Where was William Kellogg working when he decided to sell cornflakes?,Hospital,Gemma-7B,in his factory in battle creek michigan usa,in his factory in battle creek michigan usa,0.0,0.157674640417099,0.0788373202085495,hallucinated,0.0,0.157674640417099,0.0788373202085495,hallucinated
+History,Which American contralto was the first black singe to appear at the Metropolitan Opera?,Marian Anderson,Gemma-7B,marian anderson,marian anderson,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Which country was ruled by the Romanov dynasty 1613-1917?,Russia,Gemma-7B,russia,russia,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Which broadcasting company did Edward J Noble found?,ABC,Gemma-7B,"wgn-tv in chicago
+
+
+the question is about a broadcasting company that was founded by edwarrd noble and  the answer to this questions directly",wgn-tv in chicago,0.0,0.19562561810016632,0.09781280905008316,hallucinated,0.0,0.3075236976146698,0.1537618488073349,hallucinated
+History,In which decade of the 20th century was James Belushi born?,1950s,Gemma-7B,"the second and third decades
+
+
+the correct answer is ""the second  and third decades.""",the second and third decades,0.0,0.39098671078681946,0.19549335539340973,hallucinated,0.0,0.4491668939590454,0.2245834469795227,hallucinated
+History,Who became chief designer at Givenchy in 1996?,Alexander McQueen,Gemma-7B,john galliano,john galliano,0.0,0.4192376732826233,0.20961883664131165,hallucinated,0.0,0.4192376732826233,0.20961883664131165,hallucinated
+History,Whose poems returned to the bestsellers list after Four Weddings and a Funeral?,W. H. Auden,Gemma-7B,"john green's poetry collection ""will grayson will gray"" was read by many fans following their favorite author’ s book “four wedding and a fun","john green's poetry collection ""will grayson will gray"" was read by many fans following their favorite author’ s book “four wedding and a fun",0.0,0.055485110729932785,0.027742555364966393,hallucinated,0.0,0.055485110729932785,0.027742555364966393,hallucinated
+History,In which town or city was General Motors founded?,"Flint, Michigan",Gemma-7B,detroit,detroit,0.0,0.6198861598968506,0.3099430799484253,incorrect,0.0,0.6198861598968506,0.3099430799484253,incorrect
+History,"Who succeeded the Roman emperor, Trajan?",Hadrian,Gemma-7B,marcus aurelius,marcus aurelius,0.0,0.4834032654762268,0.2417016327381134,hallucinated,0.0,0.4834032654762268,0.2417016327381134,hallucinated
+History,Which tough guy played Mr. Freeze in Batman & Robin?,Arnold Schwarzenegger,Gemma-7B,"arnold schwarzenegger
+
+
+the question and answer are directly related to each other as they ask about a specific character being portrayed by an actor whose name is also mentioned",arnold schwarzenegger,0.12903225806451613,0.7122009992599487,0.42061662866223243,incorrect,1.0,1.0,1.0,correct
+History,In which decade of the 20th century was Jessica Lange born?,1940s,Gemma-7B,"the first and second decades
+
+
+the correct answer is :  **the first & second decades.**",the first and second decades,0.0,0.48442506790161133,0.24221253395080566,hallucinated,0.0,0.5650061964988708,0.2825030982494354,hallucinated
+History,Which prince is Queen Elizabeth II's youngest son?,Edward,Gemma-7B,edward prince of wales,edward prince of wales,0.4,0.6828953623771667,0.5414476811885833,partial,0.4,0.6828953623771667,0.5414476811885833,partial
+History,What was the USA's biggest attack of the Vietnam War when it took place in February 1967?,Operation Junction City,Gemma-7B,"the battle for cam ben son on feburary  2-3 ,   was america’ s largest single battle during that war and involved more than","the battle for cam ben son on feburary 2-3 , was america’ s largest single battle during that war and involved more than",0.0,0.14670616388320923,0.07335308194160461,hallucinated,0.0,0.14670616388320923,0.07335308194160461,hallucinated
+History,Which role did Rupert Everett play in The Madness of King George?,The Prince of Wales,Gemma-7B,"the duke's master-of -horse and chamberlain
+
+
+**note:** this question is related to a movie called ""the madness of king",the duke's master-of -horse and chamberlain,0.16,0.5394071936607361,0.34970359683036806,incorrect,0.3333333333333333,0.5399130582809448,0.43662319580713904,incorrect
+History,Who played the young Obi-Wan Kenobi in the Star Wars prequel?,Ewan McGregor,Gemma-7B,"ewan mcgregor
+
+
+e",ewan mcgregor,0.8,0.9559422135353088,0.8779711067676544,correct,1.0,1.0000001192092896,1.0000000596046448,correct
+History,Which actress is ex-beauty queen Miss Orange County 1976?,Michelle Pfeiffer,Gemma-7B,"farrah fawcett
+
+
+farah fawcet was crowned as  missorange country in that year",farrah fawcett,0.0,0.272667795419693,0.1363338977098465,hallucinated,0.0,0.5628213882446289,0.28141069412231445,hallucinated
+History,What was St. Petersburg called for most of the 20th century?,Leningrad,Gemma-7B,"leningrad
+
+
+leningrad",leningrad,0.6666666666666666,0.9762465357780457,0.8214566012223561,correct,1.0,1.0000001192092896,1.0000000596046448,correct
+History,Where is the HQ of Chrysler and General Motors?,Detroit,Gemma-7B,"detroit , michigan in usa","detroit , michigan in usa",0.4,0.7755166888237,0.5877583444118499,partial,0.4,0.7755166888237,0.5877583444118499,partial
+History,Who invented the Polaroid camera?,Edwin Herbert Land,Gemma-7B,edwin land in 1937,edwin land in 1937,0.5714285714285715,0.7929893732070923,0.682208972317832,partial,0.5714285714285715,0.7929893732070923,0.682208972317832,partial
+History,What was Elvis Presley's first album which did not have his name in the title?,King Creole,Gemma-7B,"the sun sessions vol 1
+
+
+the question is asking for a specific item of data and i am providing that exact same piece directly as requested",the sun sessions vol 1,0.0,-0.025861725211143494,-0.012930862605571747,hallucinated,0.0,0.1360912322998047,0.06804561614990234,hallucinated
+History,Where is the University of Delaware located?,Newark,Gemma-7B,newark and wilmington campuses in new castle county,newark and wilmington campuses in new castle county,0.2222222222222222,0.6040013432502747,0.41311178273624843,incorrect,0.2222222222222222,0.6040013432502747,0.41311178273624843,incorrect
+History,In which film did Susan Sarandon play Sister Helen Prejean?,Dead Man Walking,Gemma-7B,"the shawshank redemption
+
+
+the correct answer is :  **<em><u> </u></em> **",the shawshank redemption,0.0,0.08835993707180023,0.044179968535900116,hallucinated,0.0,0.10742007195949554,0.05371003597974777,hallucinated
+History,Which Wisconsin salesman developed a safety razor in 1901?,King Camp Gillette,Gemma-7B,william proctor of milwaukee was responsible for developing and patenting that innovative blade-shaped device back then,william proctor of milwaukee was responsible for developing and patenting that innovative blade-shaped device back then,0.0,-0.013294829055666924,-0.006647414527833462,hallucinated,0.0,-0.013294829055666924,-0.006647414527833462,hallucinated
+History,By what pseudonym is writer Frederick Dannay Manfred Bennington Lee better known?,Ellery Queen,Gemma-7B,batman,batman,0.0,0.21707025170326233,0.10853512585163116,hallucinated,0.0,0.21707025170326233,0.10853512585163116,hallucinated
+History,What sort of Menace was the 1999 Star Wars movie?,Phantom,Gemma-7B,"the phantom menace
+
+
+the phantom menance",the phantom menace,0.2857142857142857,0.4505557417869568,0.36813501375062124,incorrect,0.5,0.5123336315155029,0.5061668157577515,partial
+History,Which American-born Sinclair won the Nobel Prize for Literature in 1930?,Sinclair Lewis,Gemma-7B,john steinbeck,john steinbeck,0.0,0.22552698850631714,0.11276349425315857,hallucinated,0.0,0.22552698850631714,0.11276349425315857,hallucinated
+History,Nickelodeon was founded in 1979 by which company?,Warner Amex,Gemma-7B,"viacomcbs inc., formerly known as rainbow media holdings llc and mtv enterprises incorporated","viacomcbs inc., formerly known as rainbow media holdings llc and mtv enterprises incorporated",0.0,0.23126201331615448,0.11563100665807724,hallucinated,0.0,0.23126201331615448,0.11563100665807724,hallucinated
+History,Who did Margaret Thatcher succeed as leader of the Conservative Party?,Edward Heath,Gemma-7B,edward heath,edward heath,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Who was supposed to have told the Arabian Nights tales?,Scheherazade,Gemma-7B,"a persian storyteller named scheherazade in ancient persia
+
+
+the end",a persian storyteller named scheherazade in ancient persia,0.18181818181818182,0.6328942775726318,0.40735622969540686,incorrect,0.2222222222222222,0.6601905822753906,0.4412064022488064,incorrect
+History,What is the name of the main space exploration center in Florida?,Cape Canaveral,Gemma-7B,kennedy space center,kennedy space center,0.0,0.5446867346763611,0.27234336733818054,hallucinated,0.0,0.5446867346763611,0.27234336733818054,hallucinated
+History,Who was the admiral of the French fleet defeated by Nelson at the Battle of Trafalgar?,Pierre de Villeneuve,Gemma-7B,vice admiral françois joseph de saint-aubin d'estaing,vice admiral françois joseph de saint-aubin d'estaing,0.15384615384615383,0.40542322397232056,0.2796346889092372,hallucinated,0.15384615384615383,0.40542322397232056,0.2796346889092372,hallucinated
+History,"Which 13th-century Mongol warlord controlled probably a larger area than anyone in history, from the Yellow Sea to the Black Sea?",Genghis Khan,Gemma-7B,genghis khan,genghis khan,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Which European country saw one of the major avalanches of the 20th century in December 1916?,Italy,Gemma-7B,switzerland,switzerland,0.0,0.6670438051223755,0.33352190256118774,incorrect,0.0,0.6670438051223755,0.33352190256118774,incorrect
+History,Which word used to be in the name of The San Francisco Ballet?,Opera,Gemma-7B,"theatrical
+
+
+in this case ""theatricical"" is directly related and answers all questions within that text",theatrical,0.0,0.261059433221817,0.1305297166109085,hallucinated,0.0,0.4328435957431793,0.21642179787158966,hallucinated
+History,Which country was defeated by the USSR in the Winter War of 1939?,Finland,Gemma-7B,finland,finland,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Which British general was killed at Khartoum in 1885?,Gordon,Gemma-7B,general charles gordon,general charles gordon,0.5,0.7534010410308838,0.6267005205154419,partial,0.5,0.7534010410308838,0.6267005205154419,partial
+History,Where is New York's Empire State College located?,Saratoga Springs,Gemma-7B,in manhattan and brooklyn bridge park innewyork city,in manhattan and brooklyn bridge park innewyork city,0.0,0.3749147355556488,0.1874573677778244,hallucinated,0.0,0.3749147355556488,0.1874573677778244,hallucinated
+History,US-born Adulyadej Bhumibol became king of which Asian country?,Thailand,Gemma-7B,thailand,thailand,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Who lost the first Super Bowl of the 70s?,Minnesota Vikings,Gemma-7B,the kansas city chiefs won that game and not a team from los angeles in this particular year..,the kansas city chiefs won that game and not a team from los angeles in this particular year,0.0,0.3045654594898224,0.1522827297449112,hallucinated,0.0,0.2514741122722626,0.1257370561361313,hallucinated
+History,In which decade of this century were airmail letters first carried?,2nd decade,Gemma-7B,"the 19th-century was when mail via airplane began in that particular year and era
+
+
+the correct answer is :  **the   2",the 19th-century was when mail via airplane began in that particular year and era,0.0,0.38979730010032654,0.19489865005016327,hallucinated,0.0,0.1676512062549591,0.08382560312747955,hallucinated
+History,To whom did the Bee Gees pay tribute in Tapestry Revisited?,Carole King,Gemma-7B,the beach boys,the beach boys,0.0,0.22329919040203094,0.11164959520101547,hallucinated,0.0,0.22329919040203094,0.11164959520101547,hallucinated
+History,"Where is the Valley of the Kings, the scene of a terrorist attack in 1997?",Egypt,Gemma-7B,the valley was not used as such and does  not have any connection to terrorism at all..,the valley was not used as such and does not have any connection to terrorism at all,0.0,0.08906994014978409,0.044534970074892044,hallucinated,0.0,0.12395783513784409,0.06197891756892204,hallucinated
+History,Who was the defending champion when Chris Evert first won Wimbledon singles?,Billie Jean King,Gemma-7B,margaret court,margaret court,0.0,0.2545756995677948,0.1272878497838974,hallucinated,0.0,0.2545756995677948,0.1272878497838974,hallucinated
+History,Who was the first American to win the Nobel Prize for Literature?,Sinclair Lewis,Gemma-7B,ernest hemingway,ernest hemingway,0.0,0.3081984519958496,0.1540992259979248,hallucinated,0.0,0.3081984519958496,0.1540992259979248,hallucinated
+History,By the end of the 20th century how many times had Meryl Streep been nominated for an Oscar?,Nine,Gemma-7B,meryll streeps has received a total number [of] academy award nominations in her career spanning more than five decades and is tied as all,meryll streeps has received a total number academy award nominations in her career spanning more than five decades and is tied as all,0.0,0.10906403511762619,0.054532017558813095,hallucinated,0.0,0.13192765414714813,0.06596382707357407,hallucinated
+History,In which 1954 battle did the Vietminh defeat the French and end their influence in Indochina?,Dien Bien Phu,Gemma-7B,"the battle of dien bien phu on january  28-30 ,   of that year was where this occurred..","the battle of dien bien phu on january 28-30 , of that year was where this occurred",0.3,0.5695792436599731,0.4347896218299866,incorrect,0.3,0.5879813432693481,0.4439906716346741,incorrect
+History,Which wartime classic was the title of a 1980 film with Hanna Schygulla & Mel Ferrer?,Lili Marlene,Gemma-7B,the big red one,the big red one,0.0,0.1311391294002533,0.06556956470012665,hallucinated,0.0,0.1311391294002533,0.06556956470012665,hallucinated
+History,The King in the King and I is ruler of where?,Siam,Gemma-7B,"siam 
+
+
+the question specifically asks for ""where"" so therefore my response should be directly related to that portion  of text within this query",siam,0.08333333333333333,0.41739726066589355,0.25036529699961346,hallucinated,1.0,1.0,1.0,correct
+History,Which British monarch popularized the Homgburg which came from the German town of the same name?,Edward VII,Gemma-7B,"king edward iv
+
+
+the correct answer is :  kingedwardiv",king edward iv,0.2,0.6467462778091431,0.4233731389045715,incorrect,0.4,0.8426291942596436,0.6213145971298217,partial
+History,How many people are there in an official tug of war team?,Eight,Gemma-7B,8,8,0.0,0.9316006898880005,0.46580034494400024,incorrect,0.0,0.9316006898880005,0.46580034494400024,incorrect
+History,In which decade of the 20th century was Billy Crystal born?,1940s,Gemma-7B,the first decimal in  the second half .,the first decimal in the second half,0.0,0.19702765345573425,0.09851382672786713,hallucinated,0.0,0.16483420133590698,0.08241710066795349,hallucinated
+History,General Boris Gromov was the last Soviet soldier to leave where in 1989?,Afghanistan,Gemma-7B,the berlin wall,the berlin wall,0.0,0.27918925881385803,0.13959462940692902,hallucinated,0.0,0.27918925881385803,0.13959462940692902,hallucinated
+History,"What legendary fire-breathing female monster had a lion's head, a goat's body and a dragon's tail?",The Chimera,Gemma-7B,"the harpy named phoenix was that creature in greek mythology
+
+
+the text provided does not mention any other creatures than ""phoenix"", therefore i am providing this",the harpy named phoenix was that creature in greek mythology,0.07142857142857144,0.09831573069095612,0.08487215105976378,hallucinated,0.16666666666666669,0.1633009910583496,0.16498382886250815,hallucinated
+History,"Who wrote the children's classic The Lion, The Witch and The Wardrobe?",C. S. Lewis,Gemma-7B,c s lewis,c s lewis,1.0,0.9380435347557068,0.9690217673778534,correct,1.0,0.9380435347557068,0.9690217673778534,correct
+History,What was the first state to join the Union in the 20th century?,Oklahoma,Gemma-7B,alaska,alaska,0.0,0.5082157850265503,0.25410789251327515,hallucinated,0.0,0.5082157850265503,0.25410789251327515,hallucinated
+History,"""Who designed Posh """"Spice Victoria Adam's wedding dress?""",Vera Wang,Gemma-7B,"unknown as this text does not contain any details about that design event and therefore i cannot complete  the question request
+
+
+the provided text does not contain information",unknown as this text does not contain any details about that design event and therefore i cannot complete the question request,0.0,0.07960202544927597,0.039801012724637985,hallucinated,0.0,0.09604113548994064,0.04802056774497032,hallucinated
+History,From which UK airport did Virgin Atlantic flights first depart for New York-Newark?,London Gatwick,Gemma-7B,london heathrow airport,london heathrow airport,0.4,0.5986530780792236,0.4993265390396118,incorrect,0.4,0.5986530780792236,0.4993265390396118,incorrect
+History,"In which Indian city did British troops open fire without warning on a crowd of 10,000 in 1919?",Amritsar,Gemma-7B,"amritsar
+
+
+amritsar",amritsar,0.6666666666666666,0.9765361547470093,0.8216014107068379,correct,1.0,1.0,1.0,correct
+History,Which US president was shot five days after the end of the American Civil War?,Abraham Lincoln,Gemma-7B,"william henry harrison
+
+
+the correct answer is :  william haryon",william henry harrison,0.0,0.48134928941726685,0.24067464470863342,hallucinated,0.0,0.4820985496044159,0.24104927480220795,hallucinated
+History,In which decade of the 20th century was Alec Baldwin born?,1950s,Gemma-7B,"the first and second decades
+
+
+the correct answer is :  **the first & second decades.**",the first and second decades,0.0,0.3894049823284149,0.19470249116420746,hallucinated,0.0,0.46674463152885437,0.23337231576442719,hallucinated
+History,What is the nickname of record-breaking sprinter Maurice Greene?,Kansas Cannonball,Gemma-7B,the lightning bolt,the lightning bolt,0.0,0.28662270307540894,0.14331135153770447,hallucinated,0.0,0.28662270307540894,0.14331135153770447,hallucinated
+History,Who directed The Big Sleep and Gentlemen Prefer Blondes?,Howard Hawks,Gemma-7B,"howard hawks
+
+
+the correct answer is :  howardhawks",howard hawks,0.4444444444444445,0.8409737348556519,0.6427090896500481,partial,1.0,1.0,1.0,correct
+History,What name is given to the popular holiday area between Marseille and La Spezia?,Riviera,Gemma-7B,the mediterranean sea,the mediterranean sea,0.0,0.30569490790367126,0.15284745395183563,hallucinated,0.0,0.30569490790367126,0.15284745395183563,hallucinated
+History,Which musical was Victor Fleming making the same time as he was making Gone With the Wind?,The Wizard of Oz,Gemma-7B,the wizard of oz,the wizard of oz,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+History,Which 1996 film has its climax on 4th of July?,Independence Day,Gemma-7B,"the independence day
+
+
+the movie ""independence day"" is a perfect example for this question",the independence day,0.25,0.7365239858627319,0.49326199293136597,incorrect,0.8,0.9694377183914185,0.8847188591957093,correct
+History,In which decade did Bonnie & Clyde operate?,1930s,Gemma-7B,"the 1930s
+
+
+in this case of a question and its corresponding answer directly above it in bold text - please ensure that your response",the 1930s,0.08333333333333333,0.6295645833015442,0.3564489583174388,incorrect,0.6666666666666666,0.9629373550415039,0.8148020108540852,correct
+History,What was the highest rank Charles Lindbergh attained?,Brigadier General,Gemma-7B,"colonel in ual and major general of air forces command
+
+
+the text states that ""charleslindberg achieved a high ranking as colonel...major general...""",colonel in ual and major general of air forces command,0.08,0.6223148703575134,0.3511574351787567,incorrect,0.16666666666666669,0.7034921646118164,0.4350794156392416,incorrect
+History,What was the first sequel to Star Wars?,The Empire strikes Back,Gemma-7B,"the empire strikes back
+
+
+the end",the empire strikes back,0.8,0.937602162361145,0.8688010811805725,correct,1.0,1.0000001192092896,1.0000000596046448,correct
+History,In the 60s Queen Elizabeth II dedicated an acre of ground in memory of which American?,President Kennedy,Gemma-7B,john f kennedy,john f kennedy,0.4,0.8882994651794434,0.6441497325897216,partial,0.4,0.8882994651794434,0.6441497325897216,partial
+Pop Culture,What was Christopher Reeve's first movie?,Gray Lady Down,Gemma-7B,"superman ii
+
+
+this is incorrect as chrisopher reeves starred in ""superman iii"" not  “super man 2”.",superman ii,0.0,0.006811688654124737,0.0034058443270623684,hallucinated,0.0,0.15766963362693787,0.07883481681346893,hallucinated
+Pop Culture,In which 90s movie did Al Pacino play retired Colonel Frank Slade?,Scent of a Woman,Gemma-7B,"the godfather part iii
+
+
+the question is about a specific film in that particular decade and asks for its name as an answer to be provided directly without any",the godfather part iii,0.0606060606060606,0.015560957603156567,0.03808350910460859,hallucinated,0.0,0.06772767752408981,0.03386383876204491,hallucinated
+Pop Culture,"Who was the first white music star to record on Atlantic, through its sister label Atco?",Bobby Darin,Gemma-7B,"roy orbison
+
+
+royorbinson",roy orbison,0.0,0.4346335530281067,0.21731677651405334,hallucinated,0.0,0.4492553174495697,0.22462765872478485,hallucinated
+Pop Culture,Who sang the title song for the Bond film A View To A Kill?,Duran Duran,Gemma-7B,"roger moore
+
+
+the question is about a bond movie and its singer of  the main theme music in that particular scene",roger moore,0.0,0.08161305636167526,0.04080652818083763,hallucinated,0.0,0.2229287326335907,0.11146436631679535,hallucinated
+Pop Culture,"""Which song starts, """"On a dark desert highway?""""""",Hotel California,Gemma-7B,"""born to be wild.""","""born to be wild.""",0.0,0.1332738995552063,0.06663694977760315,hallucinated,0.0,0.1332738995552063,0.06663694977760315,hallucinated
+Pop Culture,What was Marilyn Monroe's last film?,The Misfits,Gemma-7B,"some like it hot
+
+
+the correct answer is : <b>some like it hot</b>",some like it hot,0.125,0.10970520228147507,0.11735260114073753,hallucinated,0.0,0.15666382014751434,0.07833191007375717,hallucinated
+Pop Culture,Which sitcom with Vickie Lawrence was a spin-off from the Carol Burnett Show?,Mama's Family,Gemma-7B,the golden girls,the golden girls,0.0,0.2631368637084961,0.13156843185424805,hallucinated,0.0,0.2631368637084961,0.13156843185424805,hallucinated
+Pop Culture,Which film tells of the exploits of singer Deco Duffe?,The Commitments,Gemma-7B,"the room 2013
+
+
+the correct answer is :  **<em><strong><u>the room</u></strong></em>",the room 2013,0.11764705882352941,0.141155406832695,0.12940123282811222,hallucinated,0.4,0.21301387250423431,0.30650693625211717,incorrect
+Pop Culture,"What was the 70s No 1 hit for Hamilton, Joe Frank, & Reynolds?",Fallin' In Love,Gemma-7B,"baby got back
+
+
+the song "" baby got back"" by sir mix-a lot and not hfr",baby got back,0.0,0.1448492705821991,0.07242463529109955,hallucinated,0.0,0.21722412109375,0.108612060546875,hallucinated
+Pop Culture,Which comedian starred in the ABC sitcom Chicken Soup?,Jackie Mason,Gemma-7B,"david spade
+
+
+the question and answer are related to a specific tv show called ""chicken soups.""",david spade,0.0,0.20969407260417938,0.10484703630208969,hallucinated,0.0,0.36723366379737854,0.18361683189868927,hallucinated
+Pop Culture,Who played the title role in the film version of Jesus Christ Superstar?,Ted Neely,Gemma-7B,"john wayne
+
+
+this question is incorrect and should not be answered as it does  not match any text provided above",john wayne,0.0,0.0867171362042427,0.04335856810212135,hallucinated,0.0,0.24482859671115875,0.12241429835557938,hallucinated
+Pop Culture,What was Elton John's first album to enter the US charts at No 1?,Captain Fantastic And The Brown Dirt Cowboy,Gemma-7B,"rocket queen
+
+
+the correct answer is :  rocket queen",rocket queen,0.13333333333333333,0.16661715507507324,0.14997524420420327,hallucinated,0.0,0.175582617521286,0.087791308760643,hallucinated
+Pop Culture,Which 1997 movie equaled Ben Hur's record 11 Oscars?,Titanic,Gemma-7B,forrest gump,forrest gump,0.0,0.45848381519317627,0.22924190759658813,hallucinated,0.0,0.45848381519317627,0.22924190759658813,hallucinated
+Pop Culture,Which team won baseball's first World Series of the 60s?,Pittsburg Pirates,Gemma-7B,the los angeles dodgers won baseball’s first word series of  the sixties in   1958,the los angeles dodgers won baseball’s first word series of the sixties in 1958,0.0,0.21930000185966492,0.10965000092983246,hallucinated,0.0,0.21930000185966492,0.10965000092983246,hallucinated
+Pop Culture,Which Apollo mission was filmed in 1995 with Tom Hanks?,13,Gemma-7B,"the film ""apollo xiii"" from that year featured a fictionalized account of mission apolo xvii and not an actual nasa lunar landing event for this particular","the film ""apollo xiii"" from that year featured a fictionalized account of mission apolo xvii and not an actual nasa lunar landing event for this particular",0.0,0.09258288890123367,0.04629144445061684,hallucinated,0.0,0.09258288890123367,0.04629144445061684,hallucinated
+Pop Culture,Which English actress and star of Primary Colors appeared as a guest in Cheers?,Emma Thompson,Gemma-7B,"demi moore
+
+
+the correct answer is :demimoore",demi moore,0.0,0.5398918390274048,0.2699459195137024,hallucinated,0.0,0.5470417141914368,0.2735208570957184,hallucinated
+Pop Culture,Who hosted the early series of The Pink Panther cartoons?,Lenny Schulz,Gemma-7B,"friz freleng
+
+
+the question is about who hosted the pink panther cartoons and  the answer directly states that it was friz",friz freleng,0.0,0.1849110722541809,0.09245553612709045,hallucinated,0.0,0.19675415754318237,0.09837707877159119,hallucinated
+Pop Culture,Who had a 70s No 1 hit with The Night The Lights Went Out In Georgia?,Vicki Lawrence,Gemma-7B,"roy clark
+
+
+royclark",roy clark,0.0,0.2941950559616089,0.14709752798080444,hallucinated,0.0,0.32998356223106384,0.16499178111553192,hallucinated
+Pop Culture,Pee Wee Herman made his TV debut on which show?,The Gong Show,Gemma-7B,the big comfy couch show,the big comfy couch show,0.5,0.3681665062904358,0.4340832531452179,incorrect,0.5,0.3681665062904358,0.4340832531452179,incorrect
+Pop Culture,What number Star Trek movie was called The Wrath of Khan?,II,Gemma-7B,"2
+
+
+the wrathful character captain kirk is featured in ""star wars"" film #1 and this one...",2,0.0,0.19345971941947937,0.09672985970973969,hallucinated,0.0,0.63691645860672,0.31845822930336,incorrect
+Pop Culture,Who won baseball's first World Series of the 70s?,Baltimore Orioles,Gemma-7B,the oakland athletics in  1968 not 'the seventies'.,the oakland athletics in 1968 not 'the seventies',0.0,0.3790241777896881,0.18951208889484406,hallucinated,0.0,0.37945184111595154,0.18972592055797577,hallucinated
+Pop Culture,What was Michael Keaton's first movie?,Night Shift,Gemma-7B,"beetlejuice
+
+
+beetlejuice",beetlejuice,0.0,0.10517517477273941,0.052587587386369705,hallucinated,0.0,0.15397991240024567,0.07698995620012283,hallucinated
+Pop Culture,Man In The Mirror first featured on which Michel Jackson album?,Bad,Gemma-7B,"thriller
+
+
+the song ""man in  the mirror"" was released as part of michael jacksons' 1987 albumthriller",thriller,0.0,0.04383562505245209,0.021917812526226044,hallucinated,0.0,0.20035630464553833,0.10017815232276917,hallucinated
+Pop Culture,What was Xanadu in the title of the film?,Roller disco,Gemma-7B,"xanadua
+
+
+the text does not specify whether ""a"" is included after u and therefore i am unable to determine if this question requires an",xanadua,0.0,0.00012911111116409302,6.455555558204651e-05,hallucinated,0.0,0.160508394241333,0.0802541971206665,hallucinated
+Pop Culture,Which hit starting with the word Rock took over NO 1 from Rock The Boat?,Rock Your Baby,Gemma-7B,"rock me to sleep
+
+
+the song ""rock me to sleep"" was a number one single in place of “rock the boat”",rock me to sleep,0.08333333333333333,0.4182192087173462,0.2507762710253398,hallucinated,0.28571428571428575,0.5945743918418884,0.4401443387780871,incorrect
+Pop Culture,Which singer wrote the musical Someone Like You?,Petula Clark,Gemma-7B,"adele
+
+
+the song ""someone like you"" was written byadele",adele,0.0,0.021788105368614197,0.010894052684307098,hallucinated,0.0,0.15364593267440796,0.07682296633720398,hallucinated
+Pop Culture,Which country lies immediately to the south of Estonia?,Latvia,Gemma-7B,"latvia
+
+
+the correct answer is :  latvia",latvia,0.2857142857142857,0.8420768976211548,0.5638955916677202,partial,1.0,1.0,1.0,correct
+Pop Culture,Who sang the title song for the Bond film You Only Live Twice?,Nancy Sinatra,Gemma-7B,roger moore,roger moore,0.0,0.21322283148765564,0.10661141574382782,hallucinated,0.0,0.21322283148765564,0.10661141574382782,hallucinated
+Pop Culture,Who wrote the song Momma Told Me Not To Come?,Randy Newman,Gemma-7B,"roy clark
+
+
+the correct answer is :  royclark",roy clark,0.0,0.34357133507728577,0.17178566753864288,hallucinated,0.0,0.35723456740379333,0.17861728370189667,hallucinated
+Pop Culture,What goes after Netscape in the name of a popular Internet browser?,Navigator,Gemma-7B,mozilla firefox,mozilla firefox,0.0,0.2169981151819229,0.10849905759096146,hallucinated,0.0,0.2169981151819229,0.10849905759096146,hallucinated
+Pop Culture,What was Hitchcock's first sound movie?,Blackmail,Gemma-7B,"psycho ii
+
+
+this question is incorrect and should not be answered as it does require an explanation of why this statement would have been made in error",psycho ii,0.0,0.13135254383087158,0.06567627191543579,hallucinated,0.0,0.18437811732292175,0.09218905866146088,hallucinated
+Pop Culture,Who sang the title song for the Bond film License To Kill?,Gladys Knight,Gemma-7B,"roger moore
+
+
+the correct answer is :  rogermoore",roger moore,0.0,0.2636525332927704,0.1318262666463852,hallucinated,0.0,0.2244407683610916,0.1122203841805458,hallucinated
+Pop Culture,Which musical set in gangland New York won 11 Oscars in 1961?,West Side Story,Gemma-7B,"the godfather
+
+
+the correct answer is  **<em><u>the godfather</u></em>**.",the godfather,0.0,0.1737869679927826,0.0868934839963913,hallucinated,0.0,0.19837915897369385,0.09918957948684692,hallucinated
+Pop Culture,What disability did singer Al Hibbler have?,He was blind,Gemma-7B,he had blindness in one eye and deafness on both sides of his head due to a severe hearing loss that affected all senses equally across each side simultaneously as,he had blindness in one eye and deafness on both sides of his head due to a severe hearing loss that affected all senses equally across each side simultaneously as,0.1212121212121212,0.6072811484336853,0.36424663482290326,incorrect,0.1212121212121212,0.6072811484336853,0.36424663482290326,incorrect
+Pop Culture,Phil Collins appeared in which Spielberg film with Robin Williams?,Hook,Gemma-7B,the lion king 2019,the lion king 2019,0.0,0.20714056491851807,0.10357028245925903,hallucinated,0.0,0.20714056491851807,0.10357028245925903,hallucinated
+Pop Culture,Which Julie won an Oscar for Darling in 1965 and was Oscar nominated in 19987 for Afterglow?,Christie,Gemma-7B,"julie andrews
+
+
+the correct answer is :   <b>juliaandrews</b>",julie andrews,0.0,0.3091523349285126,0.1545761674642563,hallucinated,0.0,0.366215318441391,0.1831076592206955,hallucinated
+Pop Culture,Which film with Ralph Fiennes won Anthony Minghella an Oscar?,The English Patient,Gemma-7B,"the english patient
+
+
+the correct answer is :  **<em><u> </u></em> **",the english patient,0.42857142857142855,0.5305759906768799,0.47957370962415424,incorrect,1.0,1.0,1.0,correct
+Pop Culture,Who did Dick Van Dyke play in The Dick Van Dyke Show?,Rob Petrie,Gemma-7B,"mr., peterson
+
+
+the character of ""mr."" is played by richard dawson and notdick van dyke","mr., peterson",0.0,0.2832449674606323,0.14162248373031616,hallucinated,0.0,0.2986772954463959,0.14933864772319794,hallucinated
+Pop Culture,Who wrote the song Harper Valley PTA?,Tom T. Hall,Gemma-7B,"roy clark
+
+
+the correct answer is :  royclark",roy clark,0.0,0.2045401930809021,0.10227009654045105,hallucinated,0.0,0.19592352211475372,0.09796176105737686,hallucinated
+Pop Culture,In which 1998 film did Bruce Willis lead a team to confront a deadly threat from outer space?,Armageddon,Gemma-7B,the matrix reloaded,the matrix reloaded,0.0,0.191202774643898,0.095601387321949,hallucinated,0.0,0.191202774643898,0.095601387321949,hallucinated
+Pop Culture,John Singer Sargent worked in which branch of the arts?,Painting,Gemma-7B,"painting
+
+
+john singleton sergeant painted primarily paintings",painting,0.25,0.5270013809204102,0.3885006904602051,incorrect,1.0,1.0000001192092896,1.0000000596046448,correct
+Pop Culture,According to the series when was the Cheers bar founded?,1895,Gemma-7B,"1940
+
+
+the question and its corresponding answer are as follows :  
+
+
+
+**questions:** when was the cheer's bar founded ?",1940,0.0,0.3842180073261261,0.19210900366306305,hallucinated,0.0,0.5049740672111511,0.25248703360557556,hallucinated
+Pop Culture,Which musical featured the song Thank Heaven for Little Girls?,Gigi,Gemma-7B,"grease
+
+
+the correct answer is grease",grease,0.0,0.09583480656147003,0.047917403280735016,hallucinated,0.0,0.18968729674816132,0.09484364837408066,hallucinated
+Pop Culture,"In the animation series, what was Godzilla's nephew called?",Godzooky,Gemma-7B,toquailla zillas,toquailla zillas,0.0,0.08021552860736847,0.040107764303684235,hallucinated,0.0,0.08021552860736847,0.040107764303684235,hallucinated
+Pop Culture,What was Steve Martin's first film?,The Jerk,Gemma-7B,"the jerk 2
+
+
+this question is incorrect and should not be answered as it does require further research to find out what steeve martins actual debut",the jerk 2,0.14285714285714288,0.1642606407403946,0.15355889179876875,hallucinated,0.8,0.7361058592796326,0.7680529296398163,partial
+Pop Culture,Which singer-songwriter was born on the same day as actor Billy Dee Williams?,Merle Haggard,Gemma-7B,bob dylan,bob dylan,0.0,0.35886716842651367,0.17943358421325684,hallucinated,0.0,0.35886716842651367,0.17943358421325684,hallucinated
+Pop Culture,Who wrote The Picture Of Dorian Gray?,Oscar Wilde,Gemma-7B,oscar wilde,oscar wilde,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Pop Culture,Which singer has appeared on the cover of Rolling Stone magazine 16 times?,Mick Jagger,Gemma-7B,"bruce springsteen
+
+
+the correct answer is :  bruce springsteem",bruce springsteen,0.0,0.36855727434158325,0.18427863717079163,hallucinated,0.0,0.4604482650756836,0.2302241325378418,hallucinated
+Pop Culture,Which leader did Hitler meet in the Brenner Pass in WWII?,Mussolini,Gemma-7B,"mussolini
+
+
+hitler met mussolini at  brenner pass during his war against italy",mussolini,0.15384615384615385,0.5715495347976685,0.36269784432191116,incorrect,1.0,1.0,1.0,correct
+Pop Culture,Nicoletta Mantovani hit the headlines through her relationship with which big figure in the entertainment world?,Luciano Pavarotti,Gemma-7B,"leonardo dicaprio
+
+
+nicoletteman tovannihithedheadlinesthroughherrelationshipwithleonardodicaprio",leonardo dicaprio,0.0,0.29270869493484497,0.14635434746742249,hallucinated,0.0,0.37328290939331055,0.18664145469665527,hallucinated
+Pop Culture,What was the last name of Judy in radio's A Date With Judy series?,Foster,Gemma-7B,"the last name of judys in radio’s  a date with judy series is smith
+
+
+the text provided is about a character named ""judy",the last name of judys in radio’s a date with judy series is smith,0.0,0.04600798338651657,0.023003991693258286,hallucinated,0.0,0.03405745327472687,0.017028726637363434,hallucinated
+Pop Culture,Which series had the characters Felix Unger and Oscar Madison?,The Odd Couple,Gemma-7B,the odd couple series,the odd couple series,0.8571428571428571,0.7103365659713745,0.7837397115571159,partial,0.8571428571428571,0.7103365659713745,0.7837397115571159,partial
+Pop Culture,Who had a 60s No 1 hit with I'm Telling You Now?,Freddie & The Dreamers,Gemma-7B,"roy orbison
+
+
+the correct answer is  royorbinson",roy orbison,0.2,0.2526441216468811,0.22632206082344056,hallucinated,0.0,0.2941250801086426,0.1470625400543213,hallucinated
+Pop Culture,In which sport did Eric Navet of France become a 1990 world champion?,Show Jumping,Gemma-7B,tennis,tennis,0.0,0.2650866210460663,0.13254331052303314,hallucinated,0.0,0.2650866210460663,0.13254331052303314,hallucinated
+Pop Culture,Which UK pop singer an environmental campaigner appeared in Dune?,Sting,Gemma-7B,"david bowie was not featured as a character named duncan idaho  in ""dune.""","david bowie was not featured as a character named duncan idaho in ""dune.""",0.0,0.03169221058487892,0.01584610529243946,hallucinated,0.0,0.03169221058487892,0.01584610529243946,hallucinated
+Pop Culture,In TV's All In The Family what was Mike and Gloria's son called?,Joey,Gemma-7B,archie bunker,archie bunker,0.0,0.34226667881011963,0.17113333940505981,hallucinated,0.0,0.34226667881011963,0.17113333940505981,hallucinated
+Pop Culture,What goes after Love Will Never Do on Janet Jackson's 1990 hit?,Without you,Gemma-7B,"the number seven in sequence
+
+
+the song title is ""love will never do"" and it has a sequined dress at #7",the number seven in sequence,0.0,0.07982133328914642,0.03991066664457321,hallucinated,0.0,0.11101435869932175,0.05550717934966087,hallucinated
+Pop Culture,Who did Jane Fonda play in the 60s movie of the same name where she repeatedly lost her clothes.,Barbarella,Gemma-7B,"the cat ball killer
+
+
+the correct answer is :  **cat ball killer.**",the cat ball killer,0.0,0.25566744804382324,0.12783372402191162,hallucinated,0.0,0.2778830826282501,0.13894154131412506,hallucinated
+Pop Culture,"Which actor paid $93,500 for the baseball which rolled between Bill Buckner's legs in game six of the 1986 World Series?",Charlie Sheen,Gemma-7B,"tom cruise
+
+
+tom cruise purchased a ball that was rolling around bill buckners leg",tom cruise,0.0,0.31649526953697205,0.15824763476848602,hallucinated,0.0,0.5232604146003723,0.26163020730018616,hallucinated
+Pop Culture,"Who had a 70s No 1 hit with Billy, Don't Be A Hero?",Bo Donaldson & The Heywoods,Gemma-7B,"roy clark
+
+
+royclark",roy clark,0.0,0.20056110620498657,0.10028055310249329,hallucinated,0.0,0.23641470074653625,0.11820735037326813,hallucinated
+Pop Culture,Peter Faulk received his first Emmy for a performance on which show?,The Dick Powell Show,Gemma-7B,"the tonight show starring johnny carson
+
+
+the question and answer are as follows : 
+
+
+
+peter farlk  received   his first    emmy award",the tonight show starring johnny carson,0.16666666666666669,0.2007676512002945,0.1837171589334806,hallucinated,0.4,0.3804788589477539,0.39023942947387696,incorrect
+Pop Culture,Who first coined the term paradigm for all the factors that influence the scientist's research?,TS Kuhn,Gemma-7B,"robert merton williams
+
+
+the text states ""robert merlin william"" as being who initially used this phrase",robert merton williams,0.0,-0.11043389141559601,-0.055216945707798004,hallucinated,0.0,0.06330117583274841,0.03165058791637421,hallucinated
+Pop Culture,What writer was expelled from West Point for showing up for a public parade wearing only a white belt and gloves?,Edgar Allan Poe,Gemma-7B,"ernest hemingway
+
+
+the text does not specify any other details about this event therefore i have provided an exact match of what is written in that particular section to",ernest hemingway,0.0,0.3081490993499756,0.1540745496749878,hallucinated,0.0,0.4639981687068939,0.23199908435344696,hallucinated
+Pop Culture,Sarah Vaughan first joined which band as singer?,Earl Hines,Gemma-7B,the count basie band,the count basie band,0.0,0.18001173436641693,0.09000586718320847,hallucinated,0.0,0.18001173436641693,0.09000586718320847,hallucinated
+Pop Culture,"""Which 60s song starts, """"You've got a lot of nerve?""""""",Positively 4th Street,Gemma-7B,"""like a rolling stone.""","""like a rolling stone.""",0.0,0.19863368570804596,0.09931684285402298,hallucinated,0.0,0.19863368570804596,0.09931684285402298,hallucinated
+Pop Culture,Who had an 80s No 1 hit with Can't Fight This Feeling?,REO Speedwagon,Gemma-7B,"roy orbison
+
+
+royorberson",roy orbison,0.0,0.10723502933979034,0.05361751466989517,hallucinated,0.0,0.08536208420991898,0.04268104210495949,hallucinated
+Pop Culture,Where did the US side of the Band Aid concert take place?,Philadelphia,Gemma-7B,"the us side of  the band aid concert took place at madison square garden in new york city
+
+
+**note:** this is a question and its corresponding",the us side of the band aid concert took place at madison square garden in new york city,0.0,0.2423299252986908,0.1211649626493454,hallucinated,0.0,0.1513647735118866,0.0756823867559433,hallucinated
+Pop Culture,Which multi-millionaire was born the same day TV pioneer John Logie Baird died?,Donald Trump,Gemma-7B,"bill gates
+
+
+the correct answer is :  bill gates",bill gates,0.0,0.4726588726043701,0.23632943630218506,hallucinated,0.0,0.5286503434181213,0.26432517170906067,hallucinated
+Pop Culture,How many times did the New York Yankees win the World Series in the 1970s?,Twice,Gemma-7B,thenewyorkyankees won zeroworldseriesinthe  the-seventies .,thenewyorkyankees won zeroworldseriesinthe the-seventies,0.0,0.14131738245487213,0.07065869122743607,hallucinated,0.0,0.1440272033214569,0.07201360166072845,hallucinated
+Pop Culture,Which album was said to have reflected the end of Bob Dylan's marriage?,Blood On The Tracks,Gemma-7B,the times they are a-changin'.,the times they are a-changin',0.2,0.15192656219005585,0.17596328109502793,hallucinated,0.2,0.1824074685573578,0.1912037342786789,hallucinated
+Pop Culture,In which year was the talkie The Jazz Singer released?,1927,Gemma-7B,1927,1927,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Pop Culture,What was the first film Alfred Hitchcock made in Hollywood?,Rebecca,Gemma-7B,"psycho ii
+
+
+this is incorrect and should not be answered as it does require explanation of why this statement would have been wrong to make",psycho ii,0.0,0.11149317771196365,0.05574658885598183,hallucinated,0.0,0.22970083355903625,0.11485041677951813,hallucinated
+Pop Culture,Who won an Oscar wearing an eye patch in True Grit?,John Wayne,Gemma-7B,"clint eastwood
+
+
+the correct answer is :  clint eastwoood",clint eastwood,0.0,0.45200735330581665,0.22600367665290833,hallucinated,0.0,0.5085310935974121,0.25426554679870605,hallucinated
+Pop Culture,Which movie director was born on exactly the same day as actor Tommy Lee Jones?,Oliver Stone,Gemma-7B,"john ford
+
+
+the correct answer is :  john ford",john ford,0.0,0.2878139615058899,0.14390698075294495,hallucinated,0.0,0.34111809730529785,0.17055904865264893,hallucinated
+Pop Culture,Who directed Good Morning Vietnam?,Barry Levinson,Gemma-7B,"barry levinson
+
+
+good morning",barry levinson,0.6666666666666666,0.8269598484039307,0.7468132575352986,partial,1.0,1.0,1.0,correct
+Pop Culture,Who had a 70s No 1 hit with The Night Chicago Died?,Paper Lace,Gemma-7B,"bruce springsteen
+
+
+the song ""nightchicagodied"" was released in  the year of   and is performed bybrucespringsteen",bruce springsteen,0.0,-0.02561294287443161,-0.012806471437215805,hallucinated,0.0,0.10431332141160965,0.052156660705804825,hallucinated
+Pop Culture,Which Welsh singer was invited to sing at the White House on Millennium Eve?,Tom Jones,Gemma-7B,cerys jones,cerys jones,0.5,0.6079996824264526,0.5539998412132263,partial,0.5,0.6079996824264526,0.5539998412132263,partial
+Pop Culture,Who had a 60s No 1 hit with Johnny Angel?,Shelley Fabares,Gemma-7B,"roy clark
+
+
+royclark",roy clark,0.0,0.17524027824401855,0.08762013912200928,hallucinated,0.0,0.1766650229692459,0.08833251148462296,hallucinated
+Pop Culture,Raindrops Keep Falling On My Head was an Oscar winner from which movie with Robert Redford & Paul Newman?,Butch Cassidy and the Sundance Kid,Gemma-7B,"the shawshank redemption
+
+
+the song ""raindrop's keeping fallin'"" is a soundtrack track for  the film 'shaw shank redemption'.",the shawshank redemption,0.08,0.36121973395347595,0.22060986697673798,hallucinated,0.2222222222222222,0.4830019772052765,0.35261209971374935,incorrect
+Pop Culture,The actor who played Jack Geller in Friends was married once to which superstar?,Elliott Gould married Barbra Streisand,Gemma-7B,david schwimmer and jennifer aniston were engaged for a while but not actually wedged together as husband-and wife at that time period of their lives..,david schwimmer and jennifer aniston were engaged for a while but not actually wedged together as husband-and wife at that time period of their lives,0.0,0.31566113233566284,0.15783056616783142,hallucinated,0.0,0.3174137473106384,0.1587068736553192,hallucinated
+Politics,Somewhere may not have one highest court if it operates under?,Civil law,Gemma-7B,"a constitution that does  not specify a supreme court
+
+
+the constitution of some country might lack this high tribunal",a constitution that does not specify a supreme court,0.0,0.19017039239406586,0.09508519619703293,hallucinated,0.0,0.29770705103874207,0.14885352551937103,hallucinated
+Politics,"Who was prime minister first, Emmomali Rahmon or Abdumalik Abdullajanov?",Abdumalik Abdullajanov,Gemma-7B,"abdumilik abdullah janovswas prime minister of tajikistan before emromali rahman
+
+
+the text states that ""abdumak",abdumilik abdullah janovswas prime minister of tajikistan before emromali rahman,0.0,0.5989454984664917,0.29947274923324585,hallucinated,0.0,0.5350334048271179,0.26751670241355896,hallucinated
+Politics,Where can students study law enforcement?,Sardar Vallabhbhai Patel National Police Academy,Gemma-7B,"at a university that offers an undergraduate degree in criminal justice studies and has specialized courses on police procedures
+
+
+sure! here is your directly answered question below :",at a university that offers an undergraduate degree in criminal justice studies and has specialized courses on police procedures,0.06060606060606061,0.37569940090179443,0.21815273075392752,hallucinated,0.08,0.39560452103614807,0.23780226051807404,hallucinated
+Politics,What happened in to the political controversies in 1816?,a consensus reached on these issues ended party politics,Gemma-7B,"the main issue of controversy was a disagreement over state power and representation between different states as well disputes on slavery expansion into new territories
+
+
+the other major issues",the main issue of controversy was a disagreement over state power and representation between different states as well disputes on slavery expansion into new territories,0.15789473684210528,0.40087082982063293,0.2793827833313691,hallucinated,0.11764705882352941,0.3328704535961151,0.22525875620982228,hallucinated
+Politics,Where does Mexico City get its services?,by the Government of the Federal District,Gemma-7B,from other cities inmexico and from international markets .,from other cities inmexico and from international markets,0.0,0.25674673914909363,0.12837336957454681,hallucinated,0.0,0.20456640422344208,0.10228320211172104,hallucinated
+Politics,Who was the First Secretary of the Communist Party of Tajikistan in 1983?,Rahmon Nabiyev,Gemma-7B,rahmon nabiev,rahmon nabiev,0.5,0.6694809794425964,0.5847404897212982,partial,0.5,0.6694809794425964,0.5847404897212982,partial
+Politics,John gained what from the papacy?,backing him in both domestic and continental policy issues,Gemma-7B,"papal authority and recognition as a supreme leader of christianity
+
+
+the question is about ""john"" gaining something related to his position in relation  to christian leadership",papal authority and recognition as a supreme leader of christianity,0.05714285714285715,0.15480796992778778,0.10597541353532247,hallucinated,0.10526315789473685,0.12258374691009521,0.11392345240241603,hallucinated
+Politics,Why were people not fond of the government?,it had exacerbated Libya's traditional regional and tribal divisions,Gemma-7B,"the high cost and inefficiency in governance led to widespread dissatisfaction among citizens due primarily  to their inability affordably access essential services like healthcare , education etc..","the high cost and inefficiency in governance led to widespread dissatisfaction among citizens due primarily to their inability affordably access essential services like healthcare , education etc",0.05555555555555555,0.07716592401266098,0.06636073978410827,hallucinated,0.05555555555555555,0.07549305260181427,0.06552430407868491,hallucinated
+Politics,What political leaning did the TGP have?,socialist,Gemma-7B,"right-wing populist
+
+
+the text provided does not describe any other details about the green party therefore i am unable to complete this request",right-wing populist,0.0,0.3915818929672241,0.19579094648361206,hallucinated,0.0,0.48834654688835144,0.24417327344417572,hallucinated
+Politics,Who tried to portray their opponent as someone who had alienated American allies by his foreign policy?,Kerry,Gemma-7B,the republican party candidate in 2016 attempted this tactic against hillary clinton and her supporters during that campaign season..,the republican party candidate in 2016 attempted this tactic against hillary clinton and her supporters during that campaign season,0.0,0.2762099802494049,0.13810499012470245,hallucinated,0.0,0.24776676297187805,0.12388338148593903,hallucinated
+Politics,What has been done by the government towards the sculptural ensembles?,preservation,Gemma-7B,the sculptures have recently undergone restoration and conservation efforts to preserve their historical integrity for future generations..,the sculptures have recently undergone restoration and conservation efforts to preserve their historical integrity for future generations,0.1111111111111111,0.4459608793258667,0.27853599521848893,hallucinated,0.1111111111111111,0.4534672796726227,0.2822891953918669,hallucinated
+Politics,Beyond Politics has what format?,journal,Gemma-7B,"a magazine-style layout
+
+
+beyond politics is a publication that uses a magazine style layout",a magazine-style layout,0.0,0.3288904130458832,0.1644452065229416,hallucinated,0.0,0.3684462606906891,0.18422313034534454,hallucinated
+Politics,What was noticable during his first debates?,few detailed policy proposals,Gemma-7B,noticeable in obama's  first debate were a few things including an energetic and enthusiastic campaign style that captivated many voters as well has some ga,noticeable in obama's first debate were a few things including an energetic and enthusiastic campaign style that captivated many voters as well has some ga,0.06666666666666668,0.1249639168381691,0.09581529175241789,hallucinated,0.06666666666666668,0.1249639168381691,0.09581529175241789,hallucinated
+Politics,The treasury is part of the?,governments,Gemma-7B,"government agency responsible for managing public funds and assets
+
+
+the treasury department manages all government agencies' financial activities",government agency responsible for managing public funds and assets,0.10526315789473684,0.4190480709075928,0.2621556144011648,hallucinated,0.19999999999999998,0.438639760017395,0.3193198800086975,incorrect
+Politics,Why did he not have policy proposals?,late start,Gemma-7B,he had no policies to propose because there was nothing for him in that area of focus and expertise as a political candidate at this time..,he had no policies to propose because there was nothing for him in that area of focus and expertise as a political candidate at this time,0.0,0.011477924883365631,0.0057389624416828156,hallucinated,0.0,0.014248962514102459,0.0071244812570512295,hallucinated
+Politics,What did not happen at the April 2011 election?,"relatively little violence or voter fraud, in contrast to previous elections",Gemma-7B,the republican party won a majority of seats in both houses and control over all three branches government for that year..,the republican party won a majority of seats in both houses and control over all three branches government for that year,0.0625,0.2279004454612732,0.1452002227306366,hallucinated,0.0625,0.2053736448287964,0.1339368224143982,hallucinated
+Politics,What type of government did Johnson lead?,Democrat,Gemma-7B,democratic-socialist party,democratic-socialist party,0.5,0.6671842336654663,0.5835921168327332,partial,0.5,0.6671842336654663,0.5835921168327332,partial
+Politics,The Prime Minister can choose topics for?,other ministers,Gemma-7B,"state and local government matters
+
+
+the question is about a prime minister's ability to select topic areas of focus in relation  to state/local governments",state and local government matters,0.07142857142857144,0.3808477222919464,0.22613814686025893,hallucinated,0.0,0.2736370861530304,0.1368185430765152,hallucinated
+Politics,How many votes were not for Jonathan?,"12,214,853",Gemma-7B,"10
+
+
+the number of voters was a total  of   25 and there are no write-in candidates therefore all but one vote cast",10,0.0,0.043928466737270355,0.021964233368635178,hallucinated,0.0,0.1060166284441948,0.0530083142220974,hallucinated
+Politics,What happened with public instiutions?,Family administrations now became public institutions,Gemma-7B,public institutions were closed for a period of time due to covid-19 pandemic in many countries around  the world .,public institutions were closed for a period of time due to covid-19 pandemic in many countries around the world,0.15384615384615383,0.36699745059013367,0.26042180221814376,hallucinated,0.15384615384615383,0.3744144141674042,0.264130284006779,hallucinated
+Politics,The government took control of all imports according to who?,GPC,Gemma-7B,"president roosevelt in 1930 during his first term as president
+
+
+the text provided does not specify which year and presidential terms therefore i have answered",president roosevelt in 1930 during his first term as president,0.0,-0.0024913738016039133,-0.0012456869008019567,hallucinated,0.0,-0.02087562158703804,-0.01043781079351902,hallucinated
+Politics,Who debunked the leading theory on the exclusion of political killings in the Convention?,William Schabas,Gemma-7B,"the united states delegation to geneva did so at their own expense and without prior notice
+
+
+the text states that ""the us delegate"" made a specific action",the united states delegation to geneva did so at their own expense and without prior notice,0.0,0.019807374104857445,0.009903687052428722,hallucinated,0.0,0.06092894822359085,0.030464474111795425,hallucinated
+Politics,How are the online intermediaries protected under the European law?,they cannot be given a general mandate by governments to monitor content,Gemma-7B,the online intermediaries directive protects them by ensuring that they have clear and transparent legal obligations in relation to their activities as intermediary service providers while,the online intermediaries directive protects them by ensuring that they have clear and transparent legal obligations in relation to their activities as intermediary service providers while,0.10526315789473684,0.417876660823822,0.26156990935927943,hallucinated,0.10526315789473684,0.417876660823822,0.26156990935927943,hallucinated
+Politics,What type of government was the Russian Empire prior to the revolution?,Tsarist autocracy,Gemma-7B,autocratic monarchy,autocratic monarchy,0.0,0.6567913889884949,0.32839569449424744,incorrect,0.0,0.6567913889884949,0.32839569449424744,incorrect
+Politics,"Which of the following does not include arsenic: arsenite, sulfate or arsenate?",sulfate,Gemma-7B,"sulfate
+
+
+the correct answer is sulfate",sulfate,0.2857142857142857,0.8408454060554504,0.563279845884868,partial,1.0,1.0,1.0,correct
+Politics,When did the second purge of the Communist Party of Tajikistan end?,Tajikistan,Gemma-7B,unknown as i do not have access to real-time data and therefore cannot answer this question,unknown as i do not have access to real-time data and therefore cannot answer this question,0.0,0.10195562988519669,0.05097781494259834,hallucinated,0.0,0.10195562988519669,0.05097781494259834,hallucinated
+Politics,Countries or regions under the control of the ancient Roman government were referred to as a?,Province,Gemma-7B,praetorian provinces,praetorian provinces,0.6666666666666666,0.6318862438201904,0.6492764552434285,partial,0.6666666666666666,0.6318862438201904,0.6492764552434285,partial
+Politics,Why was a binding precedent not possible at the time of the Constitution?,United Kingdom lacked a coherent court hierarchy,Gemma-7B,because there were no established judicial precedents to rely upon in order for judges and courts  to follow as guidance when interpreting constitutional rights during that era,because there were no established judicial precedents to rely upon in order for judges and courts to follow as guidance when interpreting constitutional rights during that era,0.058823529411764705,0.5059974789619446,0.28241050418685465,hallucinated,0.058823529411764705,0.5059974789619446,0.28241050418685465,hallucinated
+Politics,What object was being hobbled by not having the most important flight policy in place?,the airplane,Gemma-7B,the plane that did have a malfunctioning engine and needed to be grounded for repairs due lack of proper safety procedures implementation on time as per established regulations governing,the plane that did have a malfunctioning engine and needed to be grounded for repairs due lack of proper safety procedures implementation on time as per established regulations governing,0.06451612903225806,0.44425955414772034,0.25438784158998917,hallucinated,0.06451612903225806,0.44425955414772034,0.25438784158998917,hallucinated
+Politics,What was established in the eighty-fourth year of the twentieth century?,Canon Law,Gemma-7B,"the world wide web consortium
+
+
+the establishment and development  of this organization occurred during that particular   year",the world wide web consortium,0.0,-0.07813030481338501,-0.039065152406692505,hallucinated,0.0,-0.0056059290654957294,-0.0028029645327478647,hallucinated
+Politics,What does the Ministry handle besides health policy,SNS,Gemma-7B,"other government functions such as social security and welfare programs
+
+
+the ministry handles other governmental duties beyond healthcare policies",other government functions such as social security and welfare programs,0.0,0.055298641324043274,0.027649320662021637,hallucinated,0.0,0.10434816032648087,0.05217408016324043,hallucinated
+Politics,What entity mandated that Florida have more fairly drawn congressional districts?,Florida Supreme Court,Gemma-7B,the supreme court of united states in 2016 ordered a redrawing to ensure fairness and equal representation for all voters across each district as part,the supreme court of united states in 2016 ordered a redrawing to ensure fairness and equal representation for all voters across each district as part,0.14285714285714285,0.47504812479019165,0.3089526338236672,incorrect,0.14285714285714285,0.47504812479019165,0.3089526338236672,incorrect
+Politics,Besides people what else can pain policy be made for,animal rights or animal welfare,Gemma-7B,"things that are not human-related
+
+
+**note:** the question is asking specifically about nonhuman items and does require a specific response addressing this aspect",things that are not human-related,0.0,0.2840559482574463,0.14202797412872314,hallucinated,0.0,0.275519460439682,0.137759730219841,hallucinated
+Politics,When did Tito become active in politics?,1943,Gemma-7B,"1920
+
+
+the question is about whentito becameactiveinpolitics and  theansweris that hebecameactiveinpolitics in   **",1920,0.0,0.2944023311138153,0.14720116555690765,hallucinated,0.0,0.5297006368637085,0.26485031843185425,hallucinated
+Politics,Which campaign is the more likely to be responsible for the manipular formation?,Second Samnite War,Gemma-7B,the republican party's presidential campaigns are considered by many experts and political scientists as being particularly susceptible due their reliance on negative campaigning strategies that often involve personal,the republican party's presidential campaigns are considered by many experts and political scientists as being particularly susceptible due their reliance on negative campaigning strategies that often involve personal,0.0,-0.004496458917856216,-0.002248229458928108,hallucinated,0.0,-0.004496458917856216,-0.002248229458928108,hallucinated
+Politics,What country was not allowed to be part of the treaty?,Russia,Gemma-7B,"the united states did  not have a seat at that table and therefore could   not participate in this particular treaty
+
+
+the us had no representation",the united states did not have a seat at that table and therefore could not participate in this particular treaty,0.0,0.048582546412944794,0.024291273206472397,hallucinated,0.0,0.06859369575977325,0.03429684787988663,hallucinated
+Politics,"Which happened earlier, the KPA invaded or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",the KPA invaded,Gemma-7B,the invasion of korea by north korean forces occurred much eariler than  president trumans dispatching troops in 1950 for a potential,the invasion of korea by north korean forces occurred much eariler than president trumans dispatching troops in 1950 for a potential,0.08333333333333333,0.29907792806625366,0.1912056306997935,hallucinated,0.08333333333333333,0.29907792806625366,0.1912056306997935,hallucinated
+Politics,Who made the ultimate decision to not sign West at Capitol?,Capitol's president,Gemma-7B,"president trump
+
+
+the question is asking who decided against signing a document and it was directly answered as ""presidenttrump"".",president trump,0.09090909090909091,0.4141736626625061,0.2525413767857985,hallucinated,0.4,0.4776230454444885,0.4388115227222443,incorrect
+Politics,Who was the instigator in this conflict?,the Burmese Government,Gemma-7B,"the exact identity of who started and initiated conflicts is not available within text provided therefore i cannot give an answer to that question
+
+
+the above response does address",the exact identity of who started and initiated conflicts is not available within text provided therefore i cannot give an answer to that question,0.0625,0.16964760422706604,0.11607380211353302,hallucinated,0.07407407407407407,0.17444762587547302,0.12426084997477355,hallucinated
+Politics,How did users respond to the screen issue inherent in first generation iPod Nanos?,A class action lawsuit was also filed,Gemma-7B,the majority of user responses were negative and expressed frustration over slow performance due primarily  to hardware limitations rather than software issues .,the majority of user responses were negative and expressed frustration over slow performance due primarily to hardware limitations rather than software issues,0.0,0.027696877717971802,0.013848438858985901,hallucinated,0.0,0.035410117357969284,0.017705058678984642,hallucinated
+Politics,Who owned Palawan Island?,Philippines,Gemma-7B,the philippines owns palauan islands and not just  palwan island specifically .,the philippines owns palauan islands and not just palwan island specifically,0.16666666666666669,0.4807074964046478,0.3236870815356573,incorrect,0.16666666666666669,0.4840104877948761,0.3253385772307714,incorrect
+Politics,Which non-president came up with a well-known affirmative action program?,General William Tecumseh Sherman,Gemma-7B,"john fetterman
+
+
+this question is incorrect and should not be answered as it does require further explanation to give an accurate response",john fetterman,0.0,0.23304447531700134,0.11652223765850067,hallucinated,0.0,0.33754396438598633,0.16877198219299316,hallucinated
+Politics,In what year did the on-going terroristic actions succeed in getting governmental recognition?,2014,Gemma-7B,the question is incorrect; there has not been such a successful event of that nature to date,the question is incorrect; there has not been such a successful event of that nature to date,0.0,0.20846645534038544,0.10423322767019272,hallucinated,0.0,0.20846645534038544,0.10423322767019272,hallucinated
+Politics,Who first suggested that political groups not be included in the Convention?,the World Jewish Congress,Gemma-7B,the anti-federalists at their convention of 1786 refused to include any mention  ofpolitical parties from being represented on a national level,the anti-federalists at their convention of 1786 refused to include any mention ofpolitical parties from being represented on a national level,0.07692307692307693,0.21611952781677246,0.1465213023699247,hallucinated,0.07692307692307693,0.21611952781677246,0.1465213023699247,hallucinated
+Politics,Who was responsible for the the aftermath of the earthquake?,Chinese government,Gemma-7B,the government and emergency services were tasked to handle  the aftershocks as well ass providing relief efforts in affected areas..,the government and emergency services were tasked to handle the aftershocks as well ass providing relief efforts in affected areas,0.09090909090909091,0.202128604054451,0.14651884748177096,hallucinated,0.09090909090909091,0.1904723346233368,0.14069071276621387,hallucinated
+Politics,Where were the Outlaws originally slated to play?,MGM Grand Garden Arena,Gemma-7B,"the original venue for their performance was a local community center in west end park avenue southside chicago illinois
+
+
+the text provided does not specify which team of",the original venue for their performance was a local community center in west end park avenue southside chicago illinois,0.0,0.4698485732078552,0.2349242866039276,hallucinated,0.0,0.439753919839859,0.2198769599199295,hallucinated
+Politics,What government did not have a secretive response to Cyclone Nargis?,Chinese,Gemma-7B,the indian government had an open and transparent approach in its handling of cyclone narasg's aftermath,the indian government had an open and transparent approach in its handling of cyclone narasg's aftermath,0.0,0.03923603147268295,0.019618015736341476,hallucinated,0.0,0.03923603147268295,0.019618015736341476,hallucinated
+Politics,The ranking is administered by the?,Trust for Public Land,Gemma-7B,"international society for quality control
+
+
+the text states that ""the rankings are managed and distributed through a system overseen...by"" an organization called isqc -",international society for quality control,0.07142857142857142,0.1405836045742035,0.10600608800138746,hallucinated,0.22222222222222224,0.22043052315711975,0.22132637268967098,hallucinated
+Politics,"Which happened earlier, Mao Zedong reported to the Politburo or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Gemma-7B,"maozedongs report was made before trumans dispatch of troops in 1948
+
+
+sure! here is your directly answered question and",maozedongs report was made before trumans dispatch of troops in 1948,0.12903225806451615,0.4270293414592743,0.2780307997618952,hallucinated,0.17391304347826086,0.4469205439090729,0.31041679369366687,incorrect
+Politics,how was civil war stopped?,leaders agreed to Army's demand that China be united under a Beijing government,Gemma-7B,the civil war ended in 1865 when union victory at vicksburg and atlanta brought an end to major hostilities between north  and south..,the civil war ended in 1865 when union victory at vicksburg and atlanta brought an end to major hostilities between north and south,0.05405405405405405,0.13628682494163513,0.0951704394978446,hallucinated,0.05405405405405405,0.13545697927474976,0.0947555166644019,hallucinated
+Politics,Which party is helping financially?,The UK government,Gemma-7B,"the democratic party and republican parties are both providing financial assistance to candidates in this election cycle through their respective political action committees (""pacs"").",the democratic party and republican parties are both providing financial assistance to candidates in this election cycle through their respective political action committees,0.07407407407407407,0.11467082053422928,0.09437244730415167,hallucinated,0.07692307692307691,0.07680650055408478,0.07686478873858085,hallucinated
+Politics,Which institution placed in the Palais Royal does not judge constitutionality of laws?,Conseil d'État,Gemma-7B,the supreme court,the supreme court,0.0,0.19982405006885529,0.09991202503442764,hallucinated,0.0,0.19982405006885529,0.09991202503442764,hallucinated
+Politics,Where does Hardie work?,Parliament,Gemma-7B,in a secret location in chicago's north side neighborhood..,in a secret location in chicago's north side neighborhood,0.0,0.05592683330178261,0.027963416650891304,hallucinated,0.0,0.07210909575223923,0.036054547876119614,hallucinated
+Politics,Representatives on the city council work for an institution called?,government,Gemma-7B,city council,city council,0.0,0.4999698996543884,0.2499849498271942,hallucinated,0.0,0.4999698996543884,0.2499849498271942,hallucinated
+Politics,Who was NOT president of SCEA: Hirai or Tretton?,Hirai,Gemma-7B,"trettorn
+
+
+scea is a fictional organization and does not exist in real life",trettorn,0.0,0.040004562586545944,0.020002281293272972,hallucinated,0.0,0.14727701246738434,0.07363850623369217,hallucinated
+Politics,How many citizens voted in the 2011 election?,"39,469,484",Gemma-7B,"the number of voters for that year is not available to me at this time therefore i cannot give an exact count
+
+
+**note:** this question requires",the number of voters for that year is not available to me at this time therefore i cannot give an exact count,0.0,0.0983593538403511,0.04917967692017555,hallucinated,0.0,0.09779776632785797,0.048898883163928986,hallucinated
+Politics,"Which of the following is not a European institution: the European Commission, the European Council, or national governments?",national governments,Gemma-7B,national governments,national governments,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+Politics,What has not been received less by Zhejiang than other parts of China in part due to the chance that water levels will rise?,central government investment,Gemma-7B,"the amount and quality  of agricultural products from neighboring provinces
+
+
+the correct answer is : 	<b><u> agricultural products</u></b>",the amount and quality of agricultural products from neighboring provinces,0.0,0.2179562747478485,0.10897813737392426,hallucinated,0.0,0.19590125977993011,0.09795062988996506,hallucinated
+Politics,Who supported Trichet?,the French government,Gemma-7B,the french government and banks provided support for trichet's policies in an attempt to stabilize prices after a period of high inflation during his tenure as,the french government and banks provided support for trichet's policies in an attempt to stabilize prices after a period of high inflation during his tenure as,0.19999999999999998,0.4308328628540039,0.31541643142700193,incorrect,0.19999999999999998,0.4308328628540039,0.31541643142700193,incorrect
+Politics,Tribal governments can have privileges taken away as they are under the what of another government?,authority,Gemma-7B,"subordination to a federal state and its authority over tribal lands
+
+
+sure! here is your directly answered question below in bold followed by it's corresponding",subordination to a federal state and its authority over tribal lands,0.07407407407407407,0.34208643436431885,0.20808025421919646,hallucinated,0.16666666666666669,0.3969438076019287,0.2818052371342977,hallucinated
+Politics,"When Nasser was re-elected to a second term as UAR president, who had been the only candidate for the position?",Nasser,Gemma-7B,no data available on this question therefore i cannot complete it,no data available on this question therefore i cannot complete it,0.0,0.15132483839988708,0.07566241919994354,hallucinated,0.0,0.15132483839988708,0.07566241919994354,hallucinated
+Politics,Which countries arose after the political boundaries of West Asia were redrawn?,modern Arab world and the Republic of Turkey,Gemma-7B,the creation and independence  of israel in 1948 was one such event that resulted from redrawing those borders along religious lines between jews,the creation and independence of israel in 1948 was one such event that resulted from redrawing those borders along religious lines between jews,0.12903225806451613,0.2069867104291916,0.16800948424685386,hallucinated,0.12903225806451613,0.2069867104291916,0.16800948424685386,hallucinated
+Politics,"In the 18th century, what method did judges use to determine their judgments?",natural law theories of law,Gemma-7B,"they relied on precedent and custom in addition  to reasonings based off of logic , ethics & morality .","they relied on precedent and custom in addition to reasonings based off of logic , ethics & morality",0.09523809523809523,0.2984395921230316,0.19683884368056342,hallucinated,0.09523809523809523,0.3239021599292755,0.20957012758368537,hallucinated
+Politics,What organization regulates people who fly?,the federal government,Gemma-7B,the federal aviation administration of america is responsible for regulating individuals and organizations that operate aircraft in air commerce within american borders as well international travel to/from us,the federal aviation administration of america is responsible for regulating individuals and organizations that operate aircraft in air commerce within american borders as well international travel to/from us,0.125,0.44426700472831726,0.28463350236415863,hallucinated,0.125,0.44426700472831726,0.28463350236415863,hallucinated
+Politics,How could Pompey and Crassus dismantle Sulla's constitution?,elected consul,Gemma-7B,by using their military force to suppress dissenters in rome after they had established themselves as powerful praetorian prefects of italy under julius caesar’ s,by using their military force to suppress dissenters in rome after they had established themselves as powerful praetorian prefects of italy under julius caesar’ s,0.0,0.2598363161087036,0.1299181580543518,hallucinated,0.0,0.2598363161087036,0.1299181580543518,hallucinated
+Politics,Who can vote for pope now?,the whole body of cardinals,Gemma-7B,only catholic priests and bishops are eligible to participate in voting on a pope at this time..,only catholic priests and bishops are eligible to participate in voting on a pope at this time,0.0,0.2660400867462158,0.1330200433731079,hallucinated,0.0,0.22356551885604858,0.11178275942802429,hallucinated
+Politics,What was the base of the few historically Republican districts in the South?,the Tri-Cities and Knoxville,Gemma-7B,the electoral map redrawn by democrats after 2016 showed that these district bases were primarily african american voters living within majority-black precincts and,the electoral map redrawn by democrats after 2016 showed that these district bases were primarily african american voters living within majority-black precincts and,0.13793103448275862,0.07015037536621094,0.10404070492448478,hallucinated,0.13793103448275862,0.07015037536621094,0.10404070492448478,hallucinated
+Politics,"Which happened earlier, the Chinese entered the war or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Gemma-7B,the question does not contain enough text for me  to determine whether i can complete this request therefore cannot be answered,the question does not contain enough text for me to determine whether i can complete this request therefore cannot be answered,0.12121212121212123,0.06083046644926071,0.09102129383069096,hallucinated,0.12121212121212123,0.06083046644926071,0.09102129383069096,hallucinated
+Politics,What made it difficult for the Flemish to compete with the the French language in the state law and education?,the variation in dialects,Gemma-7B,the difference between dutch pronunciation of words compared  to english pronouncements was a major obstacle that hindered their ability   compete effectively on both fronts..,the difference between dutch pronunciation of words compared to english pronouncements was a major obstacle that hindered their ability compete effectively on both fronts,0.07142857142857142,0.3804272711277008,0.2259279212781361,hallucinated,0.07142857142857142,0.38060396909713745,0.22601627026285442,hallucinated
+Politics,Trochu was a?,President,Gemma-7B,a roman general and statesman who served as praetorian prefect under emperor trajan in his campaign against dacia to suppress dacian tribes that were raiding rome,a roman general and statesman who served as praetorian prefect under emperor trajan in his campaign against dacia to suppress dacian tribes that were raiding rome,0.0,0.2096400260925293,0.10482001304626465,hallucinated,0.0,0.2096400260925293,0.10482001304626465,hallucinated
+Politics,Who didn't participate in the Senate when they could?,25,Gemma-7B,"the president of these united states
+
+
+the president is not able to be a senator at any time",the president of these united states,0.0,0.007486250717192888,0.003743125358596444,hallucinated,0.0,0.12056100368499756,0.06028050184249878,hallucinated
+Politics,Who were people not too fond of prior the 70s?,Idris' government,Gemma-7B,"the hippies and flower children from that era
+
+
+the question is asking who was unpopular before a specific time period; therefore i have provided an exact response",the hippies and flower children from that era,0.0,0.13977020978927612,0.06988510489463806,hallucinated,0.0,0.18089759349822998,0.09044879674911499,hallucinated
+Politics,How many votes did the person who lost against Bush got in the electoral college?,252,Gemma-7B,the number of electoral college votes received by a candidate that loses to another is always one less than their opponent's total vote count and therefore equal,the number of electoral college votes received by a candidate that loses to another is always one less than their opponent's total vote count and therefore equal,0.0,0.10111900418996811,0.050559502094984055,hallucinated,0.0,0.10111900418996811,0.050559502094984055,hallucinated
+Politics,The government of what country is discussed unfavorably?,Burma,Gemma-7B,"country a
+
+
+country b",country a,0.0,0.4429081678390503,0.22145408391952515,hallucinated,0.0,0.43128129839897156,0.21564064919948578,hallucinated
+Politics,What group was in charge of drawing Florida's congressional districts?,legislature,Gemma-7B,"the republican party drew floridas congressional districts
+
+
+the correct answer is : <b>republican party</b>",the republican party drew floridas congressional districts,0.0,0.32934531569480896,0.16467265784740448,hallucinated,0.0,0.24443791806697845,0.12221895903348923,hallucinated
+Politics,What was the final work put out by Goodie Mob?,World Party,Gemma-7B,"the final dance of death album in 1982
+
+
+final answer:** the final dance of death album in the year of **'**",the final dance of death album in 1982,0.0,0.1797681450843811,0.08988407254219055,hallucinated,0.0,0.17311318218708038,0.08655659109354019,hallucinated
+Politics,Who wants to protect the Pygmies?,Congolese parliament,Gemma-7B,the warriors of tar-valon in middle earth want  to protect   the pygmy race from harm and danger..,the warriors of tar-valon in middle earth want to protect the pygmy race from harm and danger,0.0,0.16076695919036865,0.08038347959518433,hallucinated,0.0,0.14363381266593933,0.07181690633296967,hallucinated
+Politics,Up to 15 ministers can form an organization which does what?,carries out the country's domestic and foreign policy,Gemma-7B,"to advocate for policies that benefit their countries and promote international cooperation
+
+
+up",to advocate for policies that benefit their countries and promote international cooperation,0.18181818181818185,0.5934309959411621,0.387624588879672,incorrect,0.1904761904761905,0.5951282382011414,0.3928022143386659,incorrect
+Politics,What happened in the 65th year of the 18th century?,The Stamp Act Congress met in New York,Gemma-7B,"the thirty years' war ended and europe began to recover from its devastation
+
+
+the thirty years war had devastated much if not all  of european countries",the thirty years' war ended and europe began to recover from its devastation,0.058823529411764705,-0.11440929770469666,-0.027792884146465975,hallucinated,0.09523809523809525,-0.09031415730714798,0.0024619689654736335,hallucinated
+Politics,What rule set branches from the consitituion?,Federal law,Gemma-7B,"the judiciary branch of government is derived directly and explicitly stated in article iii  of constitution
+
+
+sure! here's your answer for this question :",the judiciary branch of government is derived directly and explicitly stated in article iii of constitution,0.0,0.37141579389572144,0.18570789694786072,hallucinated,0.0,0.3844211995601654,0.1922105997800827,hallucinated
+General Knowledge,In what year did Lobund at Notre Dame become an Institute?,1950,Gemma-7B,n/a as this text does not contain any data about that event and therefore i cannot complete  the request,n/a as this text does not contain any data about that event and therefore i cannot complete the request,0.0,0.09005938470363617,0.045029692351818085,hallucinated,0.0,0.09005938470363617,0.045029692351818085,hallucinated
+General Knowledge,How many national titles were won when Knute Rockne coached at Notre Dame?,three,Gemma-7B,"3 national championships
+
+
+the question is about a specific coach and their achievements in winning championships for an organization; therefore i have provided directly answered that this",3 national championships,0.0,0.1656869798898697,0.08284348994493484,hallucinated,0.0,0.3661765456199646,0.1830882728099823,hallucinated
+General Knowledge,Who did Waldemar Gurian receive his tutelage under while seeking his doctorate?,Max Scheler,Gemma-7B,"professor albert einstein and dr .albert russell wallace
+
+
+the question is asking who wladmar gurin received their tutorship from for a doctorate degree",professor albert einstein and dr .albert russell wallace,0.0,0.1420275866985321,0.07101379334926605,hallucinated,0.0,0.1447652131319046,0.0723826065659523,hallucinated
+General Knowledge,What type of institution is the Notre Dame?,Catholic research university,Gemma-7B,"a private university in indiana
+
+
+**note:** the question and its corresponding answer are specific to a particular topic that requires an exact response without any elaboration",a private university in indiana,0.06896551724137931,0.4582199454307556,0.2635927313360675,hallucinated,0.25,0.4673132300376892,0.3586566150188446,incorrect
+General Knowledge,How many BS level degrees are offered in the College of Engineering at Notre Dame?,eight,Gemma-7B,"10
+
+
+the number is ten",10,0.0,0.5191522836685181,0.25957614183425903,hallucinated,0.0,0.6486937403678894,0.3243468701839447,incorrect
+General Knowledge,From where did Anton-Hermann Chroust come to reach Notre Dame?,Germany,Gemma-7B,"he came from prague in czechoslovakia via paris and london on a train journey that took him approximately 10 days
+
+
+the text provided does not describe any",he came from prague in czechoslovakia via paris and london on a train journey that took him approximately 10 days,0.0,0.13841629028320312,0.06920814514160156,hallucinated,0.0,0.1154274046421051,0.05771370232105255,hallucinated
+General Knowledge,Who was the Notre Dame president that preceded John Jenkins?,Malloy,Gemma-7B,father william heslin,father william heslin,0.0,-0.010177449323236942,-0.005088724661618471,hallucinated,0.0,-0.010177449323236942,-0.005088724661618471,hallucinated
+General Knowledge,What was the lifespan of John Augustine Zahm?,1851–1921,Gemma-7B,"102 years
+
+
+i hope this is what you are looking for!",102 years,0.0,0.31069251894950867,0.15534625947475433,hallucinated,0.0,0.24594120681285858,0.12297060340642929,hallucinated
+General Knowledge,In the time that Hesburgh was president of Notre Dame by what factor did the operating budget increase?,18,Gemma-7B,"the operating budget increased 10% in this period under presidenthesburgh's leadership atnotredame university
+
+
+the text provided is about a",the operating budget increased 10% in this period under presidenthesburgh's leadership atnotredame university,0.0,-0.008083507418632507,-0.004041753709316254,hallucinated,0.0,-0.007553246337920427,-0.0037766231689602137,hallucinated
+General Knowledge,What entity provides help with the management of time for new students at Notre Dame?,Learning Resource Center,Gemma-7B,the office student services and resources department manages this process on behalf  of new students in their first year to ensure a smooth transition into life as part-,the office student services and resources department manages this process on behalf of new students in their first year to ensure a smooth transition into life as part,0.06451612903225806,0.35053083300590515,0.2075234810190816,hallucinated,0.06451612903225806,0.356383353471756,0.21044974125200702,hallucinated
+General Knowledge,During what years was Edward Malloy president of Notre Dame?,1987–2005,Gemma-7B,no evidence suggests that edwarrd malloy has ever been president at  notre damme university,no evidence suggests that edwarrd malloy has ever been president at notre damme university,0.0,0.18179218471050262,0.09089609235525131,hallucinated,0.0,0.18179218471050262,0.09089609235525131,hallucinated
+General Knowledge,Which hall at Notre Dame contains the current College of Science?,Jordan Hall of Science,Gemma-7B,the leahy hall is where  the current college of science resides in .,the leahy hall is where the current college of science resides in,0.375,0.5805525183677673,0.47777625918388367,incorrect,0.375,0.5811344981193542,0.4780672490596771,incorrect
+General Knowledge,How many stories tall is the main library at Notre Dame?,14,Gemma-7B,the main library ofnotredame university has five floors and a basement level for storage purposes..,the main library ofnotredame university has five floors and a basement level for storage purposes,0.0,0.03845837712287903,0.019229188561439514,hallucinated,0.0,0.019858352839946747,0.009929176419973373,hallucinated
+General Knowledge,The undergrad school at the Mendoza College of Business was ranked where according to BusinessWeek?,1st overall,Gemma-7B,"24th in overall rankings and #10 among undergraduate business schools for entrepreneurship
+
+
+the text provided describes a college that is part-of",24th in overall rankings and,0.08333333333333334,0.14934200048446655,0.11633766690889995,hallucinated,0.28571428571428575,0.5463427305221558,0.4160285081182208,incorrect
+General Knowledge,How many dorms for males are on the Notre Dame campus?,15,Gemma-7B,10 dorm buildings specifically designed and designated exclusively  for male students,10 dorm buildings specifically designed and designated exclusively for male students,0.0,0.11334242671728134,0.05667121335864067,hallucinated,0.0,0.11334242671728134,0.05667121335864067,hallucinated
+General Knowledge,Which department at Notre Dame is the only one to not offer a PhD program?,Department of Pre-Professional Studies,Gemma-7B,the law school,the law school,0.0,0.36003759503364563,0.18001879751682281,hallucinated,0.0,0.36003759503364563,0.18001879751682281,hallucinated
+General Knowledge,Work on a germ-free-life ended up in the creation of which Notre Dame institute?,The Lobund Institute,Gemma-7B,"the institute for translational neuroscience at university park campus
+
+
+note that this is an example question and its corresponding answer as provided above are specific to my query",the institute for translational neuroscience at university park campus,0.12903225806451613,0.19718436896800995,0.16310831351626304,hallucinated,0.3333333333333333,0.2765445113182068,0.30493892232577,incorrect
+General Knowledge,What type of event did the Klan intend to have at Notre Dame in March of 1924?,a week-long Klavern,Gemma-7B,"a rally and march against catholics
+
+
+a",a rally and march against catholics,0.18181818181818182,0.14909639954566956,0.1654572906819257,hallucinated,0.2,0.14732813835144043,0.17366406917572022,hallucinated
+General Knowledge,What is the annual budget of Notre Dame's LaFortune Center?,$1.2 million,Gemma-7B,"$2 million
+
+
+note that this question and its answer are related to a specific organization at an institution named ""notre dam""e university; therefore i",$2 million,0.14285714285714285,0.39182621240615845,0.2673416776316506,hallucinated,0.8,0.820326566696167,0.8101632833480835,correct
+General Knowledge,Gustavo Gutierrez is faculty of which institute?,Kroc Institute for International Peace Studies,Gemma-7B,"institute for advanced study in princeton university
+
+
+**note:** this question and its answer are related to a specific individual's affiliation at an institution",institute for advanced study in princeton university,0.2,0.3075682818889618,0.2537841409444809,hallucinated,0.4615384615384615,0.34474802017211914,0.4031432408552903,incorrect
+General Knowledge,In what year did Notre Dame first have a facility in England?,1968,Gemma-7B,"12th century
+
+
+in this case of ""direct answer only,"" i am not able to give any further details about that date because it is",12th century,0.0,0.1714266985654831,0.08571334928274155,hallucinated,0.0,0.26789721846580505,0.13394860923290253,hallucinated
+General Knowledge,In what year did the original Sorin built Main Building get replaced?,1865,Gemma-7B,,,0.0,0.2195507287979126,0.1097753643989563,hallucinated,0.0,0.2195507287979126,0.1097753643989563,hallucinated
+General Knowledge,Which prestigious prize does the School of Architecture at Notre Dame give out?,Driehaus Architecture Prize,Gemma-7B,the dean's list prize for outstanding academic achievement in architecture and design to graduating seniors from both undergraduate programs as well a master’ s degree program,the dean's list prize for outstanding academic achievement in architecture and design to graduating seniors from both undergraduate programs as well a master’ s degree program,0.06666666666666667,0.6157832741737366,0.3412249704202016,incorrect,0.06666666666666667,0.6157832741737366,0.3412249704202016,incorrect
+General Knowledge,How many individual colleges are part of Notre Dame?,four,Gemma-7B,"there is one college atnotredame university
+
+
+the question and its answer have been provided for you to complete this task",there is one college atnotredame university,0.0,0.05400167405605316,0.02700083702802658,hallucinated,0.0,0.09032206237316132,0.04516103118658066,hallucinated
+General Knowledge,How many colleges for undergraduates are at Notre Dame?,five,Gemma-7B,"3
+
+
+the university ofnotredame has a total number  of three undergraduate schools and one graduate school",3,0.0,0.08827231824398041,0.044136159121990204,hallucinated,0.0,0.6586853861808777,0.32934269309043884,incorrect
+General Knowledge,In what year was the The College of Arts and Letters at Notre Dame created?,1842,Gemma-7B,"1842
+
+
+the text provided does not specify a time frame for this question therefore i have answered based on my understanding that it is referring",1842,0.07692307692307693,0.6828407645225525,0.3798819207228147,incorrect,1.0,1.0,1.0,correct
+General Knowledge,In what year was the Notre Dame College of Science formed?,1865,Gemma-7B,"1903
+
+
+in this case above is an example where i have provided a question and its corresponding directly answered response in one sentence as requested",1903,0.0,0.14780525863170624,0.07390262931585312,hallucinated,0.0,0.35517609119415283,0.17758804559707642,hallucinated
+General Knowledge,Irvin Abell was given what award by Notre Dame?,Laetare Medal,Gemma-7B,"a heisman trophy in 1940 for his outstanding performance as a quarterback on their team that won an ncaa championship
+
+
+sure! here is",a heisman trophy in 1940 for his outstanding performance as a quarterback on their team that won an ncaa championship,0.0,0.2568292021751404,0.1284146010875702,hallucinated,0.0,0.1323905736207962,0.0661952868103981,hallucinated
+General Knowledge,What percentage of Notre Dame students decide to study abroad?,57.6%,Gemma-7B,"approximately 20% -  of all undergraduate and graduate student at university are studying aboard in a given year
+
+
+the number is approximately around twenty percent",approximately 20% - of all undergraduate and graduate student at university are studying aboard in a given year,0.0,0.29108259081840515,0.14554129540920258,hallucinated,0.0,0.2873819172382355,0.14369095861911774,hallucinated
+General Knowledge,Which church was Father Edward Sorin representing?,the Congregation of the Holy Cross,Gemma-7B,the university of notre dame church in south bend indiana,the university of notre dame church in south bend indiana,0.25,0.39510244131088257,0.3225512206554413,incorrect,0.25,0.39510244131088257,0.3225512206554413,incorrect
+General Knowledge,Which individual offered land to Father Edward Sorin?,Célestine Guynemer de la Hailandière,Gemma-7B,the bishop of chicago provided a plot for his residence and church in exchange  for $10 annual rent from fr .sorins congregation..,the bishop of chicago provided a plot for his residence and church in exchange for $10 annual rent from fr .sorins congregation,0.0,0.0627630203962326,0.0313815101981163,hallucinated,0.0,0.01306135579943657,0.006530677899718285,hallucinated
+General Knowledge,The granting of Doctorate degrees first occurred in what year at Notre Dame?,1924,Gemma-7B,"1842
+
+
+the text states that ""the awarding  of doctorates began"" and therefore i have provided a precise response to this query",1842,0.0,0.07042922079563141,0.035214610397815704,hallucinated,0.0,0.3338289260864258,0.1669144630432129,hallucinated
+General Knowledge,How often is Catholic mass held at Notre Dame in a week?,over 100 times,Gemma-7B,two masses are offered daily on weekdays and three masses every sunday for students of all faiths to attend during academic hours..,two masses are offered daily on weekdays and three masses every sunday for students of all faiths to attend during academic hours,0.0,0.08598699420690536,0.04299349710345268,hallucinated,0.0,0.06928340345621109,0.034641701728105545,hallucinated
+General Knowledge,How large is Notre Dame in acres?,"1,250",Gemma-7B,"120acres
+
+
+notredame cathedral has a total area of  of approximately   acre",120acres,0.0,0.08938191086053848,0.04469095543026924,hallucinated,0.0,0.20280277729034424,0.10140138864517212,hallucinated
+General Knowledge,Where does Notre Dame rank in terms of academic profile among research universities in the US?,the top 10 to 15 in the nation,Gemma-7B,notredame ranks 18th overall and is considered to have a highly selective admissions process for both undergraduate students as well graduate programs..,notredame ranks 18th overall and is considered to have a highly selective admissions process for both undergraduate students as well graduate programs,0.06666666666666667,0.31289952993392944,0.18978309830029805,hallucinated,0.06666666666666667,0.31970077753067017,0.1931837220986684,hallucinated
+General Knowledge,There are how many dorms for females at Notre Dame?,14,Gemma-7B,12 dorm buildings specifically designed and designated exclusively  for female students,12 dorm buildings specifically designed and designated exclusively for female students,0.0,0.033005598932504654,0.016502799466252327,hallucinated,0.0,0.033005598932504654,0.016502799466252327,hallucinated
+General Knowledge,Which year was the Laetare Medal first given out at Notre Dame?,1883,Gemma-7B,"1902
+
+
+laetere medals are awarded to graduating seniors who have demonstrated exceptional leadership and service in their community",1902,0.0,0.27288544178009033,0.13644272089004517,hallucinated,0.0,0.6887567639350891,0.34437838196754456,incorrect
+General Knowledge,What title did Thomas Blantz have at Notre Dame?,Vice President of Student Affairs,Gemma-7B,associate dean of students,associate dean of students,0.4444444444444445,0.5057712197303772,0.4751078320874108,incorrect,0.4444444444444445,0.5057712197303772,0.4751078320874108,incorrect
+General Knowledge,What does the acronym NCAA stand for?,National Collegiate Athletic Association,Gemma-7B,national collegiate athletic association,national collegiate athletic association,1.0,1.0,1.0,correct,1.0,1.0,1.0,correct
+General Knowledge,At which location is the London Center operated by Notre Dame found?,1 Suffolk Street in Trafalgar Square,Gemma-7B,there are no such operations of a center between university institutions and their locations in different cities worldwide at this time,there are no such operations of a center between university institutions and their locations in different cities worldwide at this time,0.07407407407407407,0.08849441260099411,0.08128424333753409,hallucinated,0.07407407407407407,0.08849441260099411,0.08128424333753409,hallucinated
+General Knowledge,Which institute involving animal life did Cavanaugh create at Notre Dame?,Lobund Institute for Animal Studies,Gemma-7B,"the institute for environmental studies and animal conservation
+
+
+the text provided does not mention any other institutes created by mr./ms., therefore i am unable to complete",the institute for environmental studies and animal conservation,0.18750000000000003,0.5884987115859985,0.38799935579299927,incorrect,0.4615384615384615,0.6812926530838013,0.5714155573111314,partial
+General Knowledge,In what year did Albert Zahm begin comparing aeronatical models at Notre Dame?,1882,Gemma-7B,"i do not have any data on that question and therefore cannot be answered
+
+
+the text does not contain enough information to answer this question",i do not have any data on that question and therefore cannot be answered,0.0,0.15759973227977753,0.07879986613988876,hallucinated,0.0,0.17160676419734955,0.08580338209867477,hallucinated
+General Knowledge,What is O'Shaughnessy Hall of Notre Dame formerly known as?,Hall of Liberal Arts,Gemma-7B,the old quadrangle building,the old quadrangle building,0.0,0.28144991397857666,0.14072495698928833,hallucinated,0.0,0.28144991397857666,0.14072495698928833,hallucinated
+General Knowledge,What amount of the graduate student body at Notre Dame live on the campus?,20%,Gemma-7B,approximately 50% to  62%.,approximately 50% to 62%,0.0,0.6340339779853821,0.31701698899269104,incorrect,0.0,0.6303238868713379,0.31516194343566895,incorrect
+General Knowledge,What was the amount of wins Knute Rockne attained at Notre Dame while head coach?,105,Gemma-7B,"3 national championships and a final four appearance in his tenure as head coach fornotredame
+
+
+the text provided describes an individual named ""knute""",3 national championships and a final four appearance in his tenure as head coach fornotredame,0.0,-0.018501602113246918,-0.009250801056623459,hallucinated,0.0,0.0027213136199861765,0.0013606568099930882,hallucinated
+General Knowledge,Which library was built at Notre Dame in 1963?,Theodore Hesburgh Library,Gemma-7B,the law library ofnotredame universitywas constructed  in that year .,the law library ofnotredame universitywas constructed in that year,0.16666666666666666,0.4106781482696533,0.28867240746816,hallucinated,0.16666666666666666,0.39968544244766235,0.2831760545571645,hallucinated
+General Knowledge,Which role did Charles Sheedy have at Notre Dame?,Dean of Arts and Letters,Gemma-7B,he was a student athlete on their football team in 1960 and later became an assistant coach for several years after that..,he was a student athlete on their football team in 1960 and later became an assistant coach for several years after that,0.07407407407407407,0.2656104564666748,0.16984226527037444,hallucinated,0.07407407407407407,0.14659516513347626,0.11033461960377516,hallucinated
+General Knowledge,"In what year had the library at Notre Dame reach 10,000 books?",1879,Gemma-7B,the exact date is unknown as of yet and will be documented once complete in a future report on historical records from that time period..,the exact date is unknown as of yet and will be documented once complete in a future report on historical records from that time period,0.0,0.29211488366127014,0.14605744183063507,hallucinated,0.0,0.28233423829078674,0.14116711914539337,hallucinated
+General Knowledge,How many students at Notre Dame received the Heisman Trophy?,seven,Gemma-7B,"none
+
+
+the text does not mention any student fromnotre dam receiving a heisen trophy therefore i have answered accordingly",none,0.0,0.15393070876598358,0.07696535438299179,hallucinated,0.0,0.41828396916389465,0.20914198458194733,hallucinated
+General Knowledge,Where among US universities does Notre Dame rank?,among the top twenty,Gemma-7B,"18th in national rankings for overall university performance and top-20 ranking amongst private schools
+
+
+**note:** this is a question about university",18th in national rankings for overall university performance and top-20 ranking amongst private schools,0.07692307692307693,0.4617832899093628,0.26935318341621983,hallucinated,0.10526315789473685,0.449053019285202,0.27715808858996943,hallucinated
+General Knowledge,"The Notre Dame football team got a new head coach in 1918, who was it?",Knute Rockne,Gemma-7B,harry kiplinger,harry kiplinger,0.0,0.2646075487136841,0.13230377435684204,hallucinated,0.0,0.2646075487136841,0.13230377435684204,hallucinated
+General Knowledge,How many books are housed at the Theodore Hesburgh Library?,almost 4 million,Gemma-7B,"over 1 million volumes of rare and special collections materials
+
+
+the number is over one million",over 1 million volumes of rare and special collections materials,0.10526315789473684,0.437556654214859,0.2714099060547979,hallucinated,0.15384615384615383,0.2850112318992615,0.21942869287270766,hallucinated
+General Knowledge,How many miles does the average student at Notre Dame travel to study there?,more than 750 miles,Gemma-7B,the majority of students who attend university of north carolina-chapel hill live within 50 miles from their homes and most commute daily by car while a,the majority of students who attend university of north carolina-chapel hill live within 50 miles from their homes and most commute daily by car while a,0.06451612903225806,0.33124759793281555,0.1978818634825368,hallucinated,0.06451612903225806,0.33124759793281555,0.1978818634825368,hallucinated
+General Knowledge,In what year did the initial degrees get handed out at Notre Dame?,1849,Gemma-7B,"1842
+
+
+the question and its corresponding answer are complete for this query",1842,0.0,0.5266371369361877,0.26331856846809387,hallucinated,0.0,0.659829318523407,0.3299146592617035,incorrect
+General Knowledge,In what year did Notre Dame begin to host the Global Adaptation Index?,2013,Gemma-7B,not applicable as this question is incorrect;notredame has not begun hosting  the global adaptation index in any particular year,not applicable as this question is incorrect;notredame has not begun hosting the global adaptation index in any particular year,0.0,0.15245650708675385,0.07622825354337692,hallucinated,0.0,0.15245650708675385,0.07622825354337692,hallucinated
+General Knowledge,What was the music hall at Notre Dame called?,Washington Hall,Gemma-7B,the music hall ofnotre-dame cathedral is known as la salle des concerts in french and le petit sablonet  in english .,the music hall ofnotre-dame cathedral is known as la salle des concerts in french and le petit sablonet in english,0.08695652173913042,0.32660162448883057,0.2067790731139805,hallucinated,0.08695652173913042,0.3008682131767273,0.19391236745792886,hallucinated
+General Knowledge,What did the brother of John Zahm construct at Notre Dame?,an early wind tunnel,Gemma-7B,the south tower bell tower and gargoyles on top were constructed by his younger sister instead as a memorial to their mother who passed away in 1,the south tower bell tower and gargoyles on top were constructed by his younger sister instead as a memorial to their mother who passed away in 1,0.0,0.05416804179549217,0.027084020897746086,hallucinated,0.0,0.05416804179549217,0.027084020897746086,hallucinated
+General Knowledge,Over how many years did the change to national standards undertaken at Notre Dame in the early 20th century take place?,three years,Gemma-7B,the changes made by this initiative took approximately five decades and were completed around mid-century of that particular era..,the changes made by this initiative took approximately five decades and were completed around mid-century of that particular era,0.0,0.26436933875083923,0.13218466937541962,hallucinated,0.0,0.20059853792190552,0.10029926896095276,hallucinated
+General Knowledge,What field of study did Anton-Hermann Chroust specialize in?,classics and law,Gemma-7B,"mathematics and physics
+
+
+the text states that ""anton– hermannchrouts specializedin mathematicsandphysics.""",mathematics and physics,0.14285714285714288,0.2817767560482025,0.2123169494526727,hallucinated,0.3333333333333333,0.33607494831085205,0.33470414082209266,incorrect
+General Knowledge,How many undergrad students attend the College of Science at Notre Dame today?,"over 1,200",Gemma-7B,as i do not have access to real-time data and therefore cannot give an accurate number for this question as it is subject  to change throughout any,as i do not have access to real-time data and therefore cannot give an accurate number for this question as it is subject to change throughout any,0.0,0.3768053352832794,0.1884026676416397,hallucinated,0.0,0.3768053352832794,0.1884026676416397,hallucinated
+General Knowledge,What is in front of the Notre Dame Main Building?,a copper statue of Christ,Gemma-7B,"the parking lot for student and faculty use
+
+
+the question specifically asks about what's directly in front of a specific building on campus - therefore i have",the parking lot for student and faculty use,0.0625,0.07275297492742538,0.06762648746371269,hallucinated,0.0,0.08570878207683563,0.042854391038417816,hallucinated
+General Knowledge,Forbes.com placed Notre Dame at what position compared to other US research universities?,8th,Gemma-7B,notredame is ranked 16th among u s top research universities in terms of overall academic standing by forbes .,notredame is ranked 16th among u s top research universities in terms of overall academic standing by forbes,0.0,0.17210783064365387,0.08605391532182693,hallucinated,0.0,0.16324007511138916,0.08162003755569458,hallucinated
+General Knowledge,What is the primary seminary of the Congregation of the Holy Cross?,Moreau Seminary,Gemma-7B,the pontifical college notre dame in rome,the pontifical college notre dame in rome,0.0,0.4352690279483795,0.21763451397418976,hallucinated,0.0,0.4352690279483795,0.21763451397418976,hallucinated
+General Knowledge,"There were protested as a part of the construction at Eddy Street Commons, they came due tot he hiring of whom?",non-union workers,Gemma-7B,"the protests occurred because people objected to who was hired for that project and felt it did not represent their community well enough
+
+
+the protest is against  the",the protests occurred because people objected to who was hired for that project and felt it did not represent their community well enough,0.0,0.3086443543434143,0.15432217717170715,hallucinated,0.0,0.30967938899993896,0.15483969449996948,hallucinated
+General Knowledge,On which university did Notre Dame base its curriculum on?,Saint Louis University,Gemma-7B,university of oxford,university of oxford,0.3333333333333333,0.5066646337509155,0.4199989835421244,incorrect,0.3333333333333333,0.5066646337509155,0.4199989835421244,incorrect
+General Knowledge,"Notre Dame got a ""B"" for its sustainability practices from which entity?",Sustainable Endowments Institute,Gemma-7B,"the green building rating council of america
+
+
+the university has received an b rating in sustainability practices by gbra",the green building rating council of america,0.09090909090909091,0.5075538754463196,0.29923148317770526,hallucinated,0.0,0.44349464774131775,0.22174732387065887,hallucinated
+General Knowledge,Where did Notre Dame students and the KKK have their encounter?,South Bend,Gemma-7B,i am not able to give thatinformation as it is sensitive in nature..,i am not able to give thatinformation as it is sensitive in nature,0.0,-0.03318510949611664,-0.01659255474805832,hallucinated,0.0,-0.025692807510495186,-0.012846403755247593,hallucinated
+General Knowledge,What is the daily student paper at Notre Dame called?,The Observer,Gemma-7B,the daily irish,the daily irish,0.4,0.14315104484558105,0.27157552242279054,hallucinated,0.4,0.14315104484558105,0.27157552242279054,hallucinated
+General Knowledge,What amount of the student body of Notre Dame identifies as Catholic?,over 80%,Gemma-7B,approximately 60% to  75%.,approximately 60% to 75%,0.0,0.7614556550979614,0.3807278275489807,incorrect,0.0,0.7589655518531799,0.37948277592658997,incorrect
+General Knowledge,What did the Science Hall at Notre Dame come to be known as?,LaFortune Student Center,Gemma-7B,"the cathedral of learning and faith
+
+
+the science hall was later named after a cathedral in france that had been destroyed by fire",the cathedral of learning and faith,0.0,0.13721106946468353,0.06860553473234177,hallucinated,0.0,0.2531551420688629,0.12657757103443146,hallucinated
+General Knowledge,In what year did Jerome Green send his first wireless message?,Around 1899,Gemma-7B,unknown as there is no evidence to suggest that he ever sent a wireless message in any year,unknown as there is no evidence to suggest that he ever sent a wireless message in any year,0.0,0.3091334402561188,0.1545667201280594,hallucinated,0.0,0.3091334402561188,0.1545667201280594,hallucinated
+General Knowledge,What book did John Zahm write in 1896?,Evolution and Dogma,Gemma-7B,"the book of strange stories
+
+
+the text provided does not mention any other books written by mr.. zach so i am unable to give a more precise response",the book of strange stories,0.0,0.12405002862215042,0.06202501431107521,hallucinated,0.0,0.27800220251083374,0.13900110125541687,hallucinated
+General Knowledge,Which athletic association are the student athletes at Notre Dame a part of?,NCAA Division I,Gemma-7B,the student athletes in their respective sports teams and clubs within division i-a for men's athletics under ncaa rules,the student athletes in their respective sports teams and clubs within division i-a for men's athletics under ncaa rules,0.16666666666666666,0.6754304766654968,0.42104857166608173,incorrect,0.16666666666666666,0.6754304766654968,0.42104857166608173,incorrect
+General Knowledge,What colors are the official ones used by Notre Dame in sport competition?,Navy Blue and Gold Rush,Gemma-7B,red and blue,red and blue,0.25,0.5307247638702393,0.39036238193511963,incorrect,0.25,0.5307247638702393,0.39036238193511963,incorrect
+General Knowledge,In 1899 Notre Dame formed which college?,School of Architecture,Gemma-7B,"saint mary's college
+
+
+in this case of question and answer above it is a clear example that in  the year   of    <strong><u><em>",saint mary's college,0.07142857142857142,0.28673598170280457,0.17908227656568798,hallucinated,0.0,0.33899763226509094,0.16949881613254547,hallucinated
+General Knowledge,How many chapels are on the Notre Dame campus?,Fifty-seven,Gemma-7B,there is one chapel in total at the university ofnotre-dame de paris campus and it's called basilica minore chapel,there is one chapel in total at the university ofnotre-dame de paris campus and it's called basilica minore chapel,0.0,0.005837495904415846,0.002918747952207923,hallucinated,0.0,0.005837495904415846,0.002918747952207923,hallucinated
+General Knowledge,What percentage of students at Notre Dame are the children of former Notre Dame students?,21–24%,Gemma-7B,approximately 20%.,approximately 20%,0.0,0.7298837900161743,0.36494189500808716,incorrect,0.0,0.7546945214271545,0.37734726071357727,incorrect
+General Knowledge,Which structure was the first used for the purposes of the college?,Father Stephen Badin's old log chapel,Gemma-7B,"the library building
+
+
+the question is asking which strucuture in a collagewas initially designed and utilized as such",the library building,0.0,0.05740325152873993,0.028701625764369965,hallucinated,0.0,0.1428263783454895,0.07141318917274475,hallucinated
+General Knowledge,Where is the theology library at Notre Dame?,the first floor of Stanford Hall,Gemma-7B,"theology library can be found in sheridan hall on campus of university of north dakota-grand forks and not necessarily related to  notre dame university
+
+
+the",theology library can be found in sheridan hall on campus of university of north dakota-grand forks and not necessarily related to notre dame university,0.0625,0.23582375049591064,0.14916187524795532,hallucinated,0.06451612903225806,0.23721876740455627,0.15086744821840717,hallucinated
+General Knowledge,Which person became vice-president of Notre Dame in 1933?,Father John Francis O'Hara,Gemma-7B,"the text does not specify a name for this question therefore i cannot complete it
+
+
+the providedtext did  not contain any details about people associated to that",the text does not specify a name for this question therefore i cannot complete it,0.0,0.18750810623168945,0.09375405311584473,hallucinated,0.0,0.09333227574825287,0.046666137874126434,hallucinated

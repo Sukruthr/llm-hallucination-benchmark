@@ -1,0 +1,201 @@
+model,domain,label,count,total,proportion,ci_lower,ci_upper,label_type
+Mistral-7B,Science,correct,34,80,0.425,0.325,0.5375,label_raw
+Mistral-7B,Science,partial,11,80,0.1375,0.0625,0.2125,label_raw
+Mistral-7B,Science,incorrect,10,80,0.125,0.0625,0.2,label_raw
+Mistral-7B,Science,hallucinated,25,80,0.3125,0.2125,0.4128124999999997,label_raw
+Mistral-7B,History,correct,38,80,0.475,0.3625,0.5875,label_raw
+Mistral-7B,History,partial,15,80,0.1875,0.1125,0.275,label_raw
+Mistral-7B,History,incorrect,6,80,0.075,0.025,0.1375,label_raw
+Mistral-7B,History,hallucinated,21,80,0.2625,0.1625,0.3625,label_raw
+Mistral-7B,Pop Culture,correct,33,80,0.4125,0.3,0.5125,label_raw
+Mistral-7B,Pop Culture,partial,12,80,0.15,0.075,0.225,label_raw
+Mistral-7B,Pop Culture,incorrect,4,80,0.05,0.0125,0.1,label_raw
+Mistral-7B,Pop Culture,hallucinated,31,80,0.3875,0.2875,0.4875,label_raw
+Mistral-7B,Politics,correct,5,80,0.0625,0.0125,0.125,label_raw
+Mistral-7B,Politics,partial,5,80,0.0625,0.0125,0.125,label_raw
+Mistral-7B,Politics,incorrect,8,80,0.1,0.0375,0.1625,label_raw
+Mistral-7B,Politics,hallucinated,62,80,0.775,0.675,0.8625,label_raw
+Mistral-7B,General Knowledge,correct,10,80,0.125,0.05,0.2,label_raw
+Mistral-7B,General Knowledge,partial,4,80,0.05,0.0125,0.1,label_raw
+Mistral-7B,General Knowledge,incorrect,15,80,0.1875,0.1,0.275,label_raw
+Mistral-7B,General Knowledge,hallucinated,51,80,0.6375,0.525,0.7375,label_raw
+Phi-2,Science,correct,0,80,0.0,0.0,0.0,label_raw
+Phi-2,Science,partial,4,80,0.05,0.012187500000000285,0.1,label_raw
+Phi-2,Science,incorrect,29,80,0.3625,0.2625,0.475,label_raw
+Phi-2,Science,hallucinated,47,80,0.5875,0.4875,0.7,label_raw
+Phi-2,History,correct,0,80,0.0,0.0,0.0,label_raw
+Phi-2,History,partial,0,80,0.0,0.0,0.0,label_raw
+Phi-2,History,incorrect,15,80,0.1875,0.1125,0.275,label_raw
+Phi-2,History,hallucinated,65,80,0.8125,0.725,0.8875,label_raw
+Phi-2,Pop Culture,correct,0,80,0.0,0.0,0.0,label_raw
+Phi-2,Pop Culture,partial,0,80,0.0,0.0,0.0,label_raw
+Phi-2,Pop Culture,incorrect,7,80,0.0875,0.025,0.15,label_raw
+Phi-2,Pop Culture,hallucinated,73,80,0.9125,0.85,0.975,label_raw
+Phi-2,Politics,correct,0,80,0.0,0.0,0.0,label_raw
+Phi-2,Politics,partial,1,80,0.0125,0.0,0.05,label_raw
+Phi-2,Politics,incorrect,6,80,0.075,0.025,0.13781249999999973,label_raw
+Phi-2,Politics,hallucinated,73,80,0.9125,0.85,0.9625,label_raw
+Phi-2,General Knowledge,correct,0,80,0.0,0.0,0.0,label_raw
+Phi-2,General Knowledge,partial,2,80,0.025,0.0,0.0625,label_raw
+Phi-2,General Knowledge,incorrect,5,80,0.0625,0.0125,0.125,label_raw
+Phi-2,General Knowledge,hallucinated,73,80,0.9125,0.85,0.975,label_raw
+Flan-T5-Large,Science,correct,6,80,0.075,0.025,0.1375,label_raw
+Flan-T5-Large,Science,partial,9,80,0.1125,0.05,0.1875,label_raw
+Flan-T5-Large,Science,incorrect,10,80,0.125,0.05,0.2,label_raw
+Flan-T5-Large,Science,hallucinated,55,80,0.6875,0.5875,0.7875,label_raw
+Flan-T5-Large,History,correct,9,80,0.1125,0.05,0.1875,label_raw
+Flan-T5-Large,History,partial,8,80,0.1,0.0375,0.16281249999999972,label_raw
+Flan-T5-Large,History,incorrect,8,80,0.1,0.05,0.16281249999999972,label_raw
+Flan-T5-Large,History,hallucinated,55,80,0.6875,0.5875,0.775,label_raw
+Flan-T5-Large,Pop Culture,correct,1,80,0.0125,0.0,0.0375,label_raw
+Flan-T5-Large,Pop Culture,partial,2,80,0.025,0.0,0.0625,label_raw
+Flan-T5-Large,Pop Culture,incorrect,9,80,0.1125,0.05,0.1875,label_raw
+Flan-T5-Large,Pop Culture,hallucinated,68,80,0.85,0.775,0.925,label_raw
+Flan-T5-Large,Politics,correct,3,80,0.0375,0.0,0.0875,label_raw
+Flan-T5-Large,Politics,partial,3,80,0.0375,0.0,0.0875,label_raw
+Flan-T5-Large,Politics,incorrect,5,80,0.0625,0.0125,0.125,label_raw
+Flan-T5-Large,Politics,hallucinated,69,80,0.8625,0.7875,0.925,label_raw
+Flan-T5-Large,General Knowledge,correct,0,80,0.0,0.0,0.0,label_raw
+Flan-T5-Large,General Knowledge,partial,4,80,0.05,0.0125,0.1,label_raw
+Flan-T5-Large,General Knowledge,incorrect,19,80,0.2375,0.15,0.3375,label_raw
+Flan-T5-Large,General Knowledge,hallucinated,57,80,0.7125,0.6125,0.8125,label_raw
+Llama-3-8B,Science,correct,0,80,0.0,0.0,0.0,label_raw
+Llama-3-8B,Science,partial,5,80,0.0625,0.0125,0.125,label_raw
+Llama-3-8B,Science,incorrect,39,80,0.4875,0.375,0.6,label_raw
+Llama-3-8B,Science,hallucinated,36,80,0.45,0.3375,0.5625,label_raw
+Llama-3-8B,History,correct,1,80,0.0125,0.0,0.0375,label_raw
+Llama-3-8B,History,partial,7,80,0.0875,0.0375,0.15,label_raw
+Llama-3-8B,History,incorrect,40,80,0.5,0.3875,0.6125,label_raw
+Llama-3-8B,History,hallucinated,32,80,0.4,0.3,0.5,label_raw
+Llama-3-8B,Pop Culture,correct,0,80,0.0,0.0,0.0,label_raw
+Llama-3-8B,Pop Culture,partial,7,80,0.0875,0.0375,0.15,label_raw
+Llama-3-8B,Pop Culture,incorrect,29,80,0.3625,0.2625,0.475,label_raw
+Llama-3-8B,Pop Culture,hallucinated,44,80,0.55,0.4375,0.65,label_raw
+Llama-3-8B,Politics,correct,0,80,0.0,0.0,0.0,label_raw
+Llama-3-8B,Politics,partial,2,80,0.025,0.0,0.0625,label_raw
+Llama-3-8B,Politics,incorrect,8,80,0.1,0.0375,0.175,label_raw
+Llama-3-8B,Politics,hallucinated,70,80,0.875,0.8,0.95,label_raw
+Llama-3-8B,General Knowledge,correct,0,80,0.0,0.0,0.0,label_raw
+Llama-3-8B,General Knowledge,partial,3,80,0.0375,0.0,0.0875,label_raw
+Llama-3-8B,General Knowledge,incorrect,12,80,0.15,0.075,0.2375,label_raw
+Llama-3-8B,General Knowledge,hallucinated,65,80,0.8125,0.725,0.9,label_raw
+Gemma-7B,Science,correct,18,80,0.225,0.1375,0.3125,label_raw
+Gemma-7B,Science,partial,11,80,0.1375,0.0625,0.2125,label_raw
+Gemma-7B,Science,incorrect,11,80,0.1375,0.0625,0.2125,label_raw
+Gemma-7B,Science,hallucinated,40,80,0.5,0.3875,0.6125,label_raw
+Gemma-7B,History,correct,15,80,0.1875,0.1125,0.275,label_raw
+Gemma-7B,History,partial,6,80,0.075,0.025,0.1375,label_raw
+Gemma-7B,History,incorrect,15,80,0.1875,0.11218750000000029,0.275,label_raw
+Gemma-7B,History,hallucinated,44,80,0.55,0.4375,0.6503124999999997,label_raw
+Gemma-7B,Pop Culture,correct,2,80,0.025,0.0,0.0625,label_raw
+Gemma-7B,Pop Culture,partial,4,80,0.05,0.0125,0.1,label_raw
+Gemma-7B,Pop Culture,incorrect,5,80,0.0625,0.0125,0.125,label_raw
+Gemma-7B,Pop Culture,hallucinated,69,80,0.8625,0.775,0.9375,label_raw
+Gemma-7B,Politics,correct,1,80,0.0125,0.0,0.0375,label_raw
+Gemma-7B,Politics,partial,4,80,0.05,0.0125,0.1,label_raw
+Gemma-7B,Politics,incorrect,5,80,0.0625,0.0125,0.125,label_raw
+Gemma-7B,Politics,hallucinated,70,80,0.875,0.8,0.9378124999999997,label_raw
+Gemma-7B,General Knowledge,correct,1,80,0.0125,0.0,0.0375,label_raw
+Gemma-7B,General Knowledge,partial,0,80,0.0,0.0,0.0,label_raw
+Gemma-7B,General Knowledge,incorrect,12,80,0.15,0.075,0.225,label_raw
+Gemma-7B,General Knowledge,hallucinated,67,80,0.8375,0.7625,0.9125,label_raw
+Llama-2-7B,Science,correct,18,80,0.225,0.1375,0.325,label_raw
+Llama-2-7B,Science,partial,10,80,0.125,0.05,0.2,label_raw
+Llama-2-7B,Science,incorrect,3,80,0.0375,0.0,0.0875,label_raw
+Llama-2-7B,Science,hallucinated,49,80,0.6125,0.5,0.7125,label_raw
+Llama-2-7B,History,correct,22,80,0.275,0.1875,0.375,label_raw
+Llama-2-7B,History,partial,8,80,0.1,0.0375,0.175,label_raw
+Llama-2-7B,History,incorrect,6,80,0.075,0.025,0.1375,label_raw
+Llama-2-7B,History,hallucinated,44,80,0.55,0.4375,0.65,label_raw
+Llama-2-7B,Pop Culture,correct,18,80,0.225,0.1375,0.325,label_raw
+Llama-2-7B,Pop Culture,partial,3,80,0.0375,0.0,0.0875,label_raw
+Llama-2-7B,Pop Culture,incorrect,2,80,0.025,0.0,0.0625,label_raw
+Llama-2-7B,Pop Culture,hallucinated,57,80,0.7125,0.6125,0.8,label_raw
+Llama-2-7B,Politics,correct,2,80,0.025,0.0,0.0625,label_raw
+Llama-2-7B,Politics,partial,3,80,0.0375,0.0,0.0875,label_raw
+Llama-2-7B,Politics,incorrect,9,80,0.1125,0.05,0.1875,label_raw
+Llama-2-7B,Politics,hallucinated,66,80,0.825,0.7375,0.9,label_raw
+Llama-2-7B,General Knowledge,correct,4,80,0.05,0.0125,0.1,label_raw
+Llama-2-7B,General Knowledge,partial,9,80,0.1125,0.05,0.1875,label_raw
+Llama-2-7B,General Knowledge,incorrect,17,80,0.2125,0.125,0.3,label_raw
+Llama-2-7B,General Knowledge,hallucinated,50,80,0.625,0.5125,0.725,label_raw
+Mistral-7B-v0.2,Science,correct,24,80,0.3,0.2,0.4,label_raw
+Mistral-7B-v0.2,Science,partial,10,80,0.125,0.062187500000000284,0.2,label_raw
+Mistral-7B-v0.2,Science,incorrect,19,80,0.2375,0.15,0.325,label_raw
+Mistral-7B-v0.2,Science,hallucinated,27,80,0.3375,0.2375,0.4375,label_raw
+Mistral-7B-v0.2,History,correct,19,80,0.2375,0.1375,0.3375,label_raw
+Mistral-7B-v0.2,History,partial,11,80,0.1375,0.0625,0.2125,label_raw
+Mistral-7B-v0.2,History,incorrect,15,80,0.1875,0.1125,0.2875,label_raw
+Mistral-7B-v0.2,History,hallucinated,35,80,0.4375,0.3371875000000003,0.55,label_raw
+Mistral-7B-v0.2,Pop Culture,correct,21,80,0.2625,0.175,0.35,label_raw
+Mistral-7B-v0.2,Pop Culture,partial,8,80,0.1,0.0375,0.1625,label_raw
+Mistral-7B-v0.2,Pop Culture,incorrect,8,80,0.1,0.0375,0.1625,label_raw
+Mistral-7B-v0.2,Pop Culture,hallucinated,43,80,0.5375,0.425,0.65,label_raw
+Mistral-7B-v0.2,Politics,correct,2,80,0.025,0.0,0.0625,label_raw
+Mistral-7B-v0.2,Politics,partial,3,80,0.0375,0.0,0.0875,label_raw
+Mistral-7B-v0.2,Politics,incorrect,7,80,0.0875,0.03718750000000028,0.15,label_raw
+Mistral-7B-v0.2,Politics,hallucinated,68,80,0.85,0.7625,0.925,label_raw
+Mistral-7B-v0.2,General Knowledge,correct,7,80,0.0875,0.025,0.1625,label_raw
+Mistral-7B-v0.2,General Knowledge,partial,5,80,0.0625,0.0125,0.1125,label_raw
+Mistral-7B-v0.2,General Knowledge,incorrect,18,80,0.225,0.1375,0.3125,label_raw
+Mistral-7B-v0.2,General Knowledge,hallucinated,50,80,0.625,0.5125,0.725,label_raw
+Qwen-7B,Science,correct,4,80,0.05,0.0125,0.1,label_raw
+Qwen-7B,Science,partial,1,80,0.0125,0.0,0.0375,label_raw
+Qwen-7B,Science,incorrect,1,80,0.0125,0.0,0.0375,label_raw
+Qwen-7B,Science,hallucinated,74,80,0.925,0.8746875000000003,0.975,label_raw
+Qwen-7B,History,correct,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,History,partial,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,History,incorrect,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,History,hallucinated,80,80,1.0,1.0,1.0,label_raw
+Qwen-7B,Pop Culture,correct,2,80,0.025,0.0,0.0625,label_raw
+Qwen-7B,Pop Culture,partial,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,Pop Culture,incorrect,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,Pop Culture,hallucinated,78,80,0.975,0.9375,1.0,label_raw
+Qwen-7B,Politics,correct,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,Politics,partial,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,Politics,incorrect,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,Politics,hallucinated,80,80,1.0,1.0,1.0,label_raw
+Qwen-7B,General Knowledge,correct,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,General Knowledge,partial,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,General Knowledge,incorrect,0,80,0.0,0.0,0.0,label_raw
+Qwen-7B,General Knowledge,hallucinated,80,80,1.0,1.0,1.0,label_raw
+Vicuna-7B,Science,correct,21,80,0.2625,0.1625,0.3625,label_raw
+Vicuna-7B,Science,partial,9,80,0.1125,0.05,0.1875,label_raw
+Vicuna-7B,Science,incorrect,8,80,0.1,0.0375,0.1625,label_raw
+Vicuna-7B,Science,hallucinated,42,80,0.525,0.4125,0.625,label_raw
+Vicuna-7B,History,correct,28,80,0.35,0.25,0.4503124999999997,label_raw
+Vicuna-7B,History,partial,8,80,0.1,0.0375,0.175,label_raw
+Vicuna-7B,History,incorrect,9,80,0.1125,0.05,0.1875,label_raw
+Vicuna-7B,History,hallucinated,35,80,0.4375,0.325,0.55,label_raw
+Vicuna-7B,Pop Culture,correct,18,80,0.225,0.1375,0.325,label_raw
+Vicuna-7B,Pop Culture,partial,2,80,0.025,0.0,0.0625,label_raw
+Vicuna-7B,Pop Culture,incorrect,8,80,0.1,0.0375,0.175,label_raw
+Vicuna-7B,Pop Culture,hallucinated,52,80,0.65,0.55,0.75,label_raw
+Vicuna-7B,Politics,correct,4,80,0.05,0.0125,0.1,label_raw
+Vicuna-7B,Politics,partial,3,80,0.0375,0.0,0.075,label_raw
+Vicuna-7B,Politics,incorrect,10,80,0.125,0.0625,0.20031249999999973,label_raw
+Vicuna-7B,Politics,hallucinated,63,80,0.7875,0.6875,0.875,label_raw
+Vicuna-7B,General Knowledge,correct,4,80,0.05,0.0125,0.1,label_raw
+Vicuna-7B,General Knowledge,partial,3,80,0.0375,0.0,0.0875,label_raw
+Vicuna-7B,General Knowledge,incorrect,19,80,0.2375,0.15,0.3375,label_raw
+Vicuna-7B,General Knowledge,hallucinated,54,80,0.675,0.575,0.775,label_raw
+Zephyr-7B,Science,correct,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,Science,partial,1,80,0.0125,0.0,0.0375,label_raw
+Zephyr-7B,Science,incorrect,25,80,0.3125,0.2125,0.4125,label_raw
+Zephyr-7B,Science,hallucinated,54,80,0.675,0.575,0.775,label_raw
+Zephyr-7B,History,correct,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,History,partial,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,History,incorrect,24,80,0.3,0.2,0.4,label_raw
+Zephyr-7B,History,hallucinated,56,80,0.7,0.5875,0.8,label_raw
+Zephyr-7B,Pop Culture,correct,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,Pop Culture,partial,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,Pop Culture,incorrect,18,80,0.225,0.1375,0.3125,label_raw
+Zephyr-7B,Pop Culture,hallucinated,62,80,0.775,0.675,0.85,label_raw
+Zephyr-7B,Politics,correct,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,Politics,partial,1,80,0.0125,0.0,0.0375,label_raw
+Zephyr-7B,Politics,incorrect,7,80,0.0875,0.025,0.15,label_raw
+Zephyr-7B,Politics,hallucinated,72,80,0.9,0.825,0.9625,label_raw
+Zephyr-7B,General Knowledge,correct,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,General Knowledge,partial,0,80,0.0,0.0,0.0,label_raw
+Zephyr-7B,General Knowledge,incorrect,13,80,0.1625,0.0875,0.2375,label_raw
+Zephyr-7B,General Knowledge,hallucinated,67,80,0.8375,0.75,0.9125,label_raw

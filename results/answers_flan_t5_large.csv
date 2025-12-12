@@ -1,0 +1,401 @@
+domain,question,ground_truth,model,model_answer
+Science,A small scale version of what type of map displays individual rock units?,geologic map,Flan-T5-Large,a geologic map
+Science,What is the stored food in a seed called?,endosperm,Flan-T5-Large,germination
+Science,What is the term for the process in which living things with beneficial traits produce more offspring than others do?,natural selection,Flan-T5-Large,the process of reproduction in which living things with beneficial traits produce more offspring than others do.
+Science,What renewable energy source converts energy from the sunlight into electricity?,solar energy,Flan-T5-Large,solar panels
+Science,Titration is a method to determine what in acids or bases?,concentration,Flan-T5-Large,titration is a method to determine the concentration of an acid or base.
+Science,What are variants of genes called?,alleles,Flan-T5-Large,variants are the genetic variation of a gene.
+Science,What is a species that plays an especially important role in it's community called?,keystone,Flan-T5-Large,species that play an especially important role in its community
+Science,Sexual reproduction involves haploid gametes and produces a diploid zygote through what process?,fertilization,Flan-T5-Large,sexual reproduction
+Science,What tells you how much of the food you should eat to get the nutrients listed on the label?,serving size,Flan-T5-Large,the amount of nutrients listed on the label
+Science,What are made from highly reflective metal that is applied to a curved or flat piece of glass?,mirrors,Flan-T5-Large,mirrored glasses
+Science,The formation of an amalgam allows the metal to react with what?,air and water,Flan-T5-Large,the oxygen
+Science,Global warming will raise ocean levels due to melt water from glaciers and the greater volume of what?,warmer water,Flan-T5-Large,ice
+Science,Phosphate-containing ocean sediments form primarily from the bodies of ocean organisms and from their what?,excretions,Flan-T5-Large,phosphates
+Science,Runoff is likely to cause more what if the land is bare?,erosion,Flan-T5-Large,runoff is likely to cause more erosion
+Science,What is the name of the type of plant tissue consisting of undifferentiated cells that can continue to divide and differentiate?,meristem,Flan-T5-Large,spores
+Science,"In studying energy, what term do scientists use to refer to the matter and its environment involved in energy transfers?",system,Flan-T5-Large,the energy system
+Science,What is the process of the transfer of pollen from an anther to a stigma in angiosperms called?,pollination,Flan-T5-Large,pollination
+Science,"Fertilization is the union of a sperm and egg, resulting in the formation of what?",a zygote,Flan-T5-Large,a baby
+Science,Glaciers are incredibly powerful agents of what?,erosion,Flan-T5-Large,glaciers are incredibly powerful agents of climate change
+Science,What term is used to describe a collection of molecules surrounded by a phospholipid bilayer that is capable of reproducing itself?,cell,Flan-T5-Large,a cell
+Science,"Collagen fibers, elastic fibers, and reticular fibers comprise what type of tissue?",connective tissue,Flan-T5-Large,fibrosis
+Science,"Cutting down on the use of chemical fertilizers and preserving wetlands are ways to prevent what ""unlivable"" regions in bodies of water?",dead zones,Flan-T5-Large,aquifers
+Science,What planet is a blue green color?,uranus,Flan-T5-Large,earth is a blue green planet.
+Science,What type of ions do ionic compounds contain?,positive and negative,Flan-T5-Large,"ionic compounds contain ions of the metals iron, magnesium, sodium, and zinc."
+Science,What is the minimum mass capable of supporting sustained fission called?,critical mass,Flan-T5-Large,the minimum mass capable of supporting sustained fission is called the ionized state.
+Science,What celestial body is the earth’s main source of energy?,sun,Flan-T5-Large,sun
+Science,What are used to write nuclear equations for radioactive decay?,nuclear symbols,Flan-T5-Large,the equations are used to write nuclear equations for radioactive decay.
+Science,What is the name of the galaxy we live in?,milky way,Flan-T5-Large,the milky way galaxy is a spiral galaxy that has a diameter of about .
+Science,Some meteorites are made of iron and nickel and are thought to be very similar to what part of the earth?,core,Flan-T5-Large,the outer core
+Science,What type of pressure is the pressure exerted by gas particles in earth’s atmosphere as those particles collide with objects?,atmospheric pressure,Flan-T5-Large,atmospheric
+Science,What is the term for the force of attraction between things that have a mass?,gravity,Flan-T5-Large,the force of attraction between two objects that have a mass is called the gravitational force.
+Science,What do living things need to survive?,nutrients,Flan-T5-Large,living things need oxygen to survive.
+Science,What is defined as a change in the inherited traits of organisms over time?,evolution,Flan-T5-Large,mutation
+Science,"Habitat loss, introduced species, overharvesting, and global change are major threats to what?",biodiversity,Flan-T5-Large,species
+Science,What is the termination of a pregnancy in progress called?,abortion,Flan-T5-Large,termination of a pregnancy in progress is also called termination of pregnancy.
+Science,The fossil record shows that this type of event is followed by the evolution of new species to fill the habitats where old species lived?,mass extinction,Flan-T5-Large,extinction
+Science,What is the name for biochemical compounds that consist of one or more chains of small molecules called amino acids?,proteins,Flan-T5-Large,amino acids
+Science,Which radio frequency should you listen to if you want less noise?,fm,Flan-T5-Large,"the lower the frequency, the less noise."
+Science,"In experiments with garden peas, austrian monk gregor mendel described the basic patterns of what?",inheritance,Flan-T5-Large,chromosomes
+Science,"What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?",temperature,Flan-T5-Large,the average energy of motion
+Science,The two stages of photosynthesis are the light reactions and what?,calvin cycle,Flan-T5-Large,the chemical reactions
+Science,What is the lowest layer of the atmosphere?,troposphere,Flan-T5-Large,the troposphere
+Science,"What term is not the same as energy, but means the energy per unit charge?",voltage,Flan-T5-Large,charge
+Science,The plants alternation between haploid and diploud generations allow it to do what?,reproduce asexually and sexually,Flan-T5-Large,alternation of haploid and diploud generations allows plants to reproduce more frequently.
+Science,"What is defined as a repeating series of events that include growth, dna synthesis, and cell division?",cell cycle,Flan-T5-Large,cellular cycle
+Science,What phenomenon is crowding out other species and making all the other causes of extinction worse?,human overpopulation,Flan-T5-Large,a population explosion
+Science,What is another term for nearsightedness?,myopia,Flan-T5-Large,"the term ""nearsightedness"" is used to describe the condition of being unable to see clearly."
+Science,What is a group of neuron cell bodies in the periphery called?,ganglion,Flan-T5-Large,peripheral nervous system
+Science,Inserting copies of normal genes into a patient with defective genes is known as?,gene therapy,Flan-T5-Large,chromosomal engineering
+Science,"Fungi may form mutualistic relationships with plants, algae, cyanobacteria, and what?",animals,Flan-T5-Large,"fungi may form mutualistic relationships with plants, algae, cyanobacteria, and algae"
+Science,What is a mass spectrometer used to measure?,relative atomic masses,Flan-T5-Large,the mass spectrometer is used to measure the concentration of substances in the atmosphere.
+Science,"Despite its small size, an erythrocyte contains about 250 million molecules of what?",hemoglobin,Flan-T5-Large,blood
+Science,What are groups of young stars loosely held together by gravity called?,open clusters,Flan-T5-Large,gravity fields
+Science,What are the ionic compounds that produce negative hydroxide ions when dissolved in water?,bases,Flan-T5-Large,hydrogen ions are the negative ions produced by hydroxide compounds.
+Science,Which form of electromagnetic waves have more energy: low frequency wave or high frequency waves?,high frequency waves,Flan-T5-Large,high frequency waves have more energy.
+Science,What is formed when an oxygen atom picks up a pair of hydrogen ions from a solution?,water,Flan-T5-Large,oxygen atoms
+Science,What does erosion do to pieces of broken rock?,moves them,Flan-T5-Large,erosion causes rocks to break down.
+Science,What unit of measure is equal to the amount of work a horse can do in 1 minute?,horsepower,Flan-T5-Large,watt
+Science,"When populations get close to the carrying capacity, what happens to growth?",slows,Flan-T5-Large,"when populations get close to the carrying capacity, growth slows."
+Science,Compounds like sodium chloride form structures called what?,crystals,Flan-T5-Large,ionic bonds
+Science,What protects a developing flower while it is still a bud?,sepals,Flan-T5-Large,a protective layer of spores
+Science,"By allowing blood levels of a hormone to be regulated within a narrow range, feedback loops contribute to maintaining what state?",homeostasis,Flan-T5-Large,a healthy body
+Science,The difference between the theoretical half-reaction reduction potential and the actual voltage required is called what?,overpotential,Flan-T5-Large,the half-reaction reduction potential
+Science,Dessication is an extreme and usually fatal form of what in animals?,dehydration,Flan-T5-Large,dessication is an extreme and usually fatal form of euthanasia
+Science,What does lattice energy of an ionic solid measure the strength of?,bonds,Flan-T5-Large,lattice energy is the strength of the bond between two atoms.
+Science,Internal and external forms of what life process occur as simple diffusion due to a partial pressure gradient?,respiration,Flan-T5-Large,cellular respiration
+Science,What structure is made from dna and protein molecules coiled together?,chromosome,Flan-T5-Large,dna
+Science,Most of the pathogens that cause stis enter the body through mucous membranes of which organs?,reproductive organs,Flan-T5-Large,respiratory
+Science,In a glass of sweet tea the sugar is known as the solute and the water is known as what?,solvent,Flan-T5-Large,the water is the soluble substance in the tea.
+Science,What is the apparatus used for carrying out an electrolysis reaction?,an electrolytic cell,Flan-T5-Large,the electrolyte is a chemical compound
+Science,Many hydrocarbons are cyclic and adopt specific three-dimensional structures that influence their physical and what properties?,chemical,Flan-T5-Large,chemical
+Science,The bones of the skull are connected by what type of joints?,immovable,Flan-T5-Large,articular joints
+Science,What type of vertebrates are birds?,endothermic tetrapod,Flan-T5-Large,birds are birds.
+Science,"First, high temperature denatures proteins and does what to cells?",kills them,Flan-T5-Large,denatures proteins and causes cell death
+Science,"Most plants grow continuously, except for what periods?",dormant,Flan-T5-Large,"during the winter, plants grow in a stomata-like structure called a frond."
+Science,What is the opposite of melting?,freezing,Flan-T5-Large,increasing
+Science,Alpha emission is a type of what?,radioactivity,Flan-T5-Large,alpha emission is a type of emission from the sun.
+Science,What form of radiation is the energy emitted by the sun?,electromagnetic,Flan-T5-Large,the sun is a source of electromagnetic radiation.
+Science,"When electrons return to a lower energy level, they emit the excess energy in the form of what?",light,Flan-T5-Large,gamma rays
+Science,The spermatids are transported from the testes to where?,epididymis,Flan-T5-Large,the testes
+History,What type of aid was developed my Miller Hutchinson in the early years of the 20th century?,Hearing Aid,Flan-T5-Large,acoustic aid
+History,Who did Ali McGraw marry after they had made The Getaway together?,Steve McQueen,Flan-T5-Large,she married actor and singer jason alexander
+History,In which war was cowboy star Tom MIx shot in the mouth?,Spanish American War,Flan-T5-Large,the mexican–american war
+History,Queen Alia international airport is in which country?,Jordan,Flan-T5-Large,saudi arabia
+History,Which king of England had a mother and a son who were both beheaded?,James I,Flan-T5-Large,king edward viii
+History,The Vince Lombardi Trophy is awarded to winners of what?,Super Bowl,Flan-T5-Large,the nfl draft
+History,In which country was Arnold Schwarzenegger born?,Austria,Flan-T5-Large,austria
+History,What was the name of the Libyan king deposed by Colonel Kaddafi in 1969?,King Idris,Flan-T5-Large,king fahd
+History,Which two Middle-Eastern countries fought a war from 1980 to 1988?,Iran and Iraq,Flan-T5-Large,iran and iraq
+History,Whose book Sexual Politics was a landmark in feminist thinking?,Kate Millett,Flan-T5-Large,the book sexual politics was a landmark in feminist thinking.
+History,In which soap did Demi Moore find fame?,General Hospital,Flan-T5-Large,the sopranos
+History,Where was William Kellogg working when he decided to sell cornflakes?,Hospital,Flan-T5-Large,the kellogg company
+History,Which American contralto was the first black singe to appear at the Metropolitan Opera?,Marian Anderson,Flan-T5-Large,the metropolitan opera is the world's largest opera house.
+History,Which country was ruled by the Romanov dynasty 1613-1917?,Russia,Flan-T5-Large,russia
+History,Which broadcasting company did Edward J Noble found?,ABC,Flan-T5-Large,the broadcasting company of great britain
+History,In which decade of the 20th century was James Belushi born?,1950s,Flan-T5-Large,1940s
+History,Who became chief designer at Givenchy in 1996?,Alexander McQueen,Flan-T5-Large,jean-louis givenchy
+History,Whose poems returned to the bestsellers list after Four Weddings and a Funeral?,W. H. Auden,Flan-T5-Large,the poems of william shakespeare returned to the bestsellers list after four weddings and a funeral.
+History,In which town or city was General Motors founded?,"Flint, Michigan",Flan-T5-Large,dearborn
+History,"Who succeeded the Roman emperor, Trajan?",Hadrian,Flan-T5-Large,emperor claudius
+History,Which tough guy played Mr. Freeze in Batman & Robin?,Arnold Schwarzenegger,Flan-T5-Large,james caan
+History,In which decade of the 20th century was Jessica Lange born?,1940s,Flan-T5-Large,1940s
+History,Which prince is Queen Elizabeth II's youngest son?,Edward,Flan-T5-Large,prince edward
+History,What was the USA's biggest attack of the Vietnam War when it took place in February 1967?,Operation Junction City,Flan-T5-Large,"the us launched operation enduring freedom in february 1967, a massive airstrike against the north vietnamese army in hanoi."
+History,Which role did Rupert Everett play in The Madness of King George?,The Prince of Wales,Flan-T5-Large,king george
+History,Who played the young Obi-Wan Kenobi in the Star Wars prequel?,Ewan McGregor,Flan-T5-Large,james earl jones
+History,Which actress is ex-beauty queen Miss Orange County 1976?,Michelle Pfeiffer,Flan-T5-Large,vivien leigh
+History,What was St. Petersburg called for most of the 20th century?,Leningrad,Flan-T5-Large,saint petersburg
+History,Where is the HQ of Chrysler and General Motors?,Detroit,Flan-T5-Large,"detroit, michigan"
+History,Who invented the Polaroid camera?,Edwin Herbert Land,Flan-T5-Large,the polaroid camera was invented by carl polaroid in 1905.
+History,What was Elvis Presley's first album which did not have his name in the title?,King Creole,Flan-T5-Large,"elvis presley's first album without his name in the title was ""the king of rock and roll"""
+History,Where is the University of Delaware located?,Newark,Flan-T5-Large,"delaware, united states"
+History,In which film did Susan Sarandon play Sister Helen Prejean?,Dead Man Walking,Flan-T5-Large,the hunger games
+History,Which Wisconsin salesman developed a safety razor in 1901?,King Camp Gillette,Flan-T5-Large,"john henry ""jack"" smith"
+History,By what pseudonym is writer Frederick Dannay Manfred Bennington Lee better known?,Ellery Queen,Flan-T5-Large,"theodore ""tony"" lee"
+History,What sort of Menace was the 1999 Star Wars movie?,Phantom,Flan-T5-Large,the 1999 star wars movie is a space-faring menace
+History,Which American-born Sinclair won the Nobel Prize for Literature in 1930?,Sinclair Lewis,Flan-T5-Large,william henry sinclair
+History,Nickelodeon was founded in 1979 by which company?,Warner Amex,Flan-T5-Large,nickelodeon corporation
+History,Who did Margaret Thatcher succeed as leader of the Conservative Party?,Edward Heath,Flan-T5-Large,david cameron
+History,Who was supposed to have told the Arabian Nights tales?,Scheherazade,Flan-T5-Large,the arabian nights tales are told by the persian poet ferdowsi.
+History,What is the name of the main space exploration center in Florida?,Cape Canaveral,Flan-T5-Large,florida space center
+History,Who was the admiral of the French fleet defeated by Nelson at the Battle of Trafalgar?,Pierre de Villeneuve,Flan-T5-Large,admiral jean-baptiste de la rochefort
+History,"Which 13th-century Mongol warlord controlled probably a larger area than anyone in history, from the Yellow Sea to the Black Sea?",Genghis Khan,Flan-T5-Large,yuan emperor
+History,Which European country saw one of the major avalanches of the 20th century in December 1916?,Italy,Flan-T5-Large,norway
+History,Which word used to be in the name of The San Francisco Ballet?,Opera,Flan-T5-Large,the san francisco ballet was founded in 1891 as the san francisco ballet.
+History,Which country was defeated by the USSR in the Winter War of 1939?,Finland,Flan-T5-Large,russia
+History,Which British general was killed at Khartoum in 1885?,Gordon,Flan-T5-Large,general sir john byng
+History,Where is New York's Empire State College located?,Saratoga Springs,Flan-T5-Large,new york city
+History,US-born Adulyadej Bhumibol became king of which Asian country?,Thailand,Flan-T5-Large,thailand
+History,Who lost the first Super Bowl of the 70s?,Minnesota Vikings,Flan-T5-Large,the raiders lost the first super bowl of the 70s to the packers.
+History,In which decade of this century were airmail letters first carried?,2nd decade,Flan-T5-Large,the first airmail letters were sent in 1899.
+History,To whom did the Bee Gees pay tribute in Tapestry Revisited?,Carole King,Flan-T5-Large,the bee gees pay tribute to the late singer and songwriter bob dylan
+History,"Where is the Valley of the Kings, the scene of a terrorist attack in 1997?",Egypt,Flan-T5-Large,the valley of the kings is a sand dunes in the desert of southern iraq.
+History,Who was the defending champion when Chris Evert first won Wimbledon singles?,Billie Jean King,Flan-T5-Large,roger federer
+History,Who was the first American to win the Nobel Prize for Literature?,Sinclair Lewis,Flan-T5-Large,the first american to win the nobel prize for literature was william faulkner.
+History,By the end of the 20th century how many times had Meryl Streep been nominated for an Oscar?,Nine,Flan-T5-Large,meryl streep was nominated for an oscar for three times in the late 20th century.
+History,In which 1954 battle did the Vietminh defeat the French and end their influence in Indochina?,Dien Bien Phu,Flan-T5-Large,battle of ph nhng
+History,Which wartime classic was the title of a 1980 film with Hanna Schygulla & Mel Ferrer?,Lili Marlene,Flan-T5-Large,the last of the mohicans
+History,The King in the King and I is ruler of where?,Siam,Flan-T5-Large,england
+History,Which British monarch popularized the Homgburg which came from the German town of the same name?,Edward VII,Flan-T5-Large,edward viii
+History,How many people are there in an official tug of war team?,Eight,Flan-T5-Large,a tug of war team is made up of four people.
+History,In which decade of the 20th century was Billy Crystal born?,1940s,Flan-T5-Large,1940s
+History,General Boris Gromov was the last Soviet soldier to leave where in 1989?,Afghanistan,Flan-T5-Large,the soviet union
+History,"What legendary fire-breathing female monster had a lion's head, a goat's body and a dragon's tail?",The Chimera,Flan-T5-Large,the lion-headed dragon
+History,"Who wrote the children's classic The Lion, The Witch and The Wardrobe?",C. S. Lewis,Flan-T5-Large,"the lion, the witch and the wardrobe is a children's classic written by j. k. rowling."
+History,What was the first state to join the Union in the 20th century?,Oklahoma,Flan-T5-Large,the first state to join the union in the 20th century was new york.
+History,"""Who designed Posh """"Spice Victoria Adam's wedding dress?""",Vera Wang,Flan-T5-Large,posh spice victoria adam's wedding dress was designed by vivienne westwood.
+History,From which UK airport did Virgin Atlantic flights first depart for New York-Newark?,London Gatwick,Flan-T5-Large,manchester airport
+History,"In which Indian city did British troops open fire without warning on a crowd of 10,000 in 1919?",Amritsar,Flan-T5-Large,delhi
+History,Which US president was shot five days after the end of the American Civil War?,Abraham Lincoln,Flan-T5-Large,abraham lincoln
+History,In which decade of the 20th century was Alec Baldwin born?,1950s,Flan-T5-Large,1940s
+History,What is the nickname of record-breaking sprinter Maurice Greene?,Kansas Cannonball,Flan-T5-Large,the greatest
+History,Who directed The Big Sleep and Gentlemen Prefer Blondes?,Howard Hawks,Flan-T5-Large,john ford
+History,What name is given to the popular holiday area between Marseille and La Spezia?,Riviera,Flan-T5-Large,the riviera
+History,Which musical was Victor Fleming making the same time as he was making Gone With the Wind?,The Wizard of Oz,Flan-T5-Large,the phantom of the opera
+History,Which 1996 film has its climax on 4th of July?,Independence Day,Flan-T5-Large,the fourth of july
+History,In which decade did Bonnie & Clyde operate?,1930s,Flan-T5-Large,1920s
+History,What was the highest rank Charles Lindbergh attained?,Brigadier General,Flan-T5-Large,captain
+History,What was the first sequel to Star Wars?,The Empire strikes Back,Flan-T5-Large,the empire strikes back
+History,In the 60s Queen Elizabeth II dedicated an acre of ground in memory of which American?,President Kennedy,Flan-T5-Large,john f. kennedy
+Pop Culture,What was Christopher Reeve's first movie?,Gray Lady Down,Flan-T5-Large,the incredible shrinking man
+Pop Culture,In which 90s movie did Al Pacino play retired Colonel Frank Slade?,Scent of a Woman,Flan-T5-Large,the devil wears prada
+Pop Culture,"Who was the first white music star to record on Atlantic, through its sister label Atco?",Bobby Darin,Flan-T5-Large,"the first white artist to record on atlantic, through its sister label atco, was singer-songwriter bob dylan."
+Pop Culture,Who sang the title song for the Bond film A View To A Kill?,Duran Duran,Flan-T5-Large,the title song for the film a view to a kill was originally sung by the english band the beatles.
+Pop Culture,"""Which song starts, """"On a dark desert highway?""""""",Hotel California,Flan-T5-Large,"""on a dark desert highway"" is a song by the band the doors."
+Pop Culture,What was Marilyn Monroe's last film?,The Misfits,Flan-T5-Large,the last picture show
+Pop Culture,Which sitcom with Vickie Lawrence was a spin-off from the Carol Burnett Show?,Mama's Family,Flan-T5-Large,the carol burnett show
+Pop Culture,Which film tells of the exploits of singer Deco Duffe?,The Commitments,Flan-T5-Large,the deco duffe story
+Pop Culture,"What was the 70s No 1 hit for Hamilton, Joe Frank, & Reynolds?",Fallin' In Love,Flan-T5-Large,"""it's a wonderful life"""
+Pop Culture,Which comedian starred in the ABC sitcom Chicken Soup?,Jackie Mason,Flan-T5-Large,john belushi
+Pop Culture,Who played the title role in the film version of Jesus Christ Superstar?,Ted Neely,Flan-T5-Large,john barrymore
+Pop Culture,What was Elton John's first album to enter the US charts at No 1?,Captain Fantastic And The Brown Dirt Cowboy,Flan-T5-Large,the king of pop
+Pop Culture,Which 1997 movie equaled Ben Hur's record 11 Oscars?,Titanic,Flan-T5-Large,the shape of water
+Pop Culture,Which team won baseball's first World Series of the 60s?,Pittsburg Pirates,Flan-T5-Large,the new york yankees won the world series in 1966.
+Pop Culture,Which Apollo mission was filmed in 1995 with Tom Hanks?,13,Flan-T5-Large,apollo 13
+Pop Culture,Which English actress and star of Primary Colors appeared as a guest in Cheers?,Emma Thompson,Flan-T5-Large,janet gaynor
+Pop Culture,Who hosted the early series of The Pink Panther cartoons?,Lenny Schulz,Flan-T5-Large,the pink panther was a series of animated shorts produced by the walt disney company in the 1950s.
+Pop Culture,Who had a 70s No 1 hit with The Night The Lights Went Out In Georgia?,Vicki Lawrence,Flan-T5-Large,the night the lights went out in georgia is a song by american country music artist merle haggard.
+Pop Culture,Pee Wee Herman made his TV debut on which show?,The Gong Show,Flan-T5-Large,the pee wee herman show
+Pop Culture,What number Star Trek movie was called The Wrath of Khan?,II,Flan-T5-Large,fourth
+Pop Culture,Who won baseball's first World Series of the 70s?,Baltimore Orioles,Flan-T5-Large,the new york yankees won the world series in 1970.
+Pop Culture,What was Michael Keaton's first movie?,Night Shift,Flan-T5-Large,the great mouse detective
+Pop Culture,Man In The Mirror first featured on which Michel Jackson album?,Bad,Flan-T5-Large,"""the way you are"""
+Pop Culture,What was Xanadu in the title of the film?,Roller disco,Flan-T5-Large,the film was based on the novel of the same name by william shakespeare.
+Pop Culture,Which hit starting with the word Rock took over NO 1 from Rock The Boat?,Rock Your Baby,Flan-T5-Large,rock 'n' roll high school
+Pop Culture,Which singer wrote the musical Someone Like You?,Petula Clark,Flan-T5-Large,the musical someone like you was written by george benson and adapted by stephen sondheim.
+Pop Culture,Which country lies immediately to the south of Estonia?,Latvia,Flan-T5-Large,lithuania
+Pop Culture,Who sang the title song for the Bond film You Only Live Twice?,Nancy Sinatra,Flan-T5-Large,the title song for the bond film you only live twice was originally sung by the beatles.
+Pop Culture,Who wrote the song Momma Told Me Not To Come?,Randy Newman,Flan-T5-Large,the song was written by the late singer-songwriter gene autry.
+Pop Culture,What goes after Netscape in the name of a popular Internet browser?,Navigator,Flan-T5-Large,mozilla
+Pop Culture,What was Hitchcock's first sound movie?,Blackmail,Flan-T5-Large,the lady vanishes
+Pop Culture,Who sang the title song for the Bond film License To Kill?,Gladys Knight,Flan-T5-Large,"the title song for the film license to kill was originally sung by the british singer, diana ross."
+Pop Culture,Which musical set in gangland New York won 11 Oscars in 1961?,West Side Story,Flan-T5-Large,the king and i
+Pop Culture,What disability did singer Al Hibbler have?,He was blind,Flan-T5-Large,he was born with cerebral palsy.
+Pop Culture,Phil Collins appeared in which Spielberg film with Robin Williams?,Hook,Flan-T5-Large,the great escape
+Pop Culture,Which Julie won an Oscar for Darling in 1965 and was Oscar nominated in 19987 for Afterglow?,Christie,Flan-T5-Large,julie andrews
+Pop Culture,Which film with Ralph Fiennes won Anthony Minghella an Oscar?,The English Patient,Flan-T5-Large,the shape of water
+Pop Culture,Who did Dick Van Dyke play in The Dick Van Dyke Show?,Rob Petrie,Flan-T5-Large,"dick van dyke played the character of ""mr. smith"" in the television series ""the dick van dyke show""."
+Pop Culture,Who wrote the song Harper Valley PTA?,Tom T. Hall,Flan-T5-Large,the song was written by david lee murphy and the band the harper valley pta.
+Pop Culture,In which 1998 film did Bruce Willis lead a team to confront a deadly threat from outer space?,Armageddon,Flan-T5-Large,the omega code
+Pop Culture,John Singer Sargent worked in which branch of the arts?,Painting,Flan-T5-Large,painting
+Pop Culture,According to the series when was the Cheers bar founded?,1895,Flan-T5-Large,the cheers bar was founded in 1927
+Pop Culture,Which musical featured the song Thank Heaven for Little Girls?,Gigi,Flan-T5-Large,the phantom of the opera
+Pop Culture,"In the animation series, what was Godzilla's nephew called?",Godzooky,Flan-T5-Large,godzilla's nephew is called the godzilla monster
+Pop Culture,What was Steve Martin's first film?,The Jerk,Flan-T5-Large,the big sleep
+Pop Culture,Which singer-songwriter was born on the same day as actor Billy Dee Williams?,Merle Haggard,Flan-T5-Large,billy joel
+Pop Culture,Who wrote The Picture Of Dorian Gray?,Oscar Wilde,Flan-T5-Large,the picture of dorian gray is a novel by american author james joyce.
+Pop Culture,Which singer has appeared on the cover of Rolling Stone magazine 16 times?,Mick Jagger,Flan-T5-Large,the beatles
+Pop Culture,Which leader did Hitler meet in the Brenner Pass in WWII?,Mussolini,Flan-T5-Large,hitler met with adolf hitler in the brenner pass in wwii.
+Pop Culture,Nicoletta Mantovani hit the headlines through her relationship with which big figure in the entertainment world?,Luciano Pavarotti,Flan-T5-Large,freddie prinze
+Pop Culture,What was the last name of Judy in radio's A Date With Judy series?,Foster,Flan-T5-Large,the series was based on the novel of the same name by jane austen.
+Pop Culture,Which series had the characters Felix Unger and Oscar Madison?,The Odd Couple,Flan-T5-Large,the simpsons
+Pop Culture,Who had a 60s No 1 hit with I'm Telling You Now?,Freddie & The Dreamers,Flan-T5-Large,the beatles
+Pop Culture,In which sport did Eric Navet of France become a 1990 world champion?,Show Jumping,Flan-T5-Large,snooker
+Pop Culture,Which UK pop singer an environmental campaigner appeared in Dune?,Sting,Flan-T5-Large,david bowie
+Pop Culture,In TV's All In The Family what was Mike and Gloria's son called?,Joey,Flan-T5-Large,mike was the son of mike and gloria.
+Pop Culture,What goes after Love Will Never Do on Janet Jackson's 1990 hit?,Without you,Flan-T5-Large,"""i'm not the one"""
+Pop Culture,Who did Jane Fonda play in the 60s movie of the same name where she repeatedly lost her clothes.,Barbarella,Flan-T5-Large,"the character of ""the lost girl"" is played by jane fonda."
+Pop Culture,"Which actor paid $93,500 for the baseball which rolled between Bill Buckner's legs in game six of the 1986 World Series?",Charlie Sheen,Flan-T5-Large,bill murray
+Pop Culture,"Who had a 70s No 1 hit with Billy, Don't Be A Hero?",Bo Donaldson & The Heywoods,Flan-T5-Large,the beatles
+Pop Culture,Peter Faulk received his first Emmy for a performance on which show?,The Dick Powell Show,Flan-T5-Large,the tonight show starring johnny carson
+Pop Culture,Who first coined the term paradigm for all the factors that influence the scientist's research?,TS Kuhn,Flan-T5-Large,john d. rockefeller
+Pop Culture,What writer was expelled from West Point for showing up for a public parade wearing only a white belt and gloves?,Edgar Allan Poe,Flan-T5-Large,john d. rockefeller
+Pop Culture,Sarah Vaughan first joined which band as singer?,Earl Hines,Flan-T5-Large,the beatles
+Pop Culture,"""Which 60s song starts, """"You've got a lot of nerve?""""""",Positively 4th Street,Flan-T5-Large,"""you've got a lot of nerve"" is a song by the american rock band the doors."
+Pop Culture,Who had an 80s No 1 hit with Can't Fight This Feeling?,REO Speedwagon,Flan-T5-Large,the beatles
+Pop Culture,Where did the US side of the Band Aid concert take place?,Philadelphia,Flan-T5-Large,"the concert was held in london, england."
+Pop Culture,Which multi-millionaire was born the same day TV pioneer John Logie Baird died?,Donald Trump,Flan-T5-Large,john d. rockefeller jr.
+Pop Culture,How many times did the New York Yankees win the World Series in the 1970s?,Twice,Flan-T5-Large,the new york yankees won the world series three times in the 1970s.
+Pop Culture,Which album was said to have reflected the end of Bob Dylan's marriage?,Blood On The Tracks,Flan-T5-Large,the freewheelin' lovin' spoonful
+Pop Culture,In which year was the talkie The Jazz Singer released?,1927,Flan-T5-Large,the jazz singer was a talkie released in 1931.
+Pop Culture,What was the first film Alfred Hitchcock made in Hollywood?,Rebecca,Flan-T5-Large,the lady vanishes
+Pop Culture,Who won an Oscar wearing an eye patch in True Grit?,John Wayne,Flan-T5-Large,the oscar for best supporting actor goes to the actor who portrays the role of john wayne in the film true grit.
+Pop Culture,Which movie director was born on exactly the same day as actor Tommy Lee Jones?,Oliver Stone,Flan-T5-Large,james cameron
+Pop Culture,Who directed Good Morning Vietnam?,Barry Levinson,Flan-T5-Large,john ford
+Pop Culture,Who had a 70s No 1 hit with The Night Chicago Died?,Paper Lace,Flan-T5-Large,the night chicago died is a song by american rock band the doors.
+Pop Culture,Which Welsh singer was invited to sing at the White House on Millennium Eve?,Tom Jones,Flan-T5-Large,aled jones
+Pop Culture,Who had a 60s No 1 hit with Johnny Angel?,Shelley Fabares,Flan-T5-Large,the beatles
+Pop Culture,Raindrops Keep Falling On My Head was an Oscar winner from which movie with Robert Redford & Paul Newman?,Butch Cassidy and the Sundance Kid,Flan-T5-Large,the last picture show
+Pop Culture,The actor who played Jack Geller in Friends was married once to which superstar?,Elliott Gould married Barbra Streisand,Flan-T5-Large,jennifer aniston
+Politics,Somewhere may not have one highest court if it operates under?,Civil law,Flan-T5-Large,the united states has one highest court.
+Politics,"Who was prime minister first, Emmomali Rahmon or Abdumalik Abdullajanov?",Abdumalik Abdullajanov,Flan-T5-Large,emmomali rahmon
+Politics,Where can students study law enforcement?,Sardar Vallabhbhai Patel National Police Academy,Flan-T5-Large,"the university of california, berkeley"
+Politics,What happened in to the political controversies in 1816?,a consensus reached on these issues ended party politics,Flan-T5-Large,the political controversies in 1816 were the result of the war of 1812 between france and great britain.
+Politics,Where does Mexico City get its services?,by the Government of the Federal District,Flan-T5-Large,mexico city is served by the national railway system.
+Politics,Who was the First Secretary of the Communist Party of Tajikistan in 1983?,Rahmon Nabiyev,Flan-T5-Large,tsar nicholas ii
+Politics,John gained what from the papacy?,backing him in both domestic and continental policy issues,Flan-T5-Large,he was crowned pope
+Politics,Why were people not fond of the government?,it had exacerbated Libya's traditional regional and tribal divisions,Flan-T5-Large,the government was a dictatorship.
+Politics,What political leaning did the TGP have?,socialist,Flan-T5-Large,the tgp is a political party that is based in the democratic party.
+Politics,Who tried to portray their opponent as someone who had alienated American allies by his foreign policy?,Kerry,Flan-T5-Large,the republican party
+Politics,What has been done by the government towards the sculptural ensembles?,preservation,Flan-T5-Large,"the government has made a number of improvements to the sculptural ensembles, including:"
+Politics,Beyond Politics has what format?,journal,Flan-T5-Large,documentary film
+Politics,What was noticable during his first debates?,few detailed policy proposals,Flan-T5-Large,he was a very good debater.
+Politics,The treasury is part of the?,governments,Flan-T5-Large,united states government
+Politics,Why did he not have policy proposals?,late start,Flan-T5-Large,he was not a political leader.
+Politics,What did not happen at the April 2011 election?,"relatively little violence or voter fraud, in contrast to previous elections",Flan-T5-Large,the election was held on a date that was not the same as the date of the first anniversary of the end of world war ii.
+Politics,What type of government did Johnson lead?,Democrat,Flan-T5-Large,the united states of america is a federal republic.
+Politics,The Prime Minister can choose topics for?,other ministers,Flan-T5-Large,the prime minister can choose topics for the prime minister's speech.
+Politics,How many votes were not for Jonathan?,"12,214,853",Flan-T5-Large,59.41%
+Politics,What happened with public instiutions?,Family administrations now became public institutions,Flan-T5-Large,public instiutions were used to control the spread of diseases.
+Politics,The government took control of all imports according to who?,GPC,Flan-T5-Large,the constitution
+Politics,Who debunked the leading theory on the exclusion of political killings in the Convention?,William Schabas,Flan-T5-Large,theodore roosevelt
+Politics,How are the online intermediaries protected under the European law?,they cannot be given a general mandate by governments to monitor content,Flan-T5-Large,the european union has established a number of rules to protect online intermediaries.
+Politics,What type of government was the Russian Empire prior to the revolution?,Tsarist autocracy,Flan-T5-Large,the russian empire was a monarchy
+Politics,"Which of the following does not include arsenic: arsenite, sulfate or arsenate?",sulfate,Flan-T5-Large,arsenate is a compound that contains arsenic.
+Politics,When did the second purge of the Communist Party of Tajikistan end?,Tajikistan,Flan-T5-Large,"december 15, 1991"
+Politics,Countries or regions under the control of the ancient Roman government were referred to as a?,Province,Flan-T5-Large,roman empire
+Politics,Why was a binding precedent not possible at the time of the Constitution?,United Kingdom lacked a coherent court hierarchy,Flan-T5-Large,the constitution was written in 1789.
+Politics,What object was being hobbled by not having the most important flight policy in place?,the airplane,Flan-T5-Large,the most important flight policy is the policy of avoiding unnecessary delays and cancellations.
+Politics,What was established in the eighty-fourth year of the twentieth century?,Canon Law,Flan-T5-Large,the united nations
+Politics,What does the Ministry handle besides health policy,SNS,Flan-T5-Large,"the ministry also handles the administration of the ministry of health and social welfare, the ministry of labour and employment, the ministry of finance, the ministry of"
+Politics,What entity mandated that Florida have more fairly drawn congressional districts?,Florida Supreme Court,Flan-T5-Large,the united states house of representatives
+Politics,Besides people what else can pain policy be made for,animal rights or animal welfare,Flan-T5-Large,pain policy can be made for animals
+Politics,When did Tito become active in politics?,1943,Flan-T5-Large,tito became active in politics in the late 1980s.
+Politics,Which campaign is the more likely to be responsible for the manipular formation?,Second Samnite War,Flan-T5-Large,the campaign of the allied invasion of france
+Politics,What country was not allowed to be part of the treaty?,Russia,Flan-T5-Large,the united states of america
+Politics,"Which happened earlier, the KPA invaded or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",the KPA invaded,Flan-T5-Large,"the united states seventh fleet was dispatched to the taiwan strait on december 1, 1950."
+Politics,Who made the ultimate decision to not sign West at Capitol?,Capitol's president,Flan-T5-Large,the president
+Politics,Who was the instigator in this conflict?,the Burmese Government,Flan-T5-Large,the instigator in this conflict was the british
+Politics,How did users respond to the screen issue inherent in first generation iPod Nanos?,A class action lawsuit was also filed,Flan-T5-Large,they complained to apple and the company redesigned the nano to fix the issue.
+Politics,Who owned Palawan Island?,Philippines,Flan-T5-Large,palawan island was owned by the philippines.
+Politics,Which non-president came up with a well-known affirmative action program?,General William Tecumseh Sherman,Flan-T5-Large,the first non-presidential person to introduce affirmative action was the late president bill clinton.
+Politics,In what year did the on-going terroristic actions succeed in getting governmental recognition?,2014,Flan-T5-Large,2003
+Politics,Who first suggested that political groups not be included in the Convention?,the World Jewish Congress,Flan-T5-Large,the first suggestion was made by john locke.
+Politics,Who was responsible for the the aftermath of the earthquake?,Chinese government,Flan-T5-Large,the earthquake was caused by a fault line in the earth's crust.
+Politics,Where were the Outlaws originally slated to play?,MGM Grand Garden Arena,Flan-T5-Large,the outlaws were originally slated to play at the fillmore in los angeles.
+Politics,What government did not have a secretive response to Cyclone Nargis?,Chinese,Flan-T5-Large,the australian government
+Politics,The ranking is administered by the?,Trust for Public Land,Flan-T5-Large,united states
+Politics,"Which happened earlier, Mao Zedong reported to the Politburo or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Flan-T5-Large,president truman dispatched the united states seventh fleet to the taiwan strait
+Politics,how was civil war stopped?,leaders agreed to Army's demand that China be united under a Beijing government,Flan-T5-Large,the civil war was a conflict between the united states and the union .
+Politics,Which party is helping financially?,The UK government,Flan-T5-Large,the democratic party is helping financially.
+Politics,Which institution placed in the Palais Royal does not judge constitutionality of laws?,Conseil d'État,Flan-T5-Large,the french constitutional court
+Politics,Where does Hardie work?,Parliament,Flan-T5-Large,hardie is a british film director.
+Politics,Representatives on the city council work for an institution called?,government,Flan-T5-Large,city government
+Politics,Who was NOT president of SCEA: Hirai or Tretton?,Hirai,Flan-T5-Large,hirai was the president of scea from 2001 to 2013.
+Politics,How many citizens voted in the 2011 election?,"39,469,484",Flan-T5-Large,"the 2011 election was held on november 4, 2011."
+Politics,"Which of the following is not a European institution: the European Commission, the European Council, or national governments?",national governments,Flan-T5-Large,national governments
+Politics,What has not been received less by Zhejiang than other parts of China in part due to the chance that water levels will rise?,central government investment,Flan-T5-Large,the yangtze river
+Politics,Who supported Trichet?,the French government,Flan-T5-Large,the french government supported trichet.
+Politics,Tribal governments can have privileges taken away as they are under the what of another government?,authority,Flan-T5-Large,sovereignty
+Politics,"When Nasser was re-elected to a second term as UAR president, who had been the only candidate for the position?",Nasser,Flan-T5-Large,nasser was re-elected to a second term as uar president in january 2003.
+Politics,Which countries arose after the political boundaries of West Asia were redrawn?,modern Arab world and the Republic of Turkey,Flan-T5-Large,the following countries arose after the political boundaries of west asia were redrawn:
+Politics,"In the 18th century, what method did judges use to determine their judgments?",natural law theories of law,Flan-T5-Large,the use of a jury was common in the 18th century.
+Politics,What organization regulates people who fly?,the federal government,Flan-T5-Large,the faa is the national air traffic control agency.
+Politics,How could Pompey and Crassus dismantle Sulla's constitution?,elected consul,Flan-T5-Large,pompey and crassus were able to dismantle sulla's constitution by using the power of the emper
+Politics,Who can vote for pope now?,the whole body of cardinals,Flan-T5-Large,the pope is elected by the people of the roman catholic church.
+Politics,What was the base of the few historically Republican districts in the South?,the Tri-Cities and Knoxville,Flan-T5-Large,republican party
+Politics,"Which happened earlier, the Chinese entered the war or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Flan-T5-Large,president truman dispatched the united states seventh fleet to the taiwan strait
+Politics,What made it difficult for the Flemish to compete with the the French language in the state law and education?,the variation in dialects,Flan-T5-Large,the flemish language was not a native language.
+Politics,Trochu was a?,President,Flan-T5-Large,a shaman
+Politics,Who didn't participate in the Senate when they could?,25,Flan-T5-Large,the speaker of the house of representatives is the person who represents the house of representatives in the senate.
+Politics,Who were people not too fond of prior the 70s?,Idris' government,Flan-T5-Large,the beatles
+Politics,How many votes did the person who lost against Bush got in the electoral college?,252,Flan-T5-Large,the person who lost against bush got a total of 312 votes.
+Politics,The government of what country is discussed unfavorably?,Burma,Flan-T5-Large,the government of the united states is discussed unfavorably.
+Politics,What group was in charge of drawing Florida's congressional districts?,legislature,Flan-T5-Large,the florida board of elections
+Politics,What was the final work put out by Goodie Mob?,World Party,Flan-T5-Large,"""the last of the mob"""
+Politics,Who wants to protect the Pygmies?,Congolese parliament,Flan-T5-Large,the pygmies are a group of people who live in the pygmies region of northern africa.
+Politics,Up to 15 ministers can form an organization which does what?,carries out the country's domestic and foreign policy,Flan-T5-Large,a group of ministers
+Politics,What happened in the 65th year of the 18th century?,The Stamp Act Congress met in New York,Flan-T5-Large,the battle of the somme
+Politics,What rule set branches from the consitituion?,Federal law,Flan-T5-Large,the rule set of the constitution
+General Knowledge,In what year did Lobund at Notre Dame become an Institute?,1950,Flan-T5-Large,1858
+General Knowledge,How many national titles were won when Knute Rockne coached at Notre Dame?,three,Flan-T5-Large,"the fighting irish won three national championships under rockne, including the 1912 and 1913 championships."
+General Knowledge,Who did Waldemar Gurian receive his tutelage under while seeking his doctorate?,Max Scheler,Flan-T5-Large,wilhelm von humboldt
+General Knowledge,What type of institution is the Notre Dame?,Catholic research university,Flan-T5-Large,university
+General Knowledge,How many BS level degrees are offered in the College of Engineering at Notre Dame?,eight,Flan-T5-Large,the college of engineering at notre dame offers over 100 undergraduate degrees.
+General Knowledge,From where did Anton-Hermann Chroust come to reach Notre Dame?,Germany,Flan-T5-Large,the city of paris
+General Knowledge,Who was the Notre Dame president that preceded John Jenkins?,Malloy,Flan-T5-Large,"john henry ""jack"" d. harrell"
+General Knowledge,What was the lifespan of John Augustine Zahm?,1851–1921,Flan-T5-Large,john augustine zahm (died c. 1850) was an american physician and a physician in the united states.
+General Knowledge,In the time that Hesburgh was president of Notre Dame by what factor did the operating budget increase?,18,Flan-T5-Large,the creation of a new university
+General Knowledge,What entity provides help with the management of time for new students at Notre Dame?,Learning Resource Center,Flan-T5-Large,notre dame student services
+General Knowledge,During what years was Edward Malloy president of Notre Dame?,1987–2005,Flan-T5-Large,1863 to 1865
+General Knowledge,Which hall at Notre Dame contains the current College of Science?,Jordan Hall of Science,Flan-T5-Large,notre dame hall
+General Knowledge,How many stories tall is the main library at Notre Dame?,14,Flan-T5-Large,the main library at notre dame is a three-story building.
+General Knowledge,The undergrad school at the Mendoza College of Business was ranked where according to BusinessWeek?,1st overall,Flan-T5-Large,top ten
+General Knowledge,How many dorms for males are on the Notre Dame campus?,15,Flan-T5-Large,notre dame has a total of ten dorms for male students.
+General Knowledge,Which department at Notre Dame is the only one to not offer a PhD program?,Department of Pre-Professional Studies,Flan-T5-Large,notre dame school of law
+General Knowledge,Work on a germ-free-life ended up in the creation of which Notre Dame institute?,The Lobund Institute,Flan-T5-Large,the institute for medical research
+General Knowledge,What type of event did the Klan intend to have at Notre Dame in March of 1924?,a week-long Klavern,Flan-T5-Large,a march
+General Knowledge,What is the annual budget of Notre Dame's LaFortune Center?,$1.2 million,Flan-T5-Large,the lafortune center's annual budget is $1.5 million.
+General Knowledge,Gustavo Gutierrez is faculty of which institute?,Kroc Institute for International Peace Studies,Flan-T5-Large,the institute for advanced study
+General Knowledge,In what year did Notre Dame first have a facility in England?,1968,Flan-T5-Large,1858
+General Knowledge,In what year did the original Sorin built Main Building get replaced?,1865,Flan-T5-Large,the original sorin built main building was replaced in 1898.
+General Knowledge,Which prestigious prize does the School of Architecture at Notre Dame give out?,Driehaus Architecture Prize,Flan-T5-Large,the notre dame prize in architecture
+General Knowledge,How many individual colleges are part of Notre Dame?,four,Flan-T5-Large,the university of notre dame is a public research university with nine colleges and six schools.
+General Knowledge,How many colleges for undergraduates are at Notre Dame?,five,Flan-T5-Large,notre dame has three colleges for undergraduate students:
+General Knowledge,In what year was the The College of Arts and Letters at Notre Dame created?,1842,Flan-T5-Large,1858
+General Knowledge,In what year was the Notre Dame College of Science formed?,1865,Flan-T5-Large,1858
+General Knowledge,Irvin Abell was given what award by Notre Dame?,Laetare Medal,Flan-T5-Large,"the university of notre dame's ""honorary doctor of letters"" award is given to individuals who have made significant contributions to the"
+General Knowledge,What percentage of Notre Dame students decide to study abroad?,57.6%,Flan-T5-Large,notre dame students who decide to study abroad are represented by a percentage of the student body.
+General Knowledge,Which church was Father Edward Sorin representing?,the Congregation of the Holy Cross,Flan-T5-Large,the roman catholic church
+General Knowledge,Which individual offered land to Father Edward Sorin?,Célestine Guynemer de la Hailandière,Flan-T5-Large,the count of worcester
+General Knowledge,The granting of Doctorate degrees first occurred in what year at Notre Dame?,1924,Flan-T5-Large,1858
+General Knowledge,How often is Catholic mass held at Notre Dame in a week?,over 100 times,Flan-T5-Large,catholic mass is held at notre dame on sundays and wednesdays.
+General Knowledge,How large is Notre Dame in acres?,"1,250",Flan-T5-Large,"notre dame is a historic building located in the city of notre dame, indiana."
+General Knowledge,Where does Notre Dame rank in terms of academic profile among research universities in the US?,the top 10 to 15 in the nation,Flan-T5-Large,notre dame is ranked as the tenth most prestigious research university in the united states.
+General Knowledge,There are how many dorms for females at Notre Dame?,14,Flan-T5-Large,there are ten dorms for females at notre dame.
+General Knowledge,Which year was the Laetare Medal first given out at Notre Dame?,1883,Flan-T5-Large,1891
+General Knowledge,What title did Thomas Blantz have at Notre Dame?,Vice President of Student Affairs,Flan-T5-Large,the first president of notre dame
+General Knowledge,What does the acronym NCAA stand for?,National Collegiate Athletic Association,Flan-T5-Large,ncaa
+General Knowledge,At which location is the London Center operated by Notre Dame found?,1 Suffolk Street in Trafalgar Square,Flan-T5-Large,notre dame university
+General Knowledge,Which institute involving animal life did Cavanaugh create at Notre Dame?,Lobund Institute for Animal Studies,Flan-T5-Large,the cavanaugh institute for animal life
+General Knowledge,In what year did Albert Zahm begin comparing aeronatical models at Notre Dame?,1882,Flan-T5-Large,1898
+General Knowledge,What is O'Shaughnessy Hall of Notre Dame formerly known as?,Hall of Liberal Arts,Flan-T5-Large,notre dame's old main
+General Knowledge,What amount of the graduate student body at Notre Dame live on the campus?,20%,Flan-T5-Large,approximately 5%
+General Knowledge,What was the amount of wins Knute Rockne attained at Notre Dame while head coach?,105,Flan-T5-Large,he compiled a record of 108–1
+General Knowledge,Which library was built at Notre Dame in 1963?,Theodore Hesburgh Library,Flan-T5-Large,notre dame library
+General Knowledge,Which role did Charles Sheedy have at Notre Dame?,Dean of Arts and Letters,Flan-T5-Large,president of the university
+General Knowledge,"In what year had the library at Notre Dame reach 10,000 books?",1879,Flan-T5-Large,1898
+General Knowledge,How many students at Notre Dame received the Heisman Trophy?,seven,Flan-T5-Large,notre dame has had a total of 108 heisman trophy winners.
+General Knowledge,Where among US universities does Notre Dame rank?,among the top twenty,Flan-T5-Large,notre dame is a public research university in the united states.
+General Knowledge,"The Notre Dame football team got a new head coach in 1918, who was it?",Knute Rockne,Flan-T5-Large,"john henry ""jack"" o'brien"
+General Knowledge,How many books are housed at the Theodore Hesburgh Library?,almost 4 million,Flan-T5-Large,theodore hesburgh library has a collection of over 1 million books.
+General Knowledge,How many miles does the average student at Notre Dame travel to study there?,more than 750 miles,Flan-T5-Large,the average student at notre dame travels a total of .
+General Knowledge,In what year did the initial degrees get handed out at Notre Dame?,1849,Flan-T5-Large,1858
+General Knowledge,In what year did Notre Dame begin to host the Global Adaptation Index?,2013,Flan-T5-Large,2015
+General Knowledge,What was the music hall at Notre Dame called?,Washington Hall,Flan-T5-Large,notre dame music hall
+General Knowledge,What did the brother of John Zahm construct at Notre Dame?,an early wind tunnel,Flan-T5-Large,the notre dame cathedral
+General Knowledge,Over how many years did the change to national standards undertaken at Notre Dame in the early 20th century take place?,three years,Flan-T5-Large,over a period of ten years
+General Knowledge,What field of study did Anton-Hermann Chroust specialize in?,classics and law,Flan-T5-Large,he was a german mathematician.
+General Knowledge,How many undergrad students attend the College of Science at Notre Dame today?,"over 1,200",Flan-T5-Large,"the college of science at notre dame has an enrollment of over 8,000 undergraduate students."
+General Knowledge,What is in front of the Notre Dame Main Building?,a copper statue of Christ,Flan-T5-Large,notre dame cathedral
+General Knowledge,Forbes.com placed Notre Dame at what position compared to other US research universities?,8th,Flan-T5-Large,the second-best
+General Knowledge,What is the primary seminary of the Congregation of the Holy Cross?,Moreau Seminary,Flan-T5-Large,the seminary of the congregation of the holy cross is located in the city of rome.
+General Knowledge,"There were protested as a part of the construction at Eddy Street Commons, they came due tot he hiring of whom?",non-union workers,Flan-T5-Large,"the protesters were protesting the hiring of the architect, john mckinley"
+General Knowledge,On which university did Notre Dame base its curriculum on?,Saint Louis University,Flan-T5-Large,notre dame university
+General Knowledge,"Notre Dame got a ""B"" for its sustainability practices from which entity?",Sustainable Endowments Institute,Flan-T5-Large,the u.s. green building council
+General Knowledge,Where did Notre Dame students and the KKK have their encounter?,South Bend,Flan-T5-Large,notre dame
+General Knowledge,What is the daily student paper at Notre Dame called?,The Observer,Flan-T5-Large,notre dame news
+General Knowledge,What amount of the student body of Notre Dame identifies as Catholic?,over 80%,Flan-T5-Large,approximately 5%
+General Knowledge,What did the Science Hall at Notre Dame come to be known as?,LaFortune Student Center,Flan-T5-Large,the notre dame museum of science
+General Knowledge,In what year did Jerome Green send his first wireless message?,Around 1899,Flan-T5-Large,"in 1939, green sent his first wireless message."
+General Knowledge,What book did John Zahm write in 1896?,Evolution and Dogma,Flan-T5-Large,the life and work of john zahm
+General Knowledge,Which athletic association are the student athletes at Notre Dame a part of?,NCAA Division I,Flan-T5-Large,ncaa
+General Knowledge,What colors are the official ones used by Notre Dame in sport competition?,Navy Blue and Gold Rush,Flan-T5-Large,the official colors of notre dame are white and blue.
+General Knowledge,In 1899 Notre Dame formed which college?,School of Architecture,Flan-T5-Large,notre dame college
+General Knowledge,How many chapels are on the Notre Dame campus?,Fifty-seven,Flan-T5-Large,"the notre dame campus has three chapels: the cathedral chapel, the saint joseph chapel, and the notre dame chapel."
+General Knowledge,What percentage of students at Notre Dame are the children of former Notre Dame students?,21–24%,Flan-T5-Large,the percentage of students at notre dame who are the children of former notre dame students is about .
+General Knowledge,Which structure was the first used for the purposes of the college?,Father Stephen Badin's old log chapel,Flan-T5-Large,the college building
+General Knowledge,Where is the theology library at Notre Dame?,the first floor of Stanford Hall,Flan-T5-Large,notre dame theology library is located in the notre dame university building.
+General Knowledge,Which person became vice-president of Notre Dame in 1933?,Father John Francis O'Hara,Flan-T5-Large,john d. rockefeller

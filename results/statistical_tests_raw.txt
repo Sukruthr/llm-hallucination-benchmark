@@ -1,0 +1,61 @@
+============================================================
+STATISTICAL TEST RESULTS (label_raw)
+============================================================
+
+1. Model Differences (Chi-Square Test)
+   χ² = 767.2681
+   p-value = 0.0000
+   Result: SIGNIFICANT
+
+2. Domain Differences (Chi-Square Test)
+   χ² = 308.7899
+   p-value = 0.0000
+   Result: SIGNIFICANT
+
+3. Pairwise Model Comparisons (with Benjamini-Hochberg correction)
+             model1           model2        chi2       p_value  dof  rank  bh_threshold  significant
+6        Mistral-7B          Qwen-7B  257.427065  1.619450e-55    3     1      0.001111         True
+8        Mistral-7B        Zephyr-7B  205.442391  2.812778e-44    3     2      0.002222         True
+39  Mistral-7B-v0.2          Qwen-7B  201.427522  2.073524e-43    3     3      0.003333         True
+0        Mistral-7B            Phi-2  191.227034  3.315473e-41    3     4      0.004444         True
+27       Llama-3-8B          Qwen-7B  182.665410  2.343348e-39    3     5      0.005556         True
+2        Mistral-7B       Llama-3-8B  174.170007  1.600895e-37    3     6      0.006667         True
+42          Qwen-7B        Vicuna-7B  165.415010  1.242844e-35    3     7      0.007778         True
+36       Llama-2-7B          Qwen-7B  136.407713  2.248799e-29    3     8      0.008889         True
+41  Mistral-7B-v0.2        Zephyr-7B  121.509532  3.650201e-26    3     9      0.010000         True
+38       Llama-2-7B        Zephyr-7B  115.127965  8.640419e-25    3    10      0.011111         True
+13            Phi-2  Mistral-7B-v0.2  114.702496  1.066925e-24    3    11      0.012222         True
+25       Llama-3-8B       Llama-2-7B  113.374174  2.061054e-24    3    12      0.013333         True
+44        Vicuna-7B        Zephyr-7B  109.901275  1.152343e-23    3    13      0.014444         True
+1        Mistral-7B    Flan-T5-Large  106.418128  6.472468e-23    3    14      0.015556         True
+32         Gemma-7B          Qwen-7B  104.839448  1.414785e-22    3    15      0.016667         True
+28       Llama-3-8B        Vicuna-7B  102.162980  5.325591e-22    3    16      0.017778         True
+43          Qwen-7B        Zephyr-7B   99.711647  1.792651e-21    3    17      0.018889         True
+15            Phi-2        Vicuna-7B   98.198388  3.791754e-21    3    18      0.020000         True
+12            Phi-2       Llama-2-7B   94.290183  2.623342e-20    3    19      0.021111         True
+26       Llama-3-8B  Mistral-7B-v0.2   93.132129  4.652595e-20    3    20      0.022222         True
+21    Flan-T5-Large          Qwen-7B   89.111508  3.399249e-19    3    21      0.023333         True
+14            Phi-2          Qwen-7B   74.710103  4.180589e-16    3    22      0.024444         True
+24       Llama-3-8B         Gemma-7B   73.932511  6.135875e-16    3    23      0.025556         True
+3        Mistral-7B         Gemma-7B   71.709262  1.837358e-15    3    24      0.026667         True
+34         Gemma-7B        Zephyr-7B   68.593036  8.540631e-15    3    25      0.027778         True
+17    Flan-T5-Large       Llama-3-8B   55.299457  5.926889e-12    3    26      0.028889         True
+11            Phi-2         Gemma-7B   51.613742  3.620123e-11    3    27      0.030000         True
+23    Flan-T5-Large        Zephyr-7B   49.042408  1.277620e-10    3    28      0.031111         True
+20    Flan-T5-Large  Mistral-7B-v0.2   48.235494  1.897396e-10    3    29      0.032222         True
+10            Phi-2       Llama-3-8B   45.456509  7.400136e-10    3    30      0.033333         True
+22    Flan-T5-Large        Vicuna-7B   39.583388  1.305739e-08    3    31      0.034444         True
+29       Llama-3-8B        Zephyr-7B   34.774491  1.359489e-07    3    32      0.035556         True
+4        Mistral-7B       Llama-2-7B   32.610145  3.891943e-07    3    33      0.036667         True
+9             Phi-2    Flan-T5-Large   32.158222  4.846651e-07    3    34      0.037778         True
+19    Flan-T5-Large       Llama-2-7B   29.988705  1.387628e-06    3    35      0.038889         True
+31         Gemma-7B  Mistral-7B-v0.2   25.994017  9.564958e-06    3    36      0.040000         True
+7        Mistral-7B        Vicuna-7B   25.546921  1.186491e-05    3    37      0.041111         True
+5        Mistral-7B  Mistral-7B-v0.2   20.509240  1.331060e-04    3    38      0.042222         True
+33         Gemma-7B        Vicuna-7B   16.857739  7.559842e-04    3    39      0.043333         True
+35       Llama-2-7B  Mistral-7B-v0.2   13.254845  4.116683e-03    3    40      0.044444         True
+30         Gemma-7B       Llama-2-7B   10.780771  1.297237e-02    3    41      0.045556         True
+16            Phi-2        Zephyr-7B    7.595462  2.242159e-02    2    42      0.046667         True
+18    Flan-T5-Large         Gemma-7B    6.226198  1.011091e-01    3    43      0.047778        False
+37       Llama-2-7B        Vicuna-7B    5.931026  1.150146e-01    3    44      0.048889        False
+40  Mistral-7B-v0.2        Vicuna-7B    4.874234  1.812414e-01    3    45      0.050000        False

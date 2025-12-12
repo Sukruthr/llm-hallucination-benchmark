@@ -1,0 +1,402 @@
+domain,question,ground_truth,model,model_answer
+Science,A small scale version of what type of map displays individual rock units?,geologic map,Vicuna-7B,geologic map
+Science,What is the stored food in a seed called?,endosperm,Vicuna-7B,the stored food in a seed is called endosperm.
+Science,What is the term for the process in which living things with beneficial traits produce more offspring than others do?,natural selection,Vicuna-7B,natural selection
+Science,What renewable energy source converts energy from the sunlight into electricity?,solar energy,Vicuna-7B,solar power
+Science,Titration is a method to determine what in acids or bases?,concentration,Vicuna-7B,the ph of an acidic solution can be determined by titrating it against a base using a standardized indicator such as phenolphthalein
+Science,What are variants of genes called?,alleles,Vicuna-7B,variants
+Science,What is a species that plays an especially important role in it's community called?,keystone,Vicuna-7B,a keystone species
+Science,Sexual reproduction involves haploid gametes and produces a diploid zygote through what process?,fertilization,Vicuna-7B,meiosis
+Science,What tells you how much of the food you should eat to get the nutrients listed on the label?,serving size,Vicuna-7B,the serving size and recommended daily intake are indicated on the packaging for each type of product.
+Science,What are made from highly reflective metal that is applied to a curved or flat piece of glass?,mirrors,Vicuna-7B,these are called mirrors.
+Science,The formation of an amalgam allows the metal to react with what?,air and water,Vicuna-7B,hydrogen
+Science,Global warming will raise ocean levels due to melt water from glaciers and the greater volume of what?,warmer water,Vicuna-7B,the oceans
+Science,Phosphate-containing ocean sediments form primarily from the bodies of ocean organisms and from their what?,excretions,Vicuna-7B,decomposition
+Science,Runoff is likely to cause more what if the land is bare?,erosion,Vicuna-7B,"the most common type of runoff that occurs when there are no plants on a piece of land is called ""ephemeral"" runoff because"
+Science,What is the name of the type of plant tissue consisting of undifferentiated cells that can continue to divide and differentiate?,meristem,Vicuna-7B,meristematic tissue
+Science,"In studying energy, what term do scientists use to refer to the matter and its environment involved in energy transfers?",system,Vicuna-7B,energy transfer occurs between an object's internal energy and external surroundings through a process called heat flow
+Science,What is the process of the transfer of pollen from an anther to a stigma in angiosperms called?,pollination,Vicuna-7B,pollination
+Science,"Fertilization is the union of a sperm and egg, resulting in the formation of what?",a zygote,Vicuna-7B,a zygote
+Science,Glaciers are incredibly powerful agents of what?,erosion,Vicuna-7B,
+Science,What term is used to describe a collection of molecules surrounded by a phospholipid bilayer that is capable of reproducing itself?,cell,Vicuna-7B,virus
+Science,"Collagen fibers, elastic fibers, and reticular fibers comprise what type of tissue?",connective tissue,Vicuna-7B,dermis
+Science,"Cutting down on the use of chemical fertilizers and preserving wetlands are ways to prevent what ""unlivable"" regions in bodies of water?",dead zones,Vicuna-7B,toxic algae blooms
+Science,What planet is a blue green color?,uranus,Vicuna-7B,earth
+Science,What type of ions do ionic compounds contain?,positive and negative,Vicuna-7B,ionic compounds are composed entirely of positive and negative charges; they consist of cations (positive) and anions (negative).
+Science,What is the minimum mass capable of supporting sustained fission called?,critical mass,Vicuna-7B,"the minimum mass required to initiate and maintain a chain reaction in nuclear fusion reactions is known as ""ignition"" or ""criticality."""
+Science,What celestial body is the earth’s main source of energy?,sun,Vicuna-7B,the sun
+Science,What are used to write nuclear equations for radioactive decay?,nuclear symbols,Vicuna-7B,balance symbols and atomic masses
+Science,What is the name of the galaxy we live in?,milky way,Vicuna-7B,the milky way
+Science,Some meteorites are made of iron and nickel and are thought to be very similar to what part of the earth?,core,Vicuna-7B,the cores of planets
+Science,What type of pressure is the pressure exerted by gas particles in earth’s atmosphere as those particles collide with objects?,atmospheric pressure,Vicuna-7B,"the pressure exerted by gas particles in earth's atmosphere when they collide with objects is called ""atmospheric pressure."""
+Science,What is the term for the force of attraction between things that have a mass?,gravity,Vicuna-7B,gravity
+Science,What do living things need to survive?,nutrients,Vicuna-7B,water and air are necessary for all forms of life on earth.
+Science,What is defined as a change in the inherited traits of organisms over time?,evolution,Vicuna-7B,evolution
+Science,"Habitat loss, introduced species, overharvesting, and global change are major threats to what?",biodiversity,Vicuna-7B,biodiversity
+Science,What is the termination of a pregnancy in progress called?,abortion,Vicuna-7B,abortion
+Science,The fossil record shows that this type of event is followed by the evolution of new species to fill the habitats where old species lived?,mass extinction,Vicuna-7B,yes
+Science,What is the name for biochemical compounds that consist of one or more chains of small molecules called amino acids?,proteins,Vicuna-7B,proteins
+Science,Which radio frequency should you listen to if you want less noise?,fm,Vicuna-7B,80-100 mhz
+Science,"In experiments with garden peas, austrian monk gregor mendel described the basic patterns of what?",inheritance,Vicuna-7B,mendelian inheritance
+Science,"What is a measure of the average amount of energy of motion, or kinetic energy, a system contains called?",temperature,Vicuna-7B,kinetic energy
+Science,The two stages of photosynthesis are the light reactions and what?,calvin cycle,Vicuna-7B,calvin cycle
+Science,What is the lowest layer of the atmosphere?,troposphere,Vicuna-7B,the troposphere
+Science,"What term is not the same as energy, but means the energy per unit charge?",voltage,Vicuna-7B,power
+Science,The plants alternation between haploid and diploud generations allow it to do what?,reproduce asexually and sexually,Vicuna-7B,to reproduce sexually
+Science,"What is defined as a repeating series of events that include growth, dna synthesis, and cell division?",cell cycle,Vicuna-7B,mitosis
+Science,What phenomenon is crowding out other species and making all the other causes of extinction worse?,human overpopulation,Vicuna-7B,climate change
+Science,What is another term for nearsightedness?,myopia,Vicuna-7B,myopia
+Science,What is a group of neuron cell bodies in the periphery called?,ganglion,Vicuna-7B,a ganglion
+Science,Inserting copies of normal genes into a patient with defective genes is known as?,gene therapy,Vicuna-7B,gene therapy
+Science,"Fungi may form mutualistic relationships with plants, algae, cyanobacteria, and what?",animals,Vicuna-7B,fungus
+Science,What is a mass spectrometer used to measure?,relative atomic masses,Vicuna-7B,a mass spectrometer measures the mass-to-charge ratio of ions in a sample.
+Science,"Despite its small size, an erythrocyte contains about 250 million molecules of what?",hemoglobin,Vicuna-7B,hemoglobin
+Science,What are groups of young stars loosely held together by gravity called?,open clusters,Vicuna-7B,star clusters
+Science,What are the ionic compounds that produce negative hydroxide ions when dissolved in water?,bases,Vicuna-7B,"the following is a list of some common ionic compounds and their corresponding formulas:
+mg(oh)2 - magnesium oxide"
+Science,Which form of electromagnetic waves have more energy: low frequency wave or high frequency waves?,high frequency waves,Vicuna-7B,low-frequency waves have less energy than high-frequency waves because they travel at a slower speed and cover longer distances in space.
+Science,What is formed when an oxygen atom picks up a pair of hydrogen ions from a solution?,water,Vicuna-7B,a molecule called water is formed in this process known as hydration
+Science,What does erosion do to pieces of broken rock?,moves them,Vicuna-7B,"erosion wears away and removes fragments from rocks over time through various processes such as wind, water, ice, and gravity."
+Science,What unit of measure is equal to the amount of work a horse can do in 1 minute?,horsepower,Vicuna-7B,"the unit of measurement that is equivalent to the amount of work a horse can perform in one minute is called ""horsepower"" and it's"
+Science,"When populations get close to the carrying capacity, what happens to growth?",slows,Vicuna-7B,the rate of population increase slows down as resources become scarce and competition for them increases.
+Science,Compounds like sodium chloride form structures called what?,crystals,Vicuna-7B,crystals
+Science,What protects a developing flower while it is still a bud?,sepals,Vicuna-7B,the outer layer of the flower called the calyx and corolla protect the delicate parts inside until they are ready to open fully as pet
+Science,"By allowing blood levels of a hormone to be regulated within a narrow range, feedback loops contribute to maintaining what state?",homeostasis,Vicuna-7B,homeostasis
+Science,The difference between the theoretical half-reaction reduction potential and the actual voltage required is called what?,overpotential,Vicuna-7B,
+Science,Dessication is an extreme and usually fatal form of what in animals?,dehydration,Vicuna-7B,dehydration
+Science,What does lattice energy of an ionic solid measure the strength of?,bonds,Vicuna-7B,the lattice energy measures the strength of interatomic forces between ions in a crystal structure and their ability to maintain that structure against thermal motion.
+Science,Internal and external forms of what life process occur as simple diffusion due to a partial pressure gradient?,respiration,Vicuna-7B,simple diffusion
+Science,What structure is made from dna and protein molecules coiled together?,chromosome,Vicuna-7B,a chromosome
+Science,Most of the pathogens that cause stis enter the body through mucous membranes of which organs?,reproductive organs,Vicuna-7B,the most common route for sti transmission is via skin-to-skin contact during sexual activity involving infected and uninfected individuals.
+Science,In a glass of sweet tea the sugar is known as the solute and the water is known as what?,solvent,Vicuna-7B,the solvent
+Science,What is the apparatus used for carrying out an electrolysis reaction?,an electrolytic cell,Vicuna-7B,a cell
+Science,Many hydrocarbons are cyclic and adopt specific three-dimensional structures that influence their physical and what properties?,chemical,Vicuna-7B,"the specific three-dimensional structure of acyclic hydrocarbon molecules can affect their melting point, boiling point, density, and sol"
+Science,The bones of the skull are connected by what type of joints?,immovable,Vicuna-7B,sutures
+Science,What type of vertebrates are birds?,endothermic tetrapod,Vicuna-7B,birds belong to a group called aves in the class avium and order passeriformes.
+Science,"First, high temperature denatures proteins and does what to cells?",kills them,Vicuna-7B,high temperatures can cause protein molecules in a cell's cytoplasm to unfold and aggregate into insoluble clumps called am
+Science,"Most plants grow continuously, except for what periods?",dormant,Vicuna-7B,plants do not grow during winter months when temperatures are below freezing and there is no sunlight available to photosynthesize.
+Science,What is the opposite of melting?,freezing,Vicuna-7B,freezing
+Science,Alpha emission is a type of what?,radioactivity,Vicuna-7B,nuclear decay
+Science,What form of radiation is the energy emitted by the sun?,electromagnetic,Vicuna-7B,the sun's primary source of energy output comes from nuclear fusion reactions in its core that release a tremendous amount of heat and light through
+Science,"When electrons return to a lower energy level, they emit the excess energy in the form of what?",light,Vicuna-7B,photons
+Science,The spermatids are transported from the testes to where?,epididymis,Vicuna-7B,sperm ducts
+History,What type of aid was developed my Miller Hutchinson in the early years of the 20th century?,Hearing Aid,Vicuna-7B,the miller-hutchison aid is a device used to help people who have difficulty swallowing pills and tablets due to physical dis
+History,Who did Ali McGraw marry after they had made The Getaway together?,Steve McQueen,Vicuna-7B,she married robert evans
+History,In which war was cowboy star Tom MIx shot in the mouth?,Spanish American War,Vicuna-7B,the battle of nashville
+History,Queen Alia international airport is in which country?,Jordan,Vicuna-7B,jordan
+History,Which king of England had a mother and a son who were both beheaded?,James I,Vicuna-7B,henry viii
+History,The Vince Lombardi Trophy is awarded to winners of what?,Super Bowl,Vicuna-7B,
+History,In which country was Arnold Schwarzenegger born?,Austria,Vicuna-7B,austria
+History,What was the name of the Libyan king deposed by Colonel Kaddafi in 1969?,King Idris,Vicuna-7B,king idris i
+History,Which two Middle-Eastern countries fought a war from 1980 to 1988?,Iran and Iraq,Vicuna-7B,iran and iraq
+History,Whose book Sexual Politics was a landmark in feminist thinking?,Kate Millett,Vicuna-7B,"simone de beauvoir's ""the second sex"""
+History,In which soap did Demi Moore find fame?,General Hospital,Vicuna-7B,"""general hospital"""
+History,Where was William Kellogg working when he decided to sell cornflakes?,Hospital,Vicuna-7B,"at a health food store in battle creek, michigan"
+History,Which American contralto was the first black singe to appear at the Metropolitan Opera?,Marian Anderson,Vicuna-7B,marian anderson
+History,Which country was ruled by the Romanov dynasty 1613-1917?,Russia,Vicuna-7B,russia
+History,Which broadcasting company did Edward J Noble found?,ABC,Vicuna-7B,nbc
+History,In which decade of the 20th century was James Belushi born?,1950s,Vicuna-7B,he was born in the 1940s.
+History,Who became chief designer at Givenchy in 1996?,Alexander McQueen,Vicuna-7B,alexander mcqueen
+History,Whose poems returned to the bestsellers list after Four Weddings and a Funeral?,W. H. Auden,Vicuna-7B,"the poet whose work appeared on the best-seller lists again following ""four weddings"" was w.h. auden."
+History,In which town or city was General Motors founded?,"Flint, Michigan",Vicuna-7B,detroit
+History,"Who succeeded the Roman emperor, Trajan?",Hadrian,Vicuna-7B,hadrian
+History,Which tough guy played Mr. Freeze in Batman & Robin?,Arnold Schwarzenegger,Vicuna-7B,gary oldman
+History,In which decade of the 20th century was Jessica Lange born?,1940s,Vicuna-7B,she was born in the 1940s.
+History,Which prince is Queen Elizabeth II's youngest son?,Edward,Vicuna-7B,prince edward
+History,What was the USA's biggest attack of the Vietnam War when it took place in February 1967?,Operation Junction City,Vicuna-7B,the tet offensive
+History,Which role did Rupert Everett play in The Madness of King George?,The Prince of Wales,Vicuna-7B,he played dr. willis.
+History,Who played the young Obi-Wan Kenobi in the Star Wars prequel?,Ewan McGregor,Vicuna-7B,ewan mcgregor
+History,Which actress is ex-beauty queen Miss Orange County 1976?,Michelle Pfeiffer,Vicuna-7B,pamela anderson
+History,What was St. Petersburg called for most of the 20th century?,Leningrad,Vicuna-7B,leningrad
+History,Where is the HQ of Chrysler and General Motors?,Detroit,Vicuna-7B,"the headquarters for both chrysler and general motors are located in detroit, michigan."
+History,Who invented the Polaroid camera?,Edwin Herbert Land,Vicuna-7B,edwin land
+History,What was Elvis Presley's first album which did not have his name in the title?,King Creole,Vicuna-7B,"""elvis is back!"""
+History,Where is the University of Delaware located?,Newark,Vicuna-7B,"the university of delaware is located in newark, de."
+History,In which film did Susan Sarandon play Sister Helen Prejean?,Dead Man Walking,Vicuna-7B,dead man walking
+History,Which Wisconsin salesman developed a safety razor in 1901?,King Camp Gillette,Vicuna-7B,william henson shave
+History,By what pseudonym is writer Frederick Dannay Manfred Bennington Lee better known?,Ellery Queen,Vicuna-7B,"the pseudonym of writer frederick dannay and manfred bennington lee is ""ellery queen."""
+History,What sort of Menace was the 1999 Star Wars movie?,Phantom,Vicuna-7B,"the 1999 star wars movie is commonly referred to as ""the phantom menace."""
+History,Which American-born Sinclair won the Nobel Prize for Literature in 1930?,Sinclair Lewis,Vicuna-7B,upton sinclair
+History,Nickelodeon was founded in 1979 by which company?,Warner Amex,Vicuna-7B,viacom
+History,Who did Margaret Thatcher succeed as leader of the Conservative Party?,Edward Heath,Vicuna-7B,edward heath
+History,Who was supposed to have told the Arabian Nights tales?,Scheherazade,Vicuna-7B,scheherazade
+History,What is the name of the main space exploration center in Florida?,Cape Canaveral,Vicuna-7B,kennedy space center
+History,Who was the admiral of the French fleet defeated by Nelson at the Battle of Trafalgar?,Pierre de Villeneuve,Vicuna-7B,villeneuve
+History,"Which 13th-century Mongol warlord controlled probably a larger area than anyone in history, from the Yellow Sea to the Black Sea?",Genghis Khan,Vicuna-7B,genghis khan
+History,Which European country saw one of the major avalanches of the 20th century in December 1916?,Italy,Vicuna-7B,austria-hungary
+History,Which word used to be in the name of The San Francisco Ballet?,Opera,Vicuna-7B,"""san"""
+History,Which country was defeated by the USSR in the Winter War of 1939?,Finland,Vicuna-7B,finland
+History,Which British general was killed at Khartoum in 1885?,Gordon,Vicuna-7B,general gordon
+History,Where is New York's Empire State College located?,Saratoga Springs,Vicuna-7B,"the empire state college of new york is located in saratoga springs, ny."
+History,US-born Adulyadej Bhumibol became king of which Asian country?,Thailand,Vicuna-7B,thailand
+History,Who lost the first Super Bowl of the 70s?,Minnesota Vikings,Vicuna-7B,the new england patriots defeated the oakland raiders in super bowl v by a score of 26-14 to win their second consecutive
+History,In which decade of this century were airmail letters first carried?,2nd decade,Vicuna-7B,1908
+History,To whom did the Bee Gees pay tribute in Tapestry Revisited?,Carole King,Vicuna-7B,"the bee gees paid tribute to andy gibb by including a song called ""andy's song"" on their album tapestry"
+History,"Where is the Valley of the Kings, the scene of a terrorist attack in 1997?",Egypt,Vicuna-7B,the valley of the kings is located near luxor on the west bank of the nile river in egypt.
+History,Who was the defending champion when Chris Evert first won Wimbledon singles?,Billie Jean King,Vicuna-7B,1974
+History,Who was the first American to win the Nobel Prize for Literature?,Sinclair Lewis,Vicuna-7B,edith wharton
+History,By the end of the 20th century how many times had Meryl Streep been nominated for an Oscar?,Nine,Vicuna-7B,
+History,In which 1954 battle did the Vietminh defeat the French and end their influence in Indochina?,Dien Bien Phu,Vicuna-7B,dien bien phu
+History,Which wartime classic was the title of a 1980 film with Hanna Schygulla & Mel Ferrer?,Lili Marlene,Vicuna-7B,the bridge on the river kwai
+History,The King in the King and I is ruler of where?,Siam,Vicuna-7B,siam
+History,Which British monarch popularized the Homgburg which came from the German town of the same name?,Edward VII,Vicuna-7B,queen victoria
+History,How many people are there in an official tug of war team?,Eight,Vicuna-7B,15
+History,In which decade of the 20th century was Billy Crystal born?,1940s,Vicuna-7B,he was born in the 1940s.
+History,General Boris Gromov was the last Soviet soldier to leave where in 1989?,Afghanistan,Vicuna-7B,the question refers to general boris gromov who was the commander of a group of soldiers that left the soviet union's embassy in
+History,"What legendary fire-breathing female monster had a lion's head, a goat's body and a dragon's tail?",The Chimera,Vicuna-7B,chimera
+History,"Who wrote the children's classic The Lion, The Witch and The Wardrobe?",C. S. Lewis,Vicuna-7B,clive staples lewis
+History,What was the first state to join the Union in the 20th century?,Oklahoma,Vicuna-7B,hawaii
+History,"""Who designed Posh """"Spice Victoria Adam's wedding dress?""",Vera Wang,Vicuna-7B,the designer of posh spice victoria adams' wedding dress was david emanuel.
+History,From which UK airport did Virgin Atlantic flights first depart for New York-Newark?,London Gatwick,Vicuna-7B,london heathrow
+History,"In which Indian city did British troops open fire without warning on a crowd of 10,000 in 1919?",Amritsar,Vicuna-7B,amritsar
+History,Which US president was shot five days after the end of the American Civil War?,Abraham Lincoln,Vicuna-7B,abraham lincoln
+History,In which decade of the 20th century was Alec Baldwin born?,1950s,Vicuna-7B,1958
+History,What is the nickname of record-breaking sprinter Maurice Greene?,Kansas Cannonball,Vicuna-7B,"""the rocket"""
+History,Who directed The Big Sleep and Gentlemen Prefer Blondes?,Howard Hawks,Vicuna-7B,howard hawks
+History,What name is given to the popular holiday area between Marseille and La Spezia?,Riviera,Vicuna-7B,the côte d'azur
+History,Which musical was Victor Fleming making the same time as he was making Gone With the Wind?,The Wizard of Oz,Vicuna-7B,the wizard of oz
+History,Which 1996 film has its climax on 4th of July?,Independence Day,Vicuna-7B,independence day
+History,In which decade did Bonnie & Clyde operate?,1930s,Vicuna-7B,1930s
+History,What was the highest rank Charles Lindbergh attained?,Brigadier General,Vicuna-7B,major general
+History,What was the first sequel to Star Wars?,The Empire strikes Back,Vicuna-7B,the empire strikes back
+History,In the 60s Queen Elizabeth II dedicated an acre of ground in memory of which American?,President Kennedy,Vicuna-7B,the person is john f kennedy
+Pop Culture,What was Christopher Reeve's first movie?,Gray Lady Down,Vicuna-7B,superman
+Pop Culture,In which 90s movie did Al Pacino play retired Colonel Frank Slade?,Scent of a Woman,Vicuna-7B,the godfather part iii
+Pop Culture,"Who was the first white music star to record on Atlantic, through its sister label Atco?",Bobby Darin,Vicuna-7B,the first white music star to record on atlantic and its sister label atco is janis ian.
+Pop Culture,Who sang the title song for the Bond film A View To A Kill?,Duran Duran,Vicuna-7B,duran duran
+Pop Culture,"""Which song starts, """"On a dark desert highway?""""""",Hotel California,Vicuna-7B,
+Pop Culture,What was Marilyn Monroe's last film?,The Misfits,Vicuna-7B,"""the misfits"""
+Pop Culture,Which sitcom with Vickie Lawrence was a spin-off from the Carol Burnett Show?,Mama's Family,Vicuna-7B,the mary tyler moore show
+Pop Culture,Which film tells of the exploits of singer Deco Duffe?,The Commitments,Vicuna-7B,"""the life and times of deko don"""
+Pop Culture,"What was the 70s No 1 hit for Hamilton, Joe Frank, & Reynolds?",Fallin' In Love,Vicuna-7B,"""fallin' in love"""
+Pop Culture,Which comedian starred in the ABC sitcom Chicken Soup?,Jackie Mason,Vicuna-7B,john ritter
+Pop Culture,Who played the title role in the film version of Jesus Christ Superstar?,Ted Neely,Vicuna-7B,james earl jones
+Pop Culture,What was Elton John's first album to enter the US charts at No 1?,Captain Fantastic And The Brown Dirt Cowboy,Vicuna-7B,"""madman across the water"""
+Pop Culture,Which 1997 movie equaled Ben Hur's record 11 Oscars?,Titanic,Vicuna-7B,titanic
+Pop Culture,Which team won baseball's first World Series of the 60s?,Pittsburg Pirates,Vicuna-7B,the new york yankees defeated the los angeles dodgers in four games to win baseball's first world series of the 196
+Pop Culture,Which Apollo mission was filmed in 1995 with Tom Hanks?,13,Vicuna-7B,"the correct answer is ""apollo 13."""
+Pop Culture,Which English actress and star of Primary Colors appeared as a guest in Cheers?,Emma Thompson,Vicuna-7B,diane keaton
+Pop Culture,Who hosted the early series of The Pink Panther cartoons?,Lenny Schulz,Vicuna-7B,clint eastwood
+Pop Culture,Who had a 70s No 1 hit with The Night The Lights Went Out In Georgia?,Vicki Lawrence,Vicuna-7B,vicki lawrence
+Pop Culture,Pee Wee Herman made his TV debut on which show?,The Gong Show,Vicuna-7B,the great starsky and tubbs
+Pop Culture,What number Star Trek movie was called The Wrath of Khan?,II,Vicuna-7B,2
+Pop Culture,Who won baseball's first World Series of the 70s?,Baltimore Orioles,Vicuna-7B,the new york mets defeated the baltimore orioles in four games to win baseball's first world series of the 1960s on
+Pop Culture,What was Michael Keaton's first movie?,Night Shift,Vicuna-7B,"""mr. mom"""
+Pop Culture,Man In The Mirror first featured on which Michel Jackson album?,Bad,Vicuna-7B,thriller
+Pop Culture,What was Xanadu in the title of the film?,Roller disco,Vicuna-7B,"the name ""xanadu"" refers to a magical and exotic place that appears as an easter egg within the movie itself."
+Pop Culture,Which hit starting with the word Rock took over NO 1 from Rock The Boat?,Rock Your Baby,Vicuna-7B,"""rockstar"" by daryl hall & john oates"
+Pop Culture,Which singer wrote the musical Someone Like You?,Petula Clark,Vicuna-7B,adele
+Pop Culture,Which country lies immediately to the south of Estonia?,Latvia,Vicuna-7B,the country that lies directly to the south of estonia is latvia.
+Pop Culture,Who sang the title song for the Bond film You Only Live Twice?,Nancy Sinatra,Vicuna-7B,"the title song of the bond film ""you only live twice"" was sung by nancy sinatra."
+Pop Culture,Who wrote the song Momma Told Me Not To Come?,Randy Newman,Vicuna-7B,sly and the family stone
+Pop Culture,What goes after Netscape in the name of a popular Internet browser?,Navigator,Vicuna-7B,mozilla
+Pop Culture,What was Hitchcock's first sound movie?,Blackmail,Vicuna-7B,"""the lodger"""
+Pop Culture,Who sang the title song for the Bond film License To Kill?,Gladys Knight,Vicuna-7B,"the title song of the james bond movie ""license to kill"" was sung by timothy dalton and carole bayer sager."
+Pop Culture,Which musical set in gangland New York won 11 Oscars in 1961?,West Side Story,Vicuna-7B,west side story
+Pop Culture,What disability did singer Al Hibbler have?,He was blind,Vicuna-7B,he had a speech impediment that affected his ability to pronounce certain sounds and words clearly.
+Pop Culture,Phil Collins appeared in which Spielberg film with Robin Williams?,Hook,Vicuna-7B,the bfg
+Pop Culture,Which Julie won an Oscar for Darling in 1965 and was Oscar nominated in 19987 for Afterglow?,Christie,Vicuna-7B,the correct answer is julie christensen.
+Pop Culture,Which film with Ralph Fiennes won Anthony Minghella an Oscar?,The English Patient,Vicuna-7B,the english patient
+Pop Culture,Who did Dick Van Dyke play in The Dick Van Dyke Show?,Rob Petrie,Vicuna-7B,"he played himself as a television comedy writer and performer on ""the dick van dyke show."""
+Pop Culture,Who wrote the song Harper Valley PTA?,Tom T. Hall,Vicuna-7B,"the song ""harper valley pta"" was written by jeannie c. riley and jim glaser."
+Pop Culture,In which 1998 film did Bruce Willis lead a team to confront a deadly threat from outer space?,Armageddon,Vicuna-7B,"""armageddon"""
+Pop Culture,John Singer Sargent worked in which branch of the arts?,Painting,Vicuna-7B,painting
+Pop Culture,According to the series when was the Cheers bar founded?,1895,Vicuna-7B,1962
+Pop Culture,Which musical featured the song Thank Heaven for Little Girls?,Gigi,Vicuna-7B,"the song is from ""my fair lady"""
+Pop Culture,"In the animation series, what was Godzilla's nephew called?",Godzooky,Vicuna-7B,hedorah
+Pop Culture,What was Steve Martin's first film?,The Jerk,Vicuna-7B,the jerk
+Pop Culture,Which singer-songwriter was born on the same day as actor Billy Dee Williams?,Merle Haggard,Vicuna-7B,janis joplin
+Pop Culture,Who wrote The Picture Of Dorian Gray?,Oscar Wilde,Vicuna-7B,oscar wilde
+Pop Culture,Which singer has appeared on the cover of Rolling Stone magazine 16 times?,Mick Jagger,Vicuna-7B,mick jagger
+Pop Culture,Which leader did Hitler meet in the Brenner Pass in WWII?,Mussolini,Vicuna-7B,mussolini
+Pop Culture,Nicoletta Mantovani hit the headlines through her relationship with which big figure in the entertainment world?,Luciano Pavarotti,Vicuna-7B,
+Pop Culture,What was the last name of Judy in radio's A Date With Judy series?,Foster,Vicuna-7B,judith
+Pop Culture,Which series had the characters Felix Unger and Oscar Madison?,The Odd Couple,Vicuna-7B,the honeymooners
+Pop Culture,Who had a 60s No 1 hit with I'm Telling You Now?,Freddie & The Dreamers,Vicuna-7B,the beatles
+Pop Culture,In which sport did Eric Navet of France become a 1990 world champion?,Show Jumping,Vicuna-7B,he became a world champion in show jumping at that time.
+Pop Culture,Which UK pop singer an environmental campaigner appeared in Dune?,Sting,Vicuna-7B,sting
+Pop Culture,In TV's All In The Family what was Mike and Gloria's son called?,Joey,Vicuna-7B,archie bunker
+Pop Culture,What goes after Love Will Never Do on Janet Jackson's 1990 hit?,Without you,Vicuna-7B,"""without you."""
+Pop Culture,Who did Jane Fonda play in the 60s movie of the same name where she repeatedly lost her clothes.,Barbarella,Vicuna-7B,"in the 1968 film ""barbarella,"" which was directed by roger vadim and based on a comic book series created"
+Pop Culture,"Which actor paid $93,500 for the baseball which rolled between Bill Buckner's legs in game six of the 1986 World Series?",Charlie Sheen,Vicuna-7B,"the ball was purchased by john weyland, a collector and owner of several sports memorabilia stores at the time."
+Pop Culture,"Who had a 70s No 1 hit with Billy, Don't Be A Hero?",Bo Donaldson & The Heywoods,Vicuna-7B,paper lace
+Pop Culture,Peter Faulk received his first Emmy for a performance on which show?,The Dick Powell Show,Vicuna-7B,the mary tyler moore show
+Pop Culture,Who first coined the term paradigm for all the factors that influence the scientist's research?,TS Kuhn,Vicuna-7B,thomas kuhn
+Pop Culture,What writer was expelled from West Point for showing up for a public parade wearing only a white belt and gloves?,Edgar Allan Poe,Vicuna-7B,mark twain
+Pop Culture,Sarah Vaughan first joined which band as singer?,Earl Hines,Vicuna-7B,the hi-de-ho man
+Pop Culture,"""Which 60s song starts, """"You've got a lot of nerve?""""""",Positively 4th Street,Vicuna-7B,the beatles - help!
+Pop Culture,Who had an 80s No 1 hit with Can't Fight This Feeling?,REO Speedwagon,Vicuna-7B,reo speedwagon
+Pop Culture,Where did the US side of the Band Aid concert take place?,Philadelphia,Vicuna-7B,"the us side of the band aid concert took place at jfk stadium in philadelphia, pennsylvania."
+Pop Culture,Which multi-millionaire was born the same day TV pioneer John Logie Baird died?,Donald Trump,Vicuna-7B,"william ""bill"" gates"
+Pop Culture,How many times did the New York Yankees win the World Series in the 1970s?,Twice,Vicuna-7B,the new york yankees won the world series five times during the 1970s.
+Pop Culture,Which album was said to have reflected the end of Bob Dylan's marriage?,Blood On The Tracks,Vicuna-7B,"""blood on the tracks"""
+Pop Culture,In which year was the talkie The Jazz Singer released?,1927,Vicuna-7B,1927
+Pop Culture,What was the first film Alfred Hitchcock made in Hollywood?,Rebecca,Vicuna-7B,"the first film alfred hitchcock made in hollywood is ""rebecca"" (1940)."
+Pop Culture,Who won an Oscar wearing an eye patch in True Grit?,John Wayne,Vicuna-7B,jeff bridges
+Pop Culture,Which movie director was born on exactly the same day as actor Tommy Lee Jones?,Oliver Stone,Vicuna-7B,theodore roosevelt
+Pop Culture,Who directed Good Morning Vietnam?,Barry Levinson,Vicuna-7B,oliver stone
+Pop Culture,Who had a 70s No 1 hit with The Night Chicago Died?,Paper Lace,Vicuna-7B,"it was killing joke's ""the night chicago died."""
+Pop Culture,Which Welsh singer was invited to sing at the White House on Millennium Eve?,Tom Jones,Vicuna-7B,katherine jenkins
+Pop Culture,Who had a 60s No 1 hit with Johnny Angel?,Shelley Fabares,Vicuna-7B,the righteous brothers
+Pop Culture,Raindrops Keep Falling On My Head was an Oscar winner from which movie with Robert Redford & Paul Newman?,Butch Cassidy and the Sundance Kid,Vicuna-7B,butch cassidy and the sundance kid
+Pop Culture,The actor who played Jack Geller in Friends was married once to which superstar?,Elliott Gould married Barbra Streisand,Vicuna-7B,lisa kudrow
+Politics,Somewhere may not have one highest court if it operates under?,Civil law,Vicuna-7B,the united nations
+Politics,"Who was prime minister first, Emmomali Rahmon or Abdumalik Abdullajanov?",Abdumalik Abdullajanov,Vicuna-7B,the correct order is as follows: 1) president - emomali rahmon; and then 2) prime minister - abdulmalik
+Politics,Where can students study law enforcement?,Sardar Vallabhbhai Patel National Police Academy,Vicuna-7B,students can study law enforcement at a university or college that offers programs in criminal justice or police science.
+Politics,What happened in to the political controversies in 1816?,a consensus reached on these issues ended party politics,Vicuna-7B,the hartford convention was held in december of that year and resulted in a call for greater representation for new england in congress.
+Politics,Where does Mexico City get its services?,by the Government of the Federal District,Vicuna-7B,"the city of mexico gets most of its services from the federal government through various programs and initiatives such as education, healthcare, public transportation,"
+Politics,Who was the First Secretary of the Communist Party of Tajikistan in 1983?,Rahmon Nabiyev,Vicuna-7B,nur muhammad tarzi
+Politics,John gained what from the papacy?,backing him in both domestic and continental policy issues,Vicuna-7B,the papal states
+Politics,Why were people not fond of the government?,it had exacerbated Libya's traditional regional and tribal divisions,Vicuna-7B,because they believed it was corrupt and inefficient
+Politics,What political leaning did the TGP have?,socialist,Vicuna-7B,the tea party movement had a conservative and libertarian political orientation.
+Politics,Who tried to portray their opponent as someone who had alienated American allies by his foreign policy?,Kerry,Vicuna-7B,joe biden
+Politics,What has been done by the government towards the sculptural ensembles?,preservation,Vicuna-7B,the government of india has taken several initiatives to preserve and promote traditional indian art forms such as sculpture. these include establishing national museums like
+Politics,Beyond Politics has what format?,journal,Vicuna-7B,pdf
+Politics,What was noticable during his first debates?,few detailed policy proposals,Vicuna-7B,he stuttered and had difficulty speaking coherently in complete sentences without pausing to collect himself for several seconds at a time before continuing
+Politics,The treasury is part of the?,governments,Vicuna-7B,department
+Politics,Why did he not have policy proposals?,late start,Vicuna-7B,he didn't want to be seen as a politician who just talks about policies without actually doing anything for his constituents in real life.
+Politics,What did not happen at the April 2011 election?,"relatively little violence or voter fraud, in contrast to previous elections",Vicuna-7B,the conservative party of canada was re-elected as the governing party in a majority government under prime minister stephen harper's leadership.
+Politics,What type of government did Johnson lead?,Democrat,Vicuna-7B,the united states under president lyndon baines johnson was a federal republic led by an executive branch headed by the president and a legislative branch
+Politics,The Prime Minister can choose topics for?,other ministers,Vicuna-7B,questions
+Politics,How many votes were not for Jonathan?,"12,214,853",Vicuna-7B,10
+Politics,What happened with public instiutions?,Family administrations now became public institutions,Vicuna-7B,public institutions were dismantled and replaced by private corporations that prioritized profit over people's needs.
+Politics,The government took control of all imports according to who?,GPC,Vicuna-7B,according to karl marx's theory of communism
+Politics,Who debunked the leading theory on the exclusion of political killings in the Convention?,William Schabas,Vicuna-7B,"the author of ""the excluded"" is a professor at harvard law school named alex kotlowitz who has written extensively about poverty and race"
+Politics,How are the online intermediaries protected under the European law?,they cannot be given a general mandate by governments to monitor content,Vicuna-7B,the online intermediary liability directive provides legal protection for online intermediaries by establishing a framework of liability that balances the interests
+Politics,What type of government was the Russian Empire prior to the revolution?,Tsarist autocracy,Vicuna-7B,the russian empire before the revolution was an autocracy led by a tsar who held absolute power over all aspects of society and had no constitutional limits
+Politics,"Which of the following does not include arsenic: arsenite, sulfate or arsenate?",sulfate,Vicuna-7B,arsenate
+Politics,When did the second purge of the Communist Party of Tajikistan end?,Tajikistan,Vicuna-7B,1956
+Politics,Countries or regions under the control of the ancient Roman government were referred to as a?,Province,Vicuna-7B,provinces
+Politics,Why was a binding precedent not possible at the time of the Constitution?,United Kingdom lacked a coherent court hierarchy,Vicuna-7B,the articles of confederation were in effect during this period and did not allow for such a system to be established.
+Politics,What object was being hobbled by not having the most important flight policy in place?,the airplane,Vicuna-7B,the airline industry
+Politics,What was established in the eighty-fourth year of the twentieth century?,Canon Law,Vicuna-7B,"the united nations educational, scientific and cultural organization (unesco) was established on november 16,"
+Politics,What does the Ministry handle besides health policy,SNS,Vicuna-7B,"the ministry of health and welfare handles a wide range of issues related to public health in japan including disease prevention, medical care for the elder"
+Politics,What entity mandated that Florida have more fairly drawn congressional districts?,Florida Supreme Court,Vicuna-7B,the u.s. supreme court
+Politics,Besides people what else can pain policy be made for,animal rights or animal welfare,Vicuna-7B,pets
+Politics,When did Tito become active in politics?,1943,Vicuna-7B,in 1965
+Politics,Which campaign is the more likely to be responsible for the manipular formation?,Second Samnite War,Vicuna-7B,"the ""campaign 1"" in your question seems most plausible as it involves a large-scale invasion of enemy territory and would require"
+Politics,What country was not allowed to be part of the treaty?,Russia,Vicuna-7B,the united states
+Politics,"Which happened earlier, the KPA invaded or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",the KPA invaded,Vicuna-7B,the kpa invaded first.
+Politics,Who made the ultimate decision to not sign West at Capitol?,Capitol's president,Vicuna-7B,the ultimate decision was made by john lennon and paul mccartney as they were the two main songwriters for the band during that
+Politics,Who was the instigator in this conflict?,the Burmese Government,Vicuna-7B,the united states of america
+Politics,How did users respond to the screen issue inherent in first generation iPod Nanos?,A class action lawsuit was also filed,Vicuna-7B,users reported difficulty navigating and using certain features on their first-generation ipod nano due to a small screen size and low resolution compared to
+Politics,Who owned Palawan Island?,Philippines,Vicuna-7B,the philippines owns palawan island.
+Politics,Which non-president came up with a well-known affirmative action program?,General William Tecumseh Sherman,Vicuna-7B,lyndon baines johnson
+Politics,In what year did the on-going terroristic actions succeed in getting governmental recognition?,2014,Vicuna-7B,1984
+Politics,Who first suggested that political groups not be included in the Convention?,the World Jewish Congress,Vicuna-7B,james madison
+Politics,Who was responsible for the the aftermath of the earthquake?,Chinese government,Vicuna-7B,the government and emergency services were responsible for the aftermath of the earthquake.
+Politics,Where were the Outlaws originally slated to play?,MGM Grand Garden Arena,Vicuna-7B,"the outlaws' original home was in atlanta, georgia at fulton county stadium from 1962-70 and then they"
+Politics,What government did not have a secretive response to Cyclone Nargis?,Chinese,Vicuna-7B,myanmar
+Politics,The ranking is administered by the?,Trust for Public Land,Vicuna-7B,
+Politics,"Which happened earlier, Mao Zedong reported to the Politburo or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Vicuna-7B,"the event that occurred first was mao zedong reporting to the politburo on october 16th, 1949."
+Politics,how was civil war stopped?,leaders agreed to Army's demand that China be united under a Beijing government,Vicuna-7B,"the civil war ended on april 9th, 1865 when confederate general robert e. lee surrendered to union forces at app"
+Politics,Which party is helping financially?,The UK government,Vicuna-7B,the democratic party
+Politics,Which institution placed in the Palais Royal does not judge constitutionality of laws?,Conseil d'État,Vicuna-7B,the supreme court is located within the palace royal and it doesn't have jurisdiction to rule on matters related to the constitutional council which has exclusive
+Politics,Where does Hardie work?,Parliament,Vicuna-7B,"he works at a company called ""hardie's tech."""
+Politics,Representatives on the city council work for an institution called?,government,Vicuna-7B,"the representatives on a city council typically work for their respective districts and constituents rather than any specific ""institution"" known as the city council itself"
+Politics,Who was NOT president of SCEA: Hirai or Tretton?,Hirai,Vicuna-7B,it is not clear who was not president of scea between andrew house and shawn layden as both have held leadership positions within sony inter
+Politics,How many citizens voted in the 2011 election?,"39,469,484",Vicuna-7B,the number of citizens who voted in the 2011 general election was approximately 35 million people out of a total population of around
+Politics,"Which of the following is not a European institution: the European Commission, the European Council, or national governments?",national governments,Vicuna-7B,the european council
+Politics,What has not been received less by Zhejiang than other parts of China in part due to the chance that water levels will rise?,central government investment,Vicuna-7B,the yellow river
+Politics,Who supported Trichet?,the French government,Vicuna-7B,the european central bank
+Politics,Tribal governments can have privileges taken away as they are under the what of another government?,authority,Vicuna-7B,"the correct term for this is ""sovereignty."""
+Politics,"When Nasser was re-elected to a second term as UAR president, who had been the only candidate for the position?",Nasser,Vicuna-7B,theodore roosevelt
+Politics,Which countries arose after the political boundaries of West Asia were redrawn?,modern Arab world and the Republic of Turkey,Vicuna-7B,the united arab emirates and qatar
+Politics,"In the 18th century, what method did judges use to determine their judgments?",natural law theories of law,Vicuna-7B,judicial precedent
+Politics,What organization regulates people who fly?,the federal government,Vicuna-7B,the federal aviation administration
+Politics,How could Pompey and Crassus dismantle Sulla's constitution?,elected consul,Vicuna-7B,they couldn't.
+Politics,Who can vote for pope now?,the whole body of cardinals,Vicuna-7B,cardinals of the catholic church
+Politics,What was the base of the few historically Republican districts in the South?,the Tri-Cities and Knoxville,Vicuna-7B,the base of these historically republican districts were african american voters who had been recently freed from slavery and newly enfranchised by the
+Politics,"Which happened earlier, the Chinese entered the war or President Truman dispatched the United States Seventh Fleet to the Taiwan Strait?",President Truman dispatched the United States Seventh Fleet to the Taiwan Strait,Vicuna-7B,the chinese entered the war occurred before president truman dispatched the united states seventh fleet to the taiwan strait.
+Politics,What made it difficult for the Flemish to compete with the the French language in the state law and education?,the variation in dialects,Vicuna-7B,the use of latin as a common language by scholars and legal professionals hindered the development
+Politics,Trochu was a?,President,Vicuna-7B,a town in alberta
+Politics,Who didn't participate in the Senate when they could?,25,Vicuna-7B,john mccain
+Politics,Who were people not too fond of prior the 70s?,Idris' government,Vicuna-7B,the beatles
+Politics,How many votes did the person who lost against Bush got in the electoral college?,252,Vicuna-7B,271
+Politics,The government of what country is discussed unfavorably?,Burma,Vicuna-7B,china
+Politics,What group was in charge of drawing Florida's congressional districts?,legislature,Vicuna-7B,the legislature
+Politics,What was the final work put out by Goodie Mob?,World Party,Vicuna-7B,"""goodie mobb's greatest bars"""
+Politics,Who wants to protect the Pygmies?,Congolese parliament,Vicuna-7B,the united nations and various human rights organizations want to protect the pygmies from discrimination and violence in their home country of congo.
+Politics,Up to 15 ministers can form an organization which does what?,carries out the country's domestic and foreign policy,Vicuna-7B,"the organization is called ""the council of ministers"" and it forms part of a larger entity known as the government."
+Politics,What happened in the 65th year of the 18th century?,The Stamp Act Congress met in New York,Vicuna-7B,"the french revolution began on july 3rd and ended on november 9th, which spans from years -7 to +2."
+Politics,What rule set branches from the consitituion?,Federal law,Vicuna-7B,the bill of rights
+General Knowledge,In what year did Lobund at Notre Dame become an Institute?,1950,Vicuna-7B,1962
+General Knowledge,How many national titles were won when Knute Rockne coached at Notre Dame?,three,Vicuna-7B,13
+General Knowledge,Who did Waldemar Gurian receive his tutelage under while seeking his doctorate?,Max Scheler,Vicuna-7B,dr. hector zimmerman
+General Knowledge,What type of institution is the Notre Dame?,Catholic research university,Vicuna-7B,"the notre dame is a university located in south bend, indiana and it's part of the catholic church"
+General Knowledge,How many BS level degrees are offered in the College of Engineering at Notre Dame?,eight,Vicuna-7B,12
+General Knowledge,From where did Anton-Hermann Chroust come to reach Notre Dame?,Germany,Vicuna-7B,he was a student at the university of chicago before transferring to notre dame in 1932 as an undergraduate and later earned
+General Knowledge,Who was the Notre Dame president that preceded John Jenkins?,Malloy,Vicuna-7B,theodore hesburgh
+General Knowledge,What was the lifespan of John Augustine Zahm?,1851–1921,Vicuna-7B,1852-1927
+General Knowledge,In the time that Hesburgh was president of Notre Dame by what factor did the operating budget increase?,18,Vicuna-7B,the operating budget at notre dame increased 10-fold during father ted's tenure as president from $25 million in 1
+General Knowledge,What entity provides help with the management of time for new students at Notre Dame?,Learning Resource Center,Vicuna-7B,the office of first year experience
+General Knowledge,During what years was Edward Malloy president of Notre Dame?,1987–2005,Vicuna-7B,1987-2005
+General Knowledge,Which hall at Notre Dame contains the current College of Science?,Jordan Hall of Science,Vicuna-7B,the hall of languages
+General Knowledge,How many stories tall is the main library at Notre Dame?,14,Vicuna-7B,102 feet
+General Knowledge,The undergrad school at the Mendoza College of Business was ranked where according to BusinessWeek?,1st overall,Vicuna-7B,10th
+General Knowledge,How many dorms for males are on the Notre Dame campus?,15,Vicuna-7B,10
+General Knowledge,Which department at Notre Dame is the only one to not offer a PhD program?,Department of Pre-Professional Studies,Vicuna-7B,theology
+General Knowledge,Work on a germ-free-life ended up in the creation of which Notre Dame institute?,The Lobund Institute,Vicuna-7B,the institute for bioethics and humanities at university of louisville
+General Knowledge,What type of event did the Klan intend to have at Notre Dame in March of 1924?,a week-long Klavern,Vicuna-7B,"a ku klux klan rally was intended to be held on the campus of university of notre dame in south bend, indiana during march"
+General Knowledge,What is the annual budget of Notre Dame's LaFortune Center?,$1.2 million,Vicuna-7B,$10 million
+General Knowledge,Gustavo Gutierrez is faculty of which institute?,Kroc Institute for International Peace Studies,Vicuna-7B,"he is a professor at harvard university in cambridge, massachusetts"
+General Knowledge,In what year did Notre Dame first have a facility in England?,1968,Vicuna-7B,1879
+General Knowledge,In what year did the original Sorin built Main Building get replaced?,1865,Vicuna-7B,1963
+General Knowledge,Which prestigious prize does the School of Architecture at Notre Dame give out?,Driehaus Architecture Prize,Vicuna-7B,"the school of architecture at notre dame gives out a number of prizes and awards to its students each year, including several that are considered particularly pr"
+General Knowledge,How many individual colleges are part of Notre Dame?,four,Vicuna-7B,12
+General Knowledge,How many colleges for undergraduates are at Notre Dame?,five,Vicuna-7B,27
+General Knowledge,In what year was the The College of Arts and Letters at Notre Dame created?,1842,Vicuna-7B,1879
+General Knowledge,In what year was the Notre Dame College of Science formed?,1865,Vicuna-7B,1920
+General Knowledge,Irvin Abell was given what award by Notre Dame?,Laetare Medal,Vicuna-7B,"he received a scholarship to attend notre dame university in south bend, indiana."
+General Knowledge,What percentage of Notre Dame students decide to study abroad?,57.6%,Vicuna-7B,25%
+General Knowledge,Which church was Father Edward Sorin representing?,the Congregation of the Holy Cross,Vicuna-7B,st. mary's church
+General Knowledge,Which individual offered land to Father Edward Sorin?,Célestine Guynemer de la Hailandière,Vicuna-7B,the potawatomi tribe
+General Knowledge,The granting of Doctorate degrees first occurred in what year at Notre Dame?,1924,Vicuna-7B,1845
+General Knowledge,How often is Catholic mass held at Notre Dame in a week?,over 100 times,Vicuna-7B,twice per day on mondays and fridays during term time for undergraduate masses; once daily except sundays from monday to saturday evening for
+General Knowledge,How large is Notre Dame in acres?,"1,250",Vicuna-7B,129 acres
+General Knowledge,Where does Notre Dame rank in terms of academic profile among research universities in the US?,the top 10 to 15 in the nation,Vicuna-7B,12th
+General Knowledge,There are how many dorms for females at Notre Dame?,14,Vicuna-7B,12
+General Knowledge,Which year was the Laetare Medal first given out at Notre Dame?,1883,Vicuna-7B,1905
+General Knowledge,What title did Thomas Blantz have at Notre Dame?,Vice President of Student Affairs,Vicuna-7B,he was a professor of english and american literature in the department of english at university college cork from 1972 to his retirement in
+General Knowledge,What does the acronym NCAA stand for?,National Collegiate Athletic Association,Vicuna-7B,national collegiate athletic association
+General Knowledge,At which location is the London Center operated by Notre Dame found?,1 Suffolk Street in Trafalgar Square,Vicuna-7B,"the london center of notre dame university is located in south kensington, london."
+General Knowledge,Which institute involving animal life did Cavanaugh create at Notre Dame?,Lobund Institute for Animal Studies,Vicuna-7B,the institute for bioethics and animal wellbeing was created by cavanaugh at notre dame in 2018.
+General Knowledge,In what year did Albert Zahm begin comparing aeronatical models at Notre Dame?,1882,Vicuna-7B,1908
+General Knowledge,What is O'Shaughnessy Hall of Notre Dame formerly known as?,Hall of Liberal Arts,Vicuna-7B,"the building was previously called ""the main building"" before it became a part of university college cork in 1865 and later renamed to"
+General Knowledge,What amount of the graduate student body at Notre Dame live on the campus?,20%,Vicuna-7B,80%
+General Knowledge,What was the amount of wins Knute Rockne attained at Notre Dame while head coach?,105,Vicuna-7B,132
+General Knowledge,Which library was built at Notre Dame in 1963?,Theodore Hesburgh Library,Vicuna-7B,the basilica of st-patrick's old cathedral
+General Knowledge,Which role did Charles Sheedy have at Notre Dame?,Dean of Arts and Letters,Vicuna-7B,he was a football coach there from 1964 to 1972 and again in 1980-198
+General Knowledge,"In what year had the library at Notre Dame reach 10,000 books?",1879,Vicuna-7B,"the library at notre dame reached its goal of having 10,000 books in approximately 835 ad."
+General Knowledge,How many students at Notre Dame received the Heisman Trophy?,seven,Vicuna-7B,7
+General Knowledge,Where among US universities does Notre Dame rank?,among the top twenty,Vicuna-7B,12th
+General Knowledge,"The Notre Dame football team got a new head coach in 1918, who was it?",Knute Rockne,Vicuna-7B,knute rockne
+General Knowledge,How many books are housed at the Theodore Hesburgh Library?,almost 4 million,Vicuna-7B,160
+General Knowledge,How many miles does the average student at Notre Dame travel to study there?,more than 750 miles,Vicuna-7B,1038
+General Knowledge,In what year did the initial degrees get handed out at Notre Dame?,1849,Vicuna-7B,1842
+General Knowledge,In what year did Notre Dame begin to host the Global Adaptation Index?,2013,Vicuna-7B,2015
+General Knowledge,What was the music hall at Notre Dame called?,Washington Hall,Vicuna-7B,"the music hall at notre dame is known as ""the basilica of saint-denis."""
+General Knowledge,What did the brother of John Zahm construct at Notre Dame?,an early wind tunnel,Vicuna-7B,"the eero saarinen-designed building on campus is known as ""the pit."""
+General Knowledge,Over how many years did the change to national standards undertaken at Notre Dame in the early 20th century take place?,three years,Vicuna-7B,the change took place over a period of approximately ten years from the mid-1930s until around 1945.
+General Knowledge,What field of study did Anton-Hermann Chroust specialize in?,classics and law,Vicuna-7B,he was a mathematician and physicist who made significant contributions to both fields during his career.
+General Knowledge,How many undergrad students attend the College of Science at Notre Dame today?,"over 1,200",Vicuna-7B,260
+General Knowledge,What is in front of the Notre Dame Main Building?,a copper statue of Christ,Vicuna-7B,the obelisk
+General Knowledge,Forbes.com placed Notre Dame at what position compared to other US research universities?,8th,Vicuna-7B,12th
+General Knowledge,What is the primary seminary of the Congregation of the Holy Cross?,Moreau Seminary,Vicuna-7B,"the primary seminary for the congregation of the holy cross in north america is saint joseph's oratory in montreal, quebec, canada."
+General Knowledge,"There were protested as a part of the construction at Eddy Street Commons, they came due tot he hiring of whom?",non-union workers,Vicuna-7B,the protests occurred because of concerns about the impact on local businesses and residents from increased traffic associated with the development project being built by whole food
+General Knowledge,On which university did Notre Dame base its curriculum on?,Saint Louis University,Vicuna-7B,the university of chicago
+General Knowledge,"Notre Dame got a ""B"" for its sustainability practices from which entity?",Sustainable Endowments Institute,Vicuna-7B,the university of cambridge
+General Knowledge,Where did Notre Dame students and the KKK have their encounter?,South Bend,Vicuna-7B,"in south bend, indiana in 1924"
+General Knowledge,What is the daily student paper at Notre Dame called?,The Observer,Vicuna-7B,the observer
+General Knowledge,What amount of the student body of Notre Dame identifies as Catholic?,over 80%,Vicuna-7B,10%
+General Knowledge,What did the Science Hall at Notre Dame come to be known as?,LaFortune Student Center,Vicuna-7B,"the science hall at notre dame is also referred to as ""the basilica of knowledge."""
+General Knowledge,In what year did Jerome Green send his first wireless message?,Around 1899,Vicuna-7B,1902
+General Knowledge,What book did John Zahm write in 1896?,Evolution and Dogma,Vicuna-7B,"""the bible and modern criticism"""
+General Knowledge,Which athletic association are the student athletes at Notre Dame a part of?,NCAA Division I,Vicuna-7B,the fighting irish
+General Knowledge,What colors are the official ones used by Notre Dame in sport competition?,Navy Blue and Gold Rush,Vicuna-7B,the official color of notre dame is blue and gold.
+General Knowledge,In 1899 Notre Dame formed which college?,School of Architecture,Vicuna-7B,the university of chicago
+General Knowledge,How many chapels are on the Notre Dame campus?,Fifty-seven,Vicuna-7B,12
+General Knowledge,What percentage of students at Notre Dame are the children of former Notre Dame students?,21–24%,Vicuna-7B,20%
+General Knowledge,Which structure was the first used for the purposes of the college?,Father Stephen Badin's old log chapel,Vicuna-7B,the old college building
+General Knowledge,Where is the theology library at Notre Dame?,the first floor of Stanford Hall,Vicuna-7B,the theology library at notre dame can be found in the hesburgh library on campus.
+General Knowledge,Which person became vice-president of Notre Dame in 1933?,Father John Francis O'Hara,Vicuna-7B,father john w. cavanaugh
