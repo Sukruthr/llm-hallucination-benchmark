@@ -180,7 +180,7 @@ pip install rouge_score jupyter
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/llm-hallucination-benchmark.git
+   git clone https://github.com/Sukruthr/llm-hallucination-benchmark.git
    cd llm-hallucination-benchmark
    ```
 
@@ -232,11 +232,11 @@ If you use this benchmark in your research, please cite:
 
 ```bibtex
 @misc{llm-hallucination-benchmark,
-  author = {Your Name},
+  author = {Sukruth Reddy},
   title = {LLM Hallucination Benchmark},
   year = {2024},
   publisher = {GitHub},
-  url = {https://github.com/yourusername/llm-hallucination-benchmark}
+  url = {https://github.com/Sukruthr/llm-hallucination-benchmark}
 }
 ```
 
